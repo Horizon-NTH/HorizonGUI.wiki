@@ -8,10 +8,6 @@ The `Shader` class in the `hgui::kernel` namespace facilitates the creation, man
 
 - `Shader(const std::string& vertexShader, const std::string& fragmentShader, const std::string& geometryShader)`: Constructs a `Shader` object by specifying the source code for the vertex, fragment, and geometry shaders. This constructor compiles and links the shaders to create a shader program.
 
-## Destructor
-
-- `~Shader()`: Destructor of the `Shader` class. It releases any allocated resources upon destruction.
-
 ## Member Functions
 
 - `const Shader& use() const`: Sets the shader program as the current one for rendering.
