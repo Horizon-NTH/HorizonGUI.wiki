@@ -20,7 +20,7 @@ The `Vector` class is a generic class template that represents a mathematical ve
 - `T`: Type of the elements in the vector.
 - `dimension`: The dimension of the vector.
 
-## Member Functions
+## Constructors
 
 - `Vector() noexcept`: Default constructor.
 - `Vector(const T& initializationValue) noexcept`: Constructor that initializes the vector with a specified value.
@@ -28,6 +28,9 @@ The `Vector` class is a generic class template that represents a mathematical ve
 - `Vector(const Vector<T, dimension>&& vector) noexcept`: Move constructor.
 - `Vector(const std::valarray<T>& vector) noexcept`: Constructor that initializes the vector from a `std::valarray`.
 - `Vector(const std::valarray<T>&& vector) noexcept`: Move constructor from a `std::valarray`.
+
+## Member Functions
+
 - `T length() const`: Calculate and return the length (magnitude) of the vector.
 - `void normalize()`: Normalize the vector to make its length 1 while maintaining direction.
 - `void set(const std::initializer_list<T>& newValues) noexcept`: Set the values of the vector using an initializer list.
