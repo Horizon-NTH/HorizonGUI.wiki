@@ -24,7 +24,7 @@ The `EM` class provides a flexible type for expressing responsive design units, 
 
 - `T`: Type of the elements.
 
-## Member Functions
+## Constructors
 
 - `EM()`: Default constructor.
 - `EM(T value)`: Constructor with an initial value.
@@ -66,7 +66,7 @@ The `GLSLvec2` class defines a 2-dimensional vector in the style of GLSL. This c
 
 - `T`: Type of the elements.
 
-## Member Functions
+## Constructors
 
 - `GLSLvec2()`: Default constructor.
 - `GLSLvec2(T initializationValue)`: Constructor with an initialization value.
@@ -104,7 +104,7 @@ The `GLSLvec3` class defines a 3-dimensional vector in the style of GLSL. This c
 
 - `T`: Type of the elements.
 
-## Member Functions
+## Constructors
 
 - `GLSLvec3()`: Default constructor.
 - `GLSLvec3(T initializationValue)`: Constructor with an initialization value.
@@ -144,7 +144,7 @@ The `GLSLvec4` class defines a 4-dimensional vector in the style of GLSL. This c
 
 - `T`: Type of the elements.
 
-## Member Functions
+## Constructors
 
 - `GLSLvec4()`: Default constructor.
 - `GLSLvec4(T initializationValue)`: Constructor with an initialization value.
@@ -186,7 +186,7 @@ The `Point` class represents a 2-dimensional point in space. This class is desig
 
 - `T`: Type of the elements.
 
-## Member Functions
+## Constructors
 
 - `Point()`: Default constructor.
 - `Point(T xy)`: Constructor with the same value for x and y components.
@@ -225,7 +225,7 @@ The `Size` class represents a 2-dimensional size or dimension. It simplifies ope
 
 - `T`: Type of the elements.
 
-## Member Functions
+## Constructors
 
 - `Size()`: Default constructor.
 - `Size(T widthANDheight)`: Constructor with equal width and height.
@@ -264,7 +264,7 @@ The `Color` class is designed to represent colors, both in RGB and RGBA formats.
 
 - `T`: Type of the elements.
 
-## Member Functions
+## Constructors
 
 - `Color()`: Default constructor.
 - `Color(T rgb, T a = 1.0f)`: Constructor with the same value for RGB components and optional alpha.
