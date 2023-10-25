@@ -37,7 +37,7 @@ The `Shader` class in the `hgui::kernel` namespace facilitates the creation, man
 ## Example Usage
 
 ```cpp
-#include <hgui/kernel/Shader.h>
+#include <hgui/header/Shader.h>
 
 // Example Usage of Shader class
 std::string vertexShaderCode = /* vertex shader source code */;
