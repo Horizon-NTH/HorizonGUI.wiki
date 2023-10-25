@@ -2,6 +2,8 @@
 
 We have developed a collection of classes designed to streamline vector manipulation, inspired by the vector class in [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language), resulting in more readable and efficient code. These classes are part of the `hgui::kernel` namespace, defined in the header file `Math.hpp`, and all inherit from the [Vector](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector) class.
 
+>**Note**: If you want to have the same name as the [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) vectors, check the  [typdefs](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#typedefs).
+
 # Table of Contents
 
 - [EM](#em)
