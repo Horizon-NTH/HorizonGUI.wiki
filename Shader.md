@@ -18,21 +18,21 @@ The `Shader` class in the `hgui::kernel` namespace facilitates the creation, man
 
 - `const Shader& set_float(const std::string& uniformName, float f) const`: Sets a floating-point uniform variable in the shader.
 
-- `const Shader& set_vec2(const std::string& uniformName, const vec2& vec2) const`: Sets a 2D vector uniform variable in the shader.
+- `const Shader& set_vec2(const std::string& uniformName, const vec2& vec2) const`: Sets a [vec2](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#glslvec2) uniform variable in the shader.
 
-- `const Shader& set_vec3(const std::string& uniformName, const vec3& vec3) const`: Sets a 3D vector uniform variable in the shader.
+- `const Shader& set_vec3(const std::string& uniformName, const vec3& vec3) const`: Sets a [vec3](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#glslvec3) uniform variable in the shader.
 
-- `const Shader& set_vec4(const std::string& uniformName, const vec4& vec4) const`: Sets a 4D vector uniform variable in the shader.
+- `const Shader& set_vec4(const std::string& uniformName, const vec4& vec4) const`: Sets a [vec4](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#glslvec4) uniform variable in the shader.
 
 - `const Shader& set_double(const std::string& uniformName, double d) const`: Sets a double precision floating-point uniform variable in the shader.
 
-- `const Shader& set_dvec2(const std::string& uniformName, const dvec2& vec2) const`: Sets a 2D double precision vector uniform variable in the shader.
+- `const Shader& set_dvec2(const std::string& uniformName, const dvec2& vec2) const`: Sets a [dvec2](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#glslvec2) uniform variable in the shader.
 
-- `const Shader& set_dvec3(const std::string& uniformName, const dvec3& vec3) const`: Sets a 3D double precision vector uniform variable in the shader.
+- `const Shader& set_dvec3(const std::string& uniformName, const dvec3& vec3) const`: Sets a [dvec3](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#glslvec3) uniform variable in the shader.
 
-- `const Shader& set_dvec4(const std::string& uniformName, const dvec4& vec4) const`: Sets a 4D double precision vector uniform variable in the shader.
+- `const Shader& set_dvec4(const std::string& uniformName, const dvec4& vec4) const`: Sets a [vec4](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#glslvec4) uniform variable in the shader.
 
-- `const Shader& set_mat4(const std::string& uniformName, const glm::mat4& mat4) const`: Sets a 4x4 matrix uniform variable in the shader.
+- `const Shader& set_mat4(const std::string& uniformName, const glm::mat4& mat4) const`: Sets a [glm](https://glm.g-truc.net/0.9.9/) 4x4 matrix uniform variable in the shader.
 
 ## Example Usage
 
