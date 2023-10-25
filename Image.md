@@ -1,0 +1,53 @@
+# Image
+
+The `Image` class in the `hgui::kernel` namespace is designed for loading, storing, and manipulating image data. It encapsulates image data in the form of a structure (`ImageData`) and provides functions for loading and saving images. The class is defined in the header file `Image.h`.
+
+## `ImageData` Structure
+
+The `ImageData` structure represents essential information about an image, including its dimensions, color channels, and pixel data.
+
+- `int width`: Width of the image in pixels.
+- `int height`: Height of the image in pixels.
+- `channels channel`: Enumerated value representing the color channels of the image.
+- `unsigned char* pixels`: A pointer to the pixel data of the image.
+
+## Constructors
+
+- `Image(const std::string& imagePath)`: Constructs an `Image` object by specifying the path to the image file. The constructor initializes the image with default data.
+
+- `Image(const std::string& imagePath, const ImageData& data)`: Constructs an `Image` object by specifying both the path to the image file and an `ImageData` structure to initialize the image with specific data.
+
+## Member Functions
+
+- `const ImageData& get_data() const`: Retrieves the image data stored in the `Image` object.
+
+- `void set_data(const ImageData& newData)`: Sets the image data in the `Image` object to the provided `ImageData` structure.
+
+- `size get_size() const`: Retrieves the size of the image (dimension).
+
+- `void load_image()`: Loads the image from the specified file path into the `Image` object.
+
+- `void save_image()`: Saves the image data stored in the `Image` object to the original file or a specified path.
+
+## Example Usage
+
+```cpp
+#include <hgui/header/Image.h>
+
+// Example Usage of Image class
+std::string imagePath = "path_to_image.png";
+hgui::kernel::Image image(imagePath);
+
+// Load the image from the file path
+image.load_image();
+
+// Get the image data
+const ImageData& imageData = image.get_data();
+
+// Modify or process the image data
+
+// Save the modified image data
+image.save_image();
+```
+
+>**Note**: In the "Example Usage" section, make sure to replace `"path_to_image.png"` with the actual path to the image you want to use.
