@@ -1,6 +1,6 @@
 # Introduction
 
-We've implemented four iterator classes, namely `ConstIterator`, `ConstReverseIterator`, `Iterator`, and `ReverseIterator`, which provide essential functionality for iterating over the Vector class. These classes are located in the `hgui::kernel namespace` and are defined in the header file `Iterator.h`.
+We've implemented four iterator classes, namely `ConstIterator`, `ConstReverseIterator`, `Iterator`, and `ReverseIterator`, which provide essential functionality for iterating over the Vector class. These classes are located in the `hgui::kernel namespace` and are defined in the header file `Iterator.hpp`.
 
 # Table of Contents
 
