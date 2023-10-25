@@ -21,10 +21,13 @@ The `ConstIterator` class provides a const iterator for iterating over elements 
 
 - `T`: Type of the elements in the collection.
 
-## Member Functions
+## Constructors
 
 - `ConstIterator() noexcept`: Default constructor.
 - `ConstIterator(const T* ptr) noexcept`: Constructor with a pointer parameter.
+
+## Member Functions
+
 - `const reference operator*() const noexcept`: Dereference operator.
 - `const pointer operator->() const noexcept`: Arrow operator.
 - `const reference operator[](const difference_type offset) const noexcept`: Subscript operator.
@@ -63,10 +66,13 @@ The `ConstReverseIterator` class provides a const reverse iterator for iterating
 
 - `T`: Type of the elements in the collection.
 
-## Member Functions
+## Constructors
 
 - `ConstReverseIterator() noexcept`: Default constructor.
 - `ConstReverseIterator(const T* ptr) noexcept`: Constructor with a pointer parameter.
+
+## Member Functions
+
 - `const reference operator*() const noexcept`: Dereference operator.
 - `const pointer operator->() const noexcept`: Arrow operator.
 - `const reference operator[](const difference_type offset) const noexcept`: Subscript operator.
@@ -105,10 +111,13 @@ The `Iterator` class provides a non-const iterator for iterating over elements o
 
 - `T`: Type of the elements in the collection.
 
-## Member Functions
+## Constructors
 
 - `Iterator() noexcept`: Default constructor.
 - `Iterator(T* ptr) noexcept`: Constructor with a pointer parameter.
+
+## Member Functions
+
 - `reference operator*() const noexcept`: Dereference operator.
 - `pointer operator->() const noexcept`: Arrow operator.
 - `reference operator[](const difference_type offset) const noexcept`: Subscript operator.
@@ -147,10 +156,13 @@ The `ReverseIterator` class provides a non-const reverse iterator for iterating 
 
 - `T`: Type of the elements in the collection.
 
-## Member Functions
+## Constructors
 
 - `ReverseIterator() noexcept`: Default constructor.
 - `ReverseIterator(T* ptr) noexcept`: Constructor with a pointer parameter.
+
+## Member Functions
+
 - `reference operator*() const noexcept`: Dereference operator.
 - `pointer operator->() const noexcept`: Arrow operator.
 - `reference operator[](const difference_type offset) const noexcept`: Subscript operator.
