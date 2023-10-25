@@ -178,6 +178,3 @@ for (; it != /* end reverse iterator */; it++) {
 >**Note**: In the "Example Usage" section, make sure to replace `/* initialize reverse iterator */` and `/* end reverse iterator */` with actual code that initializes and specifies the end of your `ReverseIterator`.
 
 ---
-
-
---- 
