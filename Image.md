@@ -1,6 +1,6 @@
 # Image
 
-The `Image` class in the `hgui::kernel` namespace is designed for loading, storing, and manipulating image data. It encapsulates image data in the form of a structure (`ImageData`) and provides functions for loading and saving images. The class is defined in the header file `Image.h`.
+The `Image` class in the `hgui::kernel` namespace is designed for loading, storing, and manipulating image data. It encapsulates image data in the form of a structure (`ImageData`) and provides functions for loading and saving images. The class is defined in the header file `Image.h` and use the [stb](https://github.com/nothings/stb) library.
 
 ## `ImageData` Structure
 
