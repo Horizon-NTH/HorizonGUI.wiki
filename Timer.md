@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `Timer` class in the `hgui` namespace provides functionality for measuring time intervals. It allows you to start, stop, reset, and retrieve the elapsed time. The class uses the high-resolution clock for precise time measurements. The class definition is located in the header file `Timer.h`.
+The `Timer` class in the `hgui` namespace provides functionality for measuring time intervals. It allows you to start, stop, reset, and retrieve the elapsed time. The class uses the high-resolution clock for precise time measurements. The class definition is located in the header file [`Timer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Timer.h).
 
 ## Constructors
 
