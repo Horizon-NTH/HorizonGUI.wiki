@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `Window` class in the `hgui::kernel` namespace provides functionality for creating and managing graphical windows. It allows you to specify window properties such as name, size, position, icon, monitor, and options. The class is defined in the header file `Window.h` and uses [GLFW](https://www.glfw.org).
+The `Window` class in the `hgui::kernel` namespace provides functionality for creating and managing graphical windows. It allows you to specify window properties such as name, size, position, icon, monitor, and options. The class is defined in the header file [`Window.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Window.h) and uses [GLFW](https://www.glfw.org).
 
 ## Constructors
 
