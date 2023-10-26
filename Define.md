@@ -1,6 +1,6 @@
 # Introduction
 
-In this section, we document various code constructs that include macros, enumerations (enums), typedefs, and associated constants used in the `hgui` library. All those definitions can be found mainely in the header file `Define.h`.
+In this section, we document various code constructs that include macros, enumerations (enums), typedefs, and associated constants used in the `hgui` library. All those definitions can be found mainely in the header file [`Define.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Define.h).
 
 # Table of Contents
 
