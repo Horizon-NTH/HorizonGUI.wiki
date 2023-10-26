@@ -1,6 +1,6 @@
 # Introduction
 
-We've implemented a mathematically oriented vector. This class is located in the `hgui::kernel` namespace and are defined in the header file `Vector.hpp` and use the [Iterator](https://github.com/Horizon-NTH/HorizonGUI/wiki/Iterator) classes found in the header `Iterator.hpp`.
+We've implemented a mathematically oriented vector. This class is located in the `hgui::kernel` namespace and are defined in the header file [`Vector.hpp`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Vector.hpp) and use the [Iterator](https://github.com/Horizon-NTH/HorizonGUI/wiki/Iterator) classes.
 
 # Table of Contents
 
