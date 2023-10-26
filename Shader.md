@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `Shader` class in the `hgui::kernel` namespace facilitates the creation, management, and utilization of shader programs. It is capable of loading and using vertex, fragment, and geometry shaders in your rendering pipeline. The class is defined in the header file `Shader.h`.
+The `Shader` class in the `hgui::kernel` namespace facilitates the creation, management, and utilization of shader programs. It is capable of loading and using vertex, fragment, and geometry shaders in your rendering pipeline. The class is defined in the header file [`Shader.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Shader.h).
 
 ## Constructors
 
