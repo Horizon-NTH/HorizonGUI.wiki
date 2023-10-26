@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `Monitor` class in the `hgui::kernel` namespace provides essential functionality for retrieving information about a monitor. It encapsulates properties such as monitor size, position, and name. The class can be found in the header file `Monitor.h` and uses [GLFW](https://www.glfw.org).
+The `Monitor` class in the `hgui::kernel` namespace provides essential functionality for retrieving information about a monitor. It encapsulates properties such as monitor [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), and name. The class can be found in the header file `Monitor.h` and uses [GLFW](https://www.glfw.org).
 
 ## Constructors
 
@@ -12,11 +12,11 @@ The `Monitor` class in the `hgui::kernel` namespace provides essential functiona
 
 - `GLFWmonitor* get_monitorPTR() const`: Retrieves the [GLFW monitor pointer](https://www.glfw.org/docs/latest/group__monitor.html#ga8d9efd1cde9426692c73fe40437d0ae3) associated with this `Monitor` object.
 
-- `const size& get_size() const`: Retrieves the size of the monitor.
+- `const size& get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the monitor.
 
 - `std::string get_name() const`: Retrieves the name of the monitor.
 
-- `const point& get_position() const`: Retrieves the position of the monitor.
+- `const point& get_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the monitor.
 
 ## Example Usage
 
