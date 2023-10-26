@@ -19,11 +19,11 @@ The `ImageData` structure represents essential information about an image, inclu
 
 ## Member Functions
 
-- `const ImageData& get_data() const`: Retrieves the image data stored in the `Image` object.
+- `const ImageData& get_data() const`: Retrieves the [image data](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image#imagedata-structure) stored in the `Image` object.
 
-- `void set_data(const ImageData& newData)`: Sets the image data in the `Image` object to the provided `ImageData` structure.
+- `void set_data(const ImageData& newData)`: Sets the [image data](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image#imagedata-structure) in the `Image` object to the provided `ImageData` structure.
 
-- `size get_size() const`: Retrieves the size of the image (dimension).
+- `size get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the image (dimension).
 
 - `void load_image()`: Loads the image from the specified file path into the `Image` object.
 
