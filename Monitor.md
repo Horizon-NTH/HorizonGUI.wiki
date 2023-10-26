@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `Monitor` class in the `hgui::kernel` namespace provides essential functionality for retrieving information about a monitor. It encapsulates properties such as monitor [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), and name. The class can be found in the header file `Monitor.h` and uses [GLFW](https://www.glfw.org).
+The `Monitor` class in the `hgui::kernel` namespace provides essential functionality for retrieving information about a monitor. It encapsulates properties such as monitor [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), and name. The class can be found in the header file [`Monitor.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Monitor.h) and uses [GLFW](https://www.glfw.org).
 
 ## Constructors
 
