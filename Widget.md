@@ -26,9 +26,9 @@ The `Widget` class in the `hgui::kernel` namespace is a fundamental component de
 
 ## Static Functions
 
-- `static void bind(const std::variant<std::shared_ptr<Widget>, std::string, std::vector<std::string>>& widgets, const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>>& action, const std::function<void()>& function)`: Binds an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) action  or (...) to a specific widget, a group of widgets, or widgets based on their tags.
+- `static void bind(const std::variant<std::shared_ptr<Widget>, std::string, std::vector<std::string>>& widgets, const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>>& action, const std::function<void()>& function)`: Binds an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) action  or [inputs combination](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) to a specific widget, a group of widgets, or widgets based on their tags.
 
-- `static void unbind(const std::variant<std::shared_ptr<Widget>, std::string, std::vector<std::string>>& widgets, const std::variant<inputs, std. pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: Unbinds a previously bound [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) action  or (...) from one or more widgets.
+- `static void unbind(const std::variant<std::shared_ptr<Widget>, std::string, std::vector<std::string>>& widgets, const std::variant<inputs, std. pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: Unbinds a previously bound [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) action  or [inputs combination](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) from one or more widgets.
 
 - `static void active(const std::vector<std::string>& tags = {})`: Activates widgets based on their [tags](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-manager), allowing you to specify which group of widgets should be active.
 
