@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `Texture` class in the `hgui::kernel` namespace is designed for handling 2D textures. It provides the ability to load, manage, and use textures in rendering. The class encapsulates a texture ID, along with an associated image, and facilitates texture binding. The class is defined in the header file [`Texture.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Texture.h).
+The `Texture` class in the `hgui::kernel` namespace is designed for handling 2D [textures](https://www.khronos.org/opengl/wiki/Texture). It provides the ability to load, manage, and use textures in rendering. The class encapsulates a texture ID, along with an associated image, and facilitates texture binding. The class is defined in the header file [`Texture.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Texture.h).
 
 ## Constructors
 
