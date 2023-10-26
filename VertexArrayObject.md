@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `VertexArrayObject` class in the `hgui::kernel` namespace provides a mechanism for creating and managing [OpenGL Vertex Array Objects](https://www.khronos.org/opengl/wiki/Tutorial2:_VAOs,_VBOs,_Vertex_and_Fragment_Shaders_(C_/_SDL)) (VAOs). VAOs are an essential part of modern OpenGL rendering pipelines and help organize vertex data efficiently. This class facilitates the creation, binding, and unbinding of VAOs. The class is designed to work with OpenGL for rendering and requires an active OpenGL context. The class is defined inside the header file `VertexArrayObject.h`.
+The `VertexArrayObject` class in the `hgui::kernel` namespace provides a mechanism for creating and managing [OpenGL Vertex Array Objects](https://www.khronos.org/opengl/wiki/Tutorial2:_VAOs,_VBOs,_Vertex_and_Fragment_Shaders_(C_/_SDL)) (VAOs). VAOs are an essential part of modern OpenGL rendering pipelines and help organize vertex data efficiently. This class facilitates the creation, binding, and unbinding of VAOs. The class is designed to work with OpenGL for rendering and requires an active OpenGL context. The class is defined inside the header file [`VertexArrayObject.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/VertexArrayObject.h).
 
 ## Constructors
 
