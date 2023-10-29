@@ -13,7 +13,7 @@ The `ImageData` structure represents essential information about an image, inclu
 
 ## Constructors
 
-- `Image(const std::string& imagePath)`: Constructs an `Image` object by specifying the path to the image file. The constructor initializes the image with default data.
+- `explicit Image(const std::string& imagePath)`: Constructs an `Image` object by specifying the path to the image file. The constructor initializes the image with default data.
 
 - `Image(const std::string& imagePath, const ImageData& data)`: Constructs an `Image` object by specifying both the path to the image file and an `ImageData` structure to initialize the image with specific data.
 
