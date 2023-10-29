@@ -6,7 +6,7 @@ The `Monitor` class in the `hgui::kernel` namespace provides essential functiona
 
 ## Constructors
 
-- `Monitor(GLFWmonitor* monitorPTR)`: Constructs a `Monitor` object using a pointer to a [GLFW monitor](https://www.glfw.org/docs/latest/monitor_guide.html).
+- `explicit Monitor(GLFWmonitor* monitorPTR)`: Constructs a `Monitor` object using a pointer to a [GLFW monitor](https://www.glfw.org/docs/latest/monitor_guide.html).
 
 ## Member Functions
 
