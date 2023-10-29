@@ -39,6 +39,8 @@ The `BufferManager` class, operating in DYNAMIC mode, is a versatile tool for ma
 
 >**Note**: In the "Example Usage" section, we demonstrate how to create a buffer with the `BufferManager` class in DYNAMIC mode.
 
+---
+
 ## STATIC API Version
 
 ### Overview
