@@ -4,6 +4,8 @@
 
 The `TagManager` class in the `hgui` namespace is a utility class that provides functionality to manage and organize tags within your application. Tags can be associated with various elements, such as widgets, to categorize and group them. This class allows you to create, retrieve, and set the current tag. It's a useful tool for implementing features like rendering specific groups of elements or applying effects to elements with certain tags. The class is defined as a static class in the header file [`TagManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/TagManager.h).
 
+>**Note**: The library use by default a tag that englobe all the widgets until you add your customs owns. You can find the id of this main tag [here](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#tag).
+
 ## Member Functions
 
 - `static std::string create_tag(const std::string& newTag)`: Creates a new tag with the provided name.
