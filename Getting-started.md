@@ -1,0 +1,143 @@
+# Getting Started with HGUI
+
+## Table of Contents
+
+1. [Including the HGUI Header](#including-the-hgui-header)
+2. [Link the library](#link-the-library)
+3. [Initializing HGUI](#initializing-hgui)
+4. [Terminating HGUI](#terminating-hgui)
+5. [Creating a Window](#creating-a-window)
+6. [Creating Widgets](#creating-widgets)
+7. [Processing Binds](#processing-binds)
+8. [Example](#example)
+
+## Including the HGUI Header
+
+In your application's source files where you intend to use HGUI, make sure to include HGUI's header file:
+
+```cpp
+#include <hgui/HorizonGUI.h>
+```
+
+This header provides access to all the constants, types, functions and classes of the HGUI API.
+
+## Link the library
+
+In you application project you must link all the `.lib` file loacted in the `bin` folder.
+
+## Initializing HGUI
+
+To use HGUI functions and classes, you must initialize the library by calling the [`init`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function#init) function:
+
+```cpp
+hgui::init();
+```
+
+HGUI's initialization sets up various resources and prepares for window and widget creation.
+
+## Terminating HGUI
+
+When you're done using HGUI, typically just before your application exits, you should terminate HGUI by calling the [`end`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function#end) function:
+
+```cpp
+hgui::end();
+```
+
+This will clean up resources, destroy any windows, leave render loop and release other resources allocated by HGUI. After this call, you must initialize HGUI again before using any HGUI functions that require it.
+
+## Creating a Window
+
+Before using any function or classes related to any widgets in your application you must have an active window that you can create by using the [`WindowManager`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window-Manager):
+
+```cpp
+auto myIcon = hgui::image_loader(path/to/your/icon.png)
+// DYNAMIC API
+auto window = hgui::WindowManager("myWindow", hgui::size(1920, 1080), hgui::point(0), myIcon);
+
+// STATIC API
+auto windowID = get_unique_id();
+hgui::WindowManager(windowID, "myWindow", hgui::size(1920, 1080), hgui::point(0), myIcon);
+```
+
+## Creating Widgets
+
+Widgets are the building blocks of your user interface. HGUI provides a variety of widgets, including buttons, labels, canvas, and more. Use the following functions to create and manipulate widgets:
+
+```cpp
+// DYNAMIC API
+auto button = hgui::WindowManager(myFunction, hgui::size(200, 100), hgui::point(640, 256));
+
+// STATIC API
+auto buttonID = get_unique_id();
+hgui::WindowManager(buttonID, myFunction, hgui::size(200, 100), hgui::point(640, 256));
+```
+
+## Processing Binds
+
+Widgets can be bound to specific actions, such as button clicks or mouse movement. Use the following functions to bind actions:
+
+```cpp
+// Keyboard bind
+hgui::KeyBoardManager::bind(hgui::KeyBoardAction(hgui::keys::A, hgui::PRESS), myFunction); // myFunction will be called when the key A is pressed
+
+// Mouse bind
+myWidget->bind(hgui::inputs::OVER, myFunction) // myFunction will be called when the mouse is over myWIdget
+
+hgui::MouseManager::bind(hgui::MouseAction(hgui::buttons::LEFT, hgui::RELEASE), myFunction); // myFunction will be called when the left button of the 
+                                                                                             // mouse is released
+```
+
+## Example
+
+Now that you have read this, it's possible to create a simple program using the DYNAMIC API:
+
+```cpp
+#include <hgui/HorizonGUI.h>
+
+int main()
+{
+    hgui::init(); // Library initialization
+
+    auto monitor = hgui::MonitorManager::get_primary_monitor(); // Get the primary monitor
+
+    auto window = hgui::WindowManager("FirstHGUIApp",, monitor->get_size(), hgui::point(0)); // Create a window with the size of the monitor
+
+    auto button = hgui::ButtonManager::create(hgui::end, hgui::size(200, 100), hgui::point(0)); // Create a button to close the application
+    button->set_position(hgui::point(50_em) - button->get_size() / 2.0f); // Place the button exactly at the center of the window
+
+    hgui::Widget::active(); // Active all widgets (here only our button)
+
+    hgui::Renderer::draw(); // Draw all widgets (here only our button)
+
+    hgui::Renderer::loop(); // Begin the render loop
+    return 0;
+]
+```
+
+Or if you prefer the STATIC API:
+
+```cpp
+#include <hgui/HorizonGUI.h>
+
+int main()
+{
+    hgui::init(); // Library initialization
+
+    auto monitor = hgui::MonitorManager::get_primary_monitor(); // Get the primary monitor
+
+    auto windowID = hgui::get_unique_id();
+    hgui::WindowManager(windowID, "FirstHGUIApp",, monitor->get_size(), hgui::point(0)); // Create a window with the size of the monitor
+
+    auto buttonID = hgui::get_unique_id();
+    hgui::ButtonManager::create(buttonID, hgui::end, hgui::size(200, 100), hgui::point(0)); // Create a button to close the application
+    hgui::ButtonManager::get(buttonID)->set_position(hgui::point(50_em) - button->get_size() / 2.0f); // Place the button exactly at the center of the 
+                                                                                                      // window
+
+    hgui::Widget::active(); // Active all widgets (here only our button)
+
+    hgui::Renderer::draw(); // Draw all widgets (here only our button)
+
+    hgui::Renderer::loop(); // Begin the render loop
+    return 0;
+]
+```
