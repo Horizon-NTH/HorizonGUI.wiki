@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `BufferManager` class, operating in DYNAMIC mode, is a versatile tool for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. In this mode, it allows you to create buffers on the fly. The class can be found inside the header file [`BufferManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
+The `BufferManager` class, located in the `hgui` namespace, operating in DYNAMIC mode, is a versatile tool for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. In this mode, it allows you to create buffers on the fly. The class can be found inside the header file [`BufferManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
 
 >**Note**: The DYNAMIC `BufferManager` allows you to create buffers on the fly and store them as needed. These buffers are not kept permanently and are the responsibility of the user to manage and clear as required.
 
