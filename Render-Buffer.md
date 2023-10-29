@@ -12,11 +12,11 @@ The `RenderBuffer` class in the `hgui::kernel` namespace provides a mechanism fo
 
 ## Member Functions
 
-- `void bind()`: Binds the Render Buffer to the current OpenGL context, making it the active Render Buffer for subsequent operations.
+- `void bind() const`: Binds the Render Buffer to the current OpenGL context, making it the active Render Buffer for subsequent operations.
 
-- `void unbind()`: Unbinds the currently bound Render Buffer, restoring the default state for operations.
+- `void unbind() const`: Unbinds the currently bound Render Buffer, restoring the default state for operations.
 
-- `void create_depth_stencil()`: Creates a depth and stencil attachment for the Render Buffer, making it suitable for depth and stencil information storage.
+- `void create_depth_stencil() const`: Creates a depth and stencil attachment for the Render Buffer, making it suitable for depth and stencil information storage.
 
 - `GLuint get_id() const`: Retrieves the ID of the Render Buffer.
 
