@@ -1,31 +1,33 @@
+Your main wiki page looks good, but here are a few suggestions to make it even more informative and user-friendly:
+
 # Introduction
 
-**HorizonGUI** is a free, Open Source, multi-platform GUI library made in OpenGL. It provides a simple API for creating windows, widgets, and easily handle binds. It also provides differentes API type to adapt to each developers.
+**HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL. It provides a simple and versatile API for creating windows, widgets, and managing binds. With different API types available, it adapts to the needs of individual developers.
 
->**Note**: The library is mainly maintained under Windows, but can also run under Linux.
+> **Note**: While the library is primarily maintained under Windows, it is also compatible with Linux.
 
 # Documentation
 
-- First if you still not haved install the library, please read [this](https://github.com/Horizon-NTH/HorizonGUI#readme).
+- If you haven't already installed the library, please refer to the [installation guide](https://github.com/Horizon-NTH/HorizonGUI#readme) in the main repository.
 
-- [Getting started](https://github.com/Horizon-NTH/HorizonGUI/wiki/Getting-started) is a guide for users new to HGUI. It takes you through how to write a small but complete program.
+- [Getting Started](https://github.com/Horizon-NTH/HorizonGUI/wiki/Getting-started): This guide is perfect for users new to HGUI and takes you through creating a small but complete program.
 
-- Then you can check all the others wiki page to find all the information you need about the library.
+- Explore the [Wiki Pages](https://github.com/Horizon-NTH/HorizonGUI/wiki) for comprehensive information about using the library, its features, and advanced topics.
 
-- You can also see other project that use the library to see how to use it:
-   - [FractalExplorer](https://github.com/Horizon-NTH/FractalExplorer)
-   - [SpaceInvaders](https://github.com/Horizon-NTH/SpaceInvaders)
+- To see practical examples of projects that use the library, check out:
+  - [FractalExplorer](https://github.com/Horizon-NTH/FractalExplorer)
+  - [SpaceInvaders](https://github.com/Horizon-NTH/SpaceInvaders)
 
 # Dependencies
 
-* **[OpenGL](https://www.opengl.org)** is used for all graphics in the application.
+- **[OpenGL](https://www.opengl.org)**: HorizonGUI utilizes OpenGL for all graphics within your applications.
 
-* **[GLFW](https://www.glfw.org)** is used to create windows, contexts and handle user input.
+- **[GLFW](https://www.glfw.org)**: GLFW is used to create windows, contexts, and handle user input efficiently.
 
-* **[Glad](https://glad.dav1d.de)** is used to load OpenGL functions.
+- **[Glad](https://glad.dav1d.de)**: Glad is employed to load OpenGL functions seamlessly.
 
-* **[Freetype](https://freetype.org/index.html)** is used to load fonts and render text.
+- **[Freetype](https://freetype.org/index.html)**: For text rendering and font loading, Freetype is used.
 
-* **[STB](https://github.com/nothings/stb)** is used to load and save images.
+- **[STB](https://github.com/nothings/stb)**: STB library is used for loading and saving images with ease.
 
-* **[GLM](https://glm.g-truc.net/0.9.9/index.html)** is used for mathematical operations.
+- **[GLM](https://glm.g-truc.net/0.9.9/index.html)**: GLM serves as the library for various mathematical operations.
