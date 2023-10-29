@@ -86,7 +86,111 @@ In this section, we document various code constructs that include macros, enumer
 ```cpp
 enum class keys
 {
-    // ... (Key definitions)
+    UNKNOWN,
+    ESCAPE,
+    F1,
+    F2,
+    F3,
+    F4,
+    F5,
+    F6,
+    F7,
+    F8,
+    F9,
+    F10,
+    F11,
+    F12,
+    PRINT_SCREEN,
+    INSERT,
+    BACKSPACE,
+    SQUARE,
+    AMPERSAND,
+    E_WITH_ACUTE,
+    QUOTATION,
+    APOSTROPHE,
+    LEFT_BRACKET,
+    MINUS,
+    E_WITH_GRAVE,
+    UNDERSCORE,
+    C_WITH_CEDILLA,
+    A_WITH_GRAVE,
+    RIGHT_BRACKET,
+    EQUAL,
+    REMOVE,
+    TAB,
+    A,
+    Z,
+    E,
+    R,
+    T,
+    Y,
+    U,
+    I,
+    O,
+    P,
+    CIRCUMFLEX,
+    DOLLAR,
+    ASTERISK,
+    CAPS_LOCK,
+    Q,
+    S,
+    D,
+    F,
+    G,
+    H,
+    J,
+    K,
+    L,
+    M,
+    U_WITH_GRAVE,
+    ENTER,
+    LEFT_SHIFT,
+    SIGN,
+    W,
+    X,
+    C,
+    V,
+    B,
+    N,
+    COMMA,
+    SEMICOLON,
+    COLON,
+    EXCLAMATION_MARK,
+    RIGHT_SHIFT,
+    LEFT_CONTROL,
+    WINDOWS,
+    LEFT_ALT,
+    SPACE,
+    RIGHT_ALT,
+    RIGHT_CONTROL,
+    RIGHT,
+    LEFT,
+    DOWN,
+    UP,
+    PAGE_UP,
+    PAGE_DOWN,
+    HOME,
+    END,
+    PAUSE,
+    SCROLL_LOCK,
+    NUM_LOCK,
+    KP_0,
+    KP_1,
+    KP_2,
+    KP_3,
+    KP_4,
+    KP_5,
+    KP_6,
+    KP_7,
+    KP_8,
+    KP_9,
+    KP_DECIMAL,
+    KP_DIVIDE,
+    KP_MULTIPLY,
+    KP_SUBTRACT,
+    KP_ADD,
+    KP_ENTER,
+    KP_EQUAL
 };
 ```
 
@@ -97,7 +201,15 @@ enum class keys
 ```cpp
 enum class buttons
 {
-    // ... (Button definitions)
+	LEFT,
+	RIGHT,
+	MIDDLE,
+	BUTTON_3,
+	BUTTON_4,
+	BUTTON_5,
+	BUTTON_6,
+	BUTTON_7,
+	BUTTON_8
 };
 ```
 
@@ -108,7 +220,12 @@ enum class buttons
 ```cpp
 enum class inputs
 {
-    // ... (Input event definitions)
+    	OVER,
+	NOVER,
+	MOTION,
+	SCROLL,
+	SCROLL_UP,
+	SCROLL_DOWN
 };
 ```
 
@@ -119,7 +236,9 @@ enum class inputs
 ```cpp
 enum class actions
 {
-    // ... (Action definitions)
+    	PRESS,
+	REPEAT,
+	RELEASE
 };
 ```
 
@@ -130,7 +249,9 @@ enum class actions
 ```cpp
 enum class effects
 {
-    // ... (Effect definitions)
+    	CLASSIC,
+	BLURRED,
+	NEGATIVE
 };
 ```
 
@@ -141,7 +262,16 @@ enum class effects
 ```cpp
 enum class options
 {
-    // ... (Window option definitions)
+    	RESIZABLE,
+	VISIBLE,
+	DECORATED,
+	FOCUSED,
+	AUTO_ICONIFY,
+	FLOATING,
+	MAXIMIZED,
+	CENTER_CURSOR,
+	FOCUS_ON_SHOW,
+	SCALE_TO_MONITOR
 };
 ```
 
@@ -152,7 +282,10 @@ enum class options
 ```cpp
 enum class channels
 {
-    // ... (Channel definitions)
+    	GREYSCALE,
+	GREYSCALE_ALPHA,
+	RGB,
+	RGBA
 };
 ```
 
@@ -163,7 +296,9 @@ enum class channels
 ```cpp
 enum class state
 {
-    // ... (State definitions)
+   	NORMAL,
+	HOVER,
+	PRESS
 };
 ```
 
@@ -174,7 +309,12 @@ enum class state
 ```cpp
 enum class cursors
 {
-    // ... (Cursor type definitions)
+    	ARROW,
+	IBEAM,
+	CROSSHAIR,
+	HAND,
+	HRESIZE,
+	VRESIZE
 };
 ```
 
