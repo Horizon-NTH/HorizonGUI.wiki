@@ -16,15 +16,15 @@ The `FrameBuffer` class in the `hgui::kernel` namespace provides a means to work
 
 - `void unbind() const`: Unbinds the currently bound Framebuffer, restoring the default state for rendering operations.
 
-- `void clear()`: Clears the contents of the Framebuffer, typically used to clear the color, depth, and stencil attachments.
+- `void clear() const`: Clears the contents of the Framebuffer, typically used to clear the color, depth, and stencil attachments.
 
 - `GLuint get_id() const`: Retrieves the ID of the Framebuffer.
 
 - `bool is_complete() const`: Checks if the Framebuffer is complete and ready for rendering.
 
-- `void attach_texture(const std::shared_ptr<Texture>& texture)`: Attaches a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) to the Framebuffer, enabling rendering into the provided texture.
+- `void attach_texture(const std::shared_ptr<Texture>& texture) const`: Attaches a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) to the Framebuffer, enabling rendering into the provided texture.
 
-- `void attach_render_buffer(const std::shared_ptr<RenderBuffer>& renderBuffer)`: Attaches a [Render Buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Render-Buffer) to the Framebuffer, allowing depth and stencil information storage.
+- `void attach_render_buffer(const std::shared_ptr<RenderBuffer>& renderBuffer) const`: Attaches a [Render Buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Render-Buffer) to the Framebuffer, allowing depth and stencil information storage.
 
 ## Example Usage
 
