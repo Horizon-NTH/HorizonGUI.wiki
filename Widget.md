@@ -8,7 +8,7 @@ The `Widget` class in the `hgui::kernel` namespace is a fundamental component de
 
 - `Widget(const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position, const color& color)`: Constructs a `Widget` object with the specified rendering [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), and [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color).
 
-- `~Widget()`: Destructs the `Widget`, releasing associated resources.
+- `virtual ~Widget()`: Destructs the `Widget`, releasing associated resources.
 
 ## Member Functions
 
