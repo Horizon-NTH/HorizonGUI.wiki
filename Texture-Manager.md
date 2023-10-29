@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `TextureManager` class, operating in DYNAMIC mode, provides a dynamic way to manage [`Texture`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) in your graphical application. In this mode, it allows you to create textures on-the-fly, enabling you to generate and use textures as needed. The class can be found inside the header file [`TextureManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/TextureManager.h).
+The `TextureManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, provides a dynamic way to manage [`Texture`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) in your graphical application. In this mode, it allows you to create textures on-the-fly, enabling you to generate and use textures as needed. The class can be found inside the header file [`TextureManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/TextureManager.h).
 
 >**Note**: The DYNAMIC `TextureManager` allows you to create textures dynamically and use them as needed. These textures are not stored permanently and are the responsibility of the user to manage.
 
@@ -41,7 +41,7 @@ The `TextureManager` class, operating in DYNAMIC mode, provides a dynamic way to
 
 ### Overview
 
-The `TextureManager` class, configured in STATIC mode, is an essential component for managing [`Textures`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) in your graphical application. It allows you to create textures with unique identifiers and stores them for later use. The class can be found inside the header file [`TextureManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/TextureManager.h).
+The `TextureManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Textures`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) in your graphical application. It allows you to create textures with unique identifiers and stores them for later use. The class can be found inside the header file [`TextureManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/TextureManager.h).
 
 >**Note**: The STATIC `TextureManager` enables you to create textures with unique identifiers stored inside the class. These textures are permanent until the user calls the appropriate function to delete them.
 
