@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `Renderer` class, located in the `hgui` namespace, is a fundamental component for rendering and displaying graphical content in your graphical application. This class provides functions for drawing, setting background color, and managing rendering loops. It's responsible for rendering graphics on the screen, including handling post-processing effects. The class can be found in the header file [`Renderer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/Renderer.h).
+The `Renderer` class, located in the `hgui` namespace, is a fundamental component for rendering and displaying graphical content in your graphical application. This class provides functions for drawing, setting background color, and managing rendering loops. It's responsible for rendering graphics on the screen, including handling post-processing effects. The class can be found in the header file [`Renderer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Renderer.h).
 
 ## Member Functions
 
