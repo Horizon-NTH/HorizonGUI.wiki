@@ -55,6 +55,8 @@ The `BufferManager` class, configured in STATIC mode, is an essential component 
 
 - `const std::shared_ptr<kernel::Buffer>& get(const std::string& bufferID)`: Retrieves the [buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) associated with the provided unique identifier.
 
+>**Note**: You can get the default [buffers](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) id with predifined [macro](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#framebuffer).
+
 - `void destroy(const std::initializer_list<std::string>& buffersID = {})`: Destroys the [buffers](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) associated with the provided unique identifiers, or clears all created buffers if no identifiers are specified.
 
 ### Example Usage
