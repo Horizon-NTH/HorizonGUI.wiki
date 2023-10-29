@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `ShaderManager` class, operating in DYNAMIC mode, offers a dynamic way to manage [`Shader`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) in your graphical application. In this mode, it allows you to create shaders on-the-fly, enabling you to generate shaders dynamically as needed. The class can be found inside the header file [`ShaderManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ShaderManager.h).
+The `ShaderManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, offers a dynamic way to manage [`Shader`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) in your graphical application. In this mode, it allows you to create shaders on-the-fly, enabling you to generate shaders dynamically as needed. The class can be found inside the header file [`ShaderManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ShaderManager.h).
 
 >**Note**: The DYNAMIC `ShaderManager` allows you to create shaders dynamically and use them as needed. These shaders are not stored permanently and are the responsibility of the user to manage.
 
@@ -54,7 +54,7 @@ The `ShaderManager` class, operating in DYNAMIC mode, offers a dynamic way to ma
 
 ### Overview
 
-The `ShaderManager` class, configured in STATIC mode, is an essential component for managing [``](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) in your graphical application. It allows you to create shaders with unique identifiers and stores them for later use. The class can be found inside the header file [`ShaderManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ShaderManager.h).
+The `ShaderManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [``](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) in your graphical application. It allows you to create shaders with unique identifiers and stores them for later use. The class can be found inside the header file [`ShaderManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ShaderManager.h).
 
 >**Note**: The STATIC `ShaderManager` enables you to create shaders with unique identifiers stored inside the class. These shaders are permanent until the user calls the appropriate function to delete them.
 
