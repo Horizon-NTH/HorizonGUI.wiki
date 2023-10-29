@@ -20,9 +20,7 @@ The `Character` structure is used to represent individual characters loaded from
 
 ## Constructors
 
-- `Font(const std::string& fontPath)`: Constructs a `Font` object, specifying the file path of the font to be loaded.
-
-- `~Font()`: Destructs the `Font`, releasing associated resources.
+- `explicit Font(const std::string& fontPath)`: Constructs a `Font` object, specifying the file path of the font to be loaded.
 
 ## Member Functions
 
