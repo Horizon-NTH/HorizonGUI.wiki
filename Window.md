@@ -20,11 +20,11 @@ The `Window` class in the `hgui::kernel` namespace provides functionality for cr
 
 - `void set_size(const size& newSize)`: Sets the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the window.
 
-- `const point& get_position()`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the window.
+- `const point& get_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the window.
 
 - `void set_position(const point& newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the window.
 
-- `GLFWwindow* get_windowPTR() const`: Retrieves the pointer to the [GLFW window](https://www.glfw.org/docs/latest/group__window.html#ga3c96d80d363e67d13a41b5d1821f3242).
+- `GLFWwindow* get_window_ptr() const`: Retrieves the pointer to the [GLFW window](https://www.glfw.org/docs/latest/group__window.html#ga3c96d80d363e67d13a41b5d1821f3242).
 
 ## Example Usage
 
