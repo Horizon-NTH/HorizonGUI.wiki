@@ -17,7 +17,7 @@ The `CanvasManager` class, operating in DYNAMIC mode, is a versatile tool for ma
 
 - `std::shared_ptr<hgui::kernel::Canvas> create(const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position, const color& color = HGUI_COLOR_WHITE, float angularRotation = 0.0f)`: Creates a new [canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) with the specified parameters.
 
->**Note**: The shader parameter let you choose if you want to use the default canvas shader by passing nullptr or creating you own shader. If you want to know how work the default shader, please take a look at the [source code](https://github.com/Horizon-NTH/HorizonGUI/blob/master/src/CanvasManager.cpp).
+>**Note**: The shader parameter let you choose if you want to use the default canvas [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) by passing nullptr or creating you own shader. If you want to know how work the default [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/SHader), please take a look at the [source code](https://github.com/Horizon-NTH/HorizonGUI/blob/master/src/CanvasManager.cpp).
 
 ### Example Usage
 
@@ -54,7 +54,7 @@ The `CanvasManager` class, configured in STATIC mode, is an essential component 
 
 - `const std::shared_ptr<hgui::kernel::Canvas>& create(const std::string& canvasID, const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position, const color& color = HGUI_COLOR_WHITE, float angularRotation = 0.0f)`: Creates a new [canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) with a unique identifier and the specified parameters.
 
->**Note**: The shader parameter let you choose if you want to use the default canvas shader by passing nullptr or creating you own shader. If you want to know how work the default shader, please take a look at the [source code](https://github.com/Horizon-NTH/HorizonGUI/blob/master/src/CanvasManager.cpp).
+>**Note**: The shader parameter let you choose if you want to use the default canvas [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) by passing nullptr or creating you own shader. If you want to know how work the default [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/SHader), please take a look at the [source code](https://github.com/Horizon-NTH/HorizonGUI/blob/master/src/CanvasManager.cpp).
 
 - `const std::shared_ptr<hgui::kernel::Canvas>& get(const std::string& canvasID)`: Retrieves the [canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) associated with the provided unique identifier.
 
