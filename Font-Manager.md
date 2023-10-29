@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `FontManager` class, operating in DYNAMIC mode, offers a flexible approach for managing [`Fonts`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font) in your graphical application. In this mode, it allows you to create fonts on-the-fly, enabling dynamic font loading. The class can be found inside the header file [`FontManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/FontManager.h).
+The `FontManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, offers a flexible approach for managing [`Fonts`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font) in your graphical application. In this mode, it allows you to create fonts on-the-fly, enabling dynamic font loading. The class can be found inside the header file [`FontManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/FontManager.h).
 
 >**Note**: The DYNAMIC `FontManager` allows you to create fonts on-the-fly and use them as needed. These fonts are not stored permanently and are the responsibility of the user to manage.
 
@@ -41,7 +41,7 @@ The `FontManager` class, operating in DYNAMIC mode, offers a flexible approach f
 
 ### Overview
 
-The `FontManager` class, configured in STATIC mode, is a critical component for managing [`Fonts`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font) in your graphical application. It allows you to create fonts with unique identifiers and stores them for later use. The class can be found inside the header file [`FontManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/FontManager.h).
+The `FontManager` class, located in the `hgui` namespace and configured in STATIC mode, is a critical component for managing [`Fonts`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font) in your graphical application. It allows you to create fonts with unique identifiers and stores them for later use. The class can be found inside the header file [`FontManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/FontManager.h).
 
 >**Note**: The STATIC `FontManager` enables you to create fonts with unique identifiers stored inside the class. These fonts are permanent until the user calls the appropriate function to delete them.
 
