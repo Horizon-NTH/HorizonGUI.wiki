@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `LabelManager` class, operating in DYNAMIC mode, provides a flexible way to manage [`Labels`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) in your graphical application. In this mode, it allows you to create labels on-the-fly, enabling dynamic label generation. The class can be found inside the header file [`LabelManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/LabelManager.h).
+The `LabelManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, provides a flexible way to manage [`Labels`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) in your graphical application. In this mode, it allows you to create labels on-the-fly, enabling dynamic label generation. The class can be found inside the header file [`LabelManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/LabelManager.h).
 
 >**Note**: The DYNAMIC `LabelManager` allows you to create labels on-the-fly and use them as needed. These labels are not stored permanently and are the responsibility of the user to manage.
 
@@ -44,7 +44,7 @@ The `LabelManager` class, operating in DYNAMIC mode, provides a flexible way to 
 
 ### Overview
 
-The `LabelManager` class, configured in STATIC mode, is an essential component for managing [`Labels`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) in your graphical application. It allows you to create labels with unique identifiers and stores them for later use. The class can be found inside the header file [`LabelManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/LabelManager.h).
+The `LabelManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Labels`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) in your graphical application. It allows you to create labels with unique identifiers and stores them for later use. The class can be found inside the header file [`LabelManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/LabelManager.h).
 
 >**Note**: The STATIC `LabelManager` enables you to create labels with unique identifiers stored inside the class. These labels are permanent until the user calls the appropriate function to delete them.
 
