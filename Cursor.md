@@ -6,7 +6,7 @@ The `Cursor` class in the `hgui::kernel` namespace is designed to work with [GLF
 
 ## Constructors
 
-- `Cursor(cursors standardCursor)`: Constructs a `Cursor` object using a standard [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#cursors).
+- `explicit Cursor(cursors standardCursor)`: Constructs a `Cursor` object using a standard [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#cursors).
 
 - `Cursor(const std::shared_ptr<Image>& customCursor, const point& clickPosition)`: Constructs a `Cursor` object using a custom cursor [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) and click [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point).
 
