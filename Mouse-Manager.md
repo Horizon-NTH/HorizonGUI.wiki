@@ -16,9 +16,9 @@ The `MouseManager` class in the `hgui` namespace provides a convenient interface
 
 - `static void unbind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: Unbinds a previously bound one of the mouses [inputs](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or [actions](#custom-types).
 
-- `static void bind_clickcallback(const std::variant<std::function<void()>, std::function<void(buttons, actions)>>& function)`: Binds a callback function for handling mouse button [clicks](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#buttons).
+- `static void bind_click_callback(const std::variant<std::function<void()>, std::function<void(buttons, actions)>>& function)`: Binds a callback function for handling mouse button [clicks](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#buttons).
 
-- `static void bind_scrollcallback(const std::variant<std::function<void()>, std::function<void(double, double)>>& function)`: Binds a callback function for handling [mouse scroll](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) events.
+- `static void bind_scroll_callback(const std::variant<std::function<void()>, std::function<void(double, double)>>& function)`: Binds a callback function for handling [mouse scroll](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) events.
 
 - `static dvec2 get_position()`: Retrieves the current cursor position as a [dvec2](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#typedefs) vector.
 
