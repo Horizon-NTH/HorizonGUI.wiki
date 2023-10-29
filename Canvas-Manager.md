@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `CanvasManager` class, operating in DYNAMIC mode, is a versatile tool for managing [`Canvases`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) creation in your graphical application. In this mode, it allows you to create canvases on the fly. The class can be found inside the header file [`CanavasManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CanavasManager.h).
+The `CanvasManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, is a versatile tool for managing [`Canvases`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) creation in your graphical application. In this mode, it allows you to create canvases on the fly. The class can be found inside the header file [`CanavasManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CanavasManager.h).
 
 >**Note**: The DYNAMIC `CanvasManager` allows you to create canvases on the fly and store them as needed. These canvases are not kept permanently and are the responsibility of the user to manage and clear as required.
 
@@ -46,7 +46,7 @@ The `CanvasManager` class, operating in DYNAMIC mode, is a versatile tool for ma
 
 ### Overview
 
-The `CanvasManager` class, configured in STATIC mode, is an essential component for managing [`Canvases`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) creation in your graphical application. It allows you to create canvases with unique identifiers, and the `CanvasManager` class stores them for later use. The class can be found inside the header file [`CanavasManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CanavasManager.h)
+The `CanvasManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Canvases`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) creation in your graphical application. It allows you to create canvases with unique identifiers, and the `CanvasManager` class stores them for later use. The class can be found inside the header file [`CanavasManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CanavasManager.h)
 
 >**Note**: The STATIC `CanvasManager` allows you to create canvases with unique identifiers stored inside the class. These canvases are permanent until the user calls the appropriate function to delete them.
 
