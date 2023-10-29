@@ -6,7 +6,7 @@ The `Texture` class in the `hgui::kernel` namespace is designed for handling 2D 
 
 ## Constructors
 
-- `Texture(const std::shared_ptr<Image>& image)`: Constructs a `Texture` object using a shared pointer to an image. The constructor initializes the texture and sets its parameters.
+- `explicit Texture(const std::shared_ptr<Image>& image)`: Constructs a `Texture` object using a shared pointer to an image. The constructor initializes the texture and sets its parameters.
 
 ## Member Functions
 
