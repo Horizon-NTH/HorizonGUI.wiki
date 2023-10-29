@@ -12,7 +12,7 @@ The `Renderer` class, located in the `hgui` namespace, is a fundamental componen
 
 - `void loop()`: Starts the rendering loop, which continuously redraws the graphics on the screen.
 
->**Note**: This function is an infinite loop and the code write it will not be reached until you call the `end` function or all the [windows](https://github.com/Horizon-NTH/HorizonGUI/wiki/WIndow) are destroyed. 
+>**Note**: This function is an infinite loop and the code write it will not be reached until you call the [`end`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function#end) function or all the [windows](https://github.com/Horizon-NTH/HorizonGUI/wiki/WIndow) are destroyed. 
 
 - `void set_background_color(const color& newColor)`: Sets the background color for the rendering.
 
