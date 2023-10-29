@@ -8,8 +8,6 @@ The `Timer` class in the `hgui` namespace provides functionality for measuring t
 
 - `Timer()`: Constructs a `Timer` object.
 
-- `~Timer()`: Destroys the `Timer` object.
-
 ## Member Functions
 
 - `void start()`: Starts the timer, initiating time measurement.
@@ -18,7 +16,7 @@ The `Timer` class in the `hgui` namespace provides functionality for measuring t
 
 - `void reset()`: Resets the timer, setting the elapsed time to zero.
 
-- `double get_time()`: Retrieves the elapsed time in seconds.
+- `double get_time() const`: Retrieves the elapsed time in seconds.
 
 - `bool is_counting() const`: Checks if the timer is actively measuring time.
 
