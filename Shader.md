@@ -12,7 +12,7 @@ The `Shader` class in the `hgui::kernel` namespace facilitates the creation, man
 
 - `const Shader& use() const`: Sets the shader program as the current one for rendering.
 
-- `const GLuint get_id() const`: Retrieves the ID of the shader program.
+- `GLuint get_id() const`: Retrieves the ID of the shader program.
 
 - `const Shader& set_int(const std::string& uniformName, int i) const`: Sets an integer uniform variable in the shader.
 
