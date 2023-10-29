@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `BufferManager` class, located in the `hgui` namespace, operating in DYNAMIC mode, is a versatile tool for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. In this mode, it allows you to create buffers on the fly. The class can be found inside the header file [`BufferManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
+The `BufferManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, is a versatile tool for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. In this mode, it allows you to create buffers on the fly. The class can be found inside the header file [`BufferManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
 
 >**Note**: The DYNAMIC `BufferManager` allows you to create buffers on the fly and store them as needed. These buffers are not kept permanently and are the responsibility of the user to manage and clear as required.
 
@@ -45,7 +45,7 @@ The `BufferManager` class, located in the `hgui` namespace, operating in DYNAMIC
 
 ### Overview
 
-The `BufferManager` class, configured in STATIC mode, is an essential component for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. It allows you to create buffers with unique identifiers and the `BufferManager` class stores them for later use. The class can be found inside the header file [`BufferManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
+The `BufferManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. It allows you to create buffers with unique identifiers and the `BufferManager` class stores them for later use. The class can be found inside the header file [`BufferManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
 
 >**Note**: The STATIC `BufferManager` allows you to create buffers with unique identifier stored inside the class. These buffers are permanently until the user calls the appropriate function to delete them.
 
