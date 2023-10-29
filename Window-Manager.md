@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `WindowManager` class, operating in DYNAMIC mode, provides a flexible way to create and manage [`Windows`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window) in your graphical application. In this mode, it allows you to create windows on-the-fly, enabling you to generate and use windows as needed. The class can be found inside the header file [`WindowManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/WindowManager.h).
+The `WindowManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, provides a flexible way to create and manage [`Windows`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window) in your graphical application. In this mode, it allows you to create windows on-the-fly, enabling you to generate and use windows as needed. The class can be found inside the header file [`WindowManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/WindowManager.h).
 
 >**Note**: The DYNAMIC `WindowManager` allows you to create windows dynamically and use them as needed. These windows are not stored permanently and are the responsibility of the user to manage.
 
@@ -46,7 +46,7 @@ The `WindowManager` class, operating in DYNAMIC mode, provides a flexible way to
 
 ### Overview
 
-The `WindowManager` class, configured in STATIC mode, is an essential component for managing [`Windows`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window) in your graphical application. It allows you to create windows with unique identifiers and stores them for later use. The class can be found inside the header file [`WindowManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/WindowManager.h).
+The `WindowManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Windows`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window) in your graphical application. It allows you to create windows with unique identifiers and stores them for later use. The class can be found inside the header file [`WindowManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/WindowManager.h).
 
 >**Note**: The STATIC `WindowManager` enables you to create windows with unique identifiers stored inside the class. These windows are permanent until the user calls the appropriate function to delete them.
 
