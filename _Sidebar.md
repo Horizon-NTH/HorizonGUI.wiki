@@ -7,7 +7,7 @@
     * [Define](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define)
     * [Renderer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Renderer)
     * [Vectors](https://github.com/Horizon-NTH/HorizonGUI/wiki/vectors)
-  * Widgets Manager
+  * Widgets Manager:
     * [ButtonManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button-Manager)
     * [CanvasManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas-Manager)
     * [LabelManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label-Manager)
