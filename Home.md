@@ -1,5 +1,3 @@
-Your main wiki page looks good, but here are a few suggestions to make it even more informative and user-friendly:
-
 # Introduction
 
 **HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL. It provides a simple and versatile API for creating windows, widgets, and managing binds. With different API types available, it adapts to the needs of individual developers.
@@ -31,3 +29,7 @@ Your main wiki page looks good, but here are a few suggestions to make it even m
 - **[STB](https://github.com/nothings/stb)**: STB library is used for loading and saving images with ease.
 
 - **[GLM](https://glm.g-truc.net/0.9.9/index.html)**: GLM serves as the library for various mathematical operations.
+
+# License
+
+HorizonGUI is licensed under the [MIT license](https://github.com/Horizon-NTH/HorizonGUI/blob/master/LICENSE).
