@@ -6,26 +6,26 @@
     * [Function](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function)
     * [Define](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define)
     * [Renderer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Renderer)
-  * Class Managers:
-    // Resource Manager
+    * [Vectors](https://github.com/Horizon-NTH/HorizonGUI/wiki/vectors)
+  * Widgets Manager
+    * [ButtonManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button-Manager)
+    * [CanvasManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas-Manager)
+    * [LabelManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label-Manager)
+    * [SpriteManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite-Manager)
+  * Resource Managers:
     * [ShaderManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader-Manager)
     * [TextureManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture-Manager)
     * [BufferManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer-Manager)
     * [FontManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font-Manager)
-    // Object Manager
+  * Input Managers:
+    * [KeyboardManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Keyboard-Manager)
+    * [MouseManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager)
+  * Other Managers:
     * [TagManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-Manager)
     * [TaskManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Task-Manager)
     * [CursorManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor-Manager)
     * [MonitorManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Monitor-Manager)
     * [WindowManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window-Manager)
-    // Inputs Manager
-    * [KeyboardManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Keyboard-Manager)
-    * [MouseManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager)
-    // Widgets Manager
-    * [ButtonManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button-Manager)
-    * [CanvasManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas-Manager)
-    * [LabelManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label-Manager)
-    * [SpriteManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite-Manager)
   * Widgets:
     * [Widget](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget)
     * [Button](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button)
@@ -46,7 +46,6 @@
     * [Texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture)
     * [Timer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Timer)
     * [Vector](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector)
-    * [Vectors](https://github.com/Horizon-NTH/HorizonGUI/wiki/vectors)
     * [Vertex Array Object](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vertex-Array-Object)
     * [Vertex Buffer Object](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vertex-Buffer-Object)
     * [Window](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window)
