@@ -2,14 +2,20 @@
 
 ## Table of Contents
 
-1. [Including the HGUI Header](#including-the-hgui-header)
-2. [Link the library](#link-the-library)
-3. [Initializing HGUI](#initializing-hgui)
-4. [Terminating HGUI](#terminating-hgui)
-5. [Creating a Window](#creating-a-window)
-6. [Creating Widgets](#creating-widgets)
-7. [Processing Binds](#processing-binds)
-8. [Example](#example)
+1. [API Type](#api-type)
+2. [Including the HGUI Header](#including-the-hgui-header)
+3. [Link the library](#link-the-library)
+4. [Initializing HGUI](#initializing-hgui)
+5. [Terminating HGUI](#terminating-hgui)
+6. [Creating a Window](#creating-a-window)
+7. [Creating Widgets](#creating-widgets)
+8. [Processing Binds](#processing-binds)
+9. [Example](#example)
+
+## API Type
+
+The API currently has two versions: one called DYNAMIC, and the other called STATIC. The API type is chosen at compile time, and if you want to change it, you will need to recompile the library by following these [instructions](https://github.com/Horizon-NTH/HorizonGUI#installation-instructions).  
+The only difference between these two APIs is for Manager classes. In STATIC mode, the Manager classes will create and store the widgets or resources they are associated with, but in the DYNAMIC mode, these classes will only create them, and it's the responsibility of the user to manage them.
 
 ## Including the HGUI Header
 
