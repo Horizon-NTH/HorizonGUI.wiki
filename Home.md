@@ -1,3 +1,5 @@
+![HorizonGUI Logo](https://github.com/Horizon-NTH/HorizonGUI/blob/master/assets/HorizonGUI.svg)
+
 # Introduction
 
 **HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL. It provides a simple and versatile API for creating windows, widgets, and managing binds. With different API types available, it adapts to the needs of individual developers.
@@ -10,7 +12,7 @@
 
 - [Getting Started](https://github.com/Horizon-NTH/HorizonGUI/wiki/Getting-started): This guide is perfect for users new to HGUI and takes you through creating a small but complete program.
 
-- Explore the [Wiki Pages](https://github.com/Horizon-NTH/HorizonGUI/wiki) for comprehensive information about using the library, its features, and advanced topics.
+- Explore the [Wiki](https://github.com/Horizon-NTH/HorizonGUI/wiki) for comprehensive information about using the library, its features, and advanced topics.
 
 - To see practical examples of projects that use the library, check out:
   - [FractalExplorer](https://github.com/Horizon-NTH/FractalExplorer)
