@@ -23,15 +23,15 @@ The `Drawer` class, part of the `hgui::kernel` namespace, provides a versatile t
 
 ## Constructors
 
-- `Drawer(const std::shared_ptr<Shader>& shader, the point& position, const size& size)`: Constructs a `Drawer` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size).
+- `Drawer(const point& position, const size& size)`: Constructs a `Drawer` object with the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the drawing area.
 
 ## Member Functions
 
-- `void draw_rectangle(const point& topLeftVertex, const point& rightBottomVertex, const color& color, bool fill = true, float thickness = 1.0f)`: Draws a [rectangle](#rectangle) with the specified vertices, [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), fill mode, and line thickness.
+- `void draw_rectangle(const point& topLeftVertex, const point& rightBottomVertex, const color& color, bool fill = true, float thickness = 10.0f)`: Draws a [rectangle](#rectangle) with the specified vertices, [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), fill mode, and line thickness.
 
-- `void draw_triangle(const point& firstVertex, const point& secondVertex, const point& thirdVertex, const color& color, bool fill = true, float thickness = 1.0f)`: Draws a [triangle](#triangle) with the specified vertices, [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), fill mode, and line thickness.
+- `void draw_triangle(const point& firstVertex, const point& secondVertex, const point& thirdVertex, const color& color, bool fill = true, float thickness = 10.0f)`: Draws a [triangle](#triangle) with the specified vertices, [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), fill mode, and line thickness.
 
-- `void draw_circle(const point& centerPosition, float radius, the color& color, bool fill = true, float thickness = 1.0f)`: Draws a [circle](#circle) with the specified center, radius, [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), fill mode, and line thickness.
+- `void draw_circle(const point& centerPosition, float radius, the color& color, bool fill = true, float thickness = 10.0f)`: Draws a [circle](#circle) with the specified center, radius, [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), fill mode, and line thickness.
 
 - `void draw_line(const point& firstVertex, const point& secondVertex, const color& color, float thickness = 1.0f)`: Draws a [line](straight-line) between two specified vertices with the given [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) and thickness.
 
