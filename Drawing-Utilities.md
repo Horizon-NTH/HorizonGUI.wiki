@@ -45,19 +45,34 @@ The `Drawer` class, part of the `hgui::kernel` namespace, provides a versatile t
 
 The `Shape` class, part of the `hgui::kernel::shape` namespace, serves as a base class for different geometric shapes that can be drawn using the [`Drawer`](#drawer) class. It encapsulates common properties and functionality for these shapes. The class is located in the header file [`Shape.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Shape.h).
 
+## ShapeData
+
+`ShapeData` is a typedef that represent differents data that can be stored in function of each shape.
+
+```cpp
+typedef std::variant<
+	std::pair<hgui::point, hgui::point>,			// For rectangle
+	std::pair<hgui::point, HGUI_PRECISION>,			// For circle
+	std::array<hgui::point, 3>,				// For triangle
+	std::tuple<hgui::point, hgui::point, HGUI_PRECISION>	// For line
+> ShapeData;
+```
+
 ## Constructors
 
-- `Shape(bool fill, float thickness, const point& center = {})`: Constructs a `Shape` object with the specified fill mode, thickness, and center position.
+- `Shape(bool fill, float thickness, const color& color, const ShapeData& data)`: Constructs a `Shape` object with the specified fill mode, thickness, [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) and [ShapeData](https://github.com/Horizon-NTH/HorizonGUI/wiki/Drawing-Utilities#shapedata).
 
 ## Member Functions
 
-- `virtual void draw(const std::shared_ptr<Shader>& shader) const = 0`: A pure virtual function that must be implemented by derived shape classes. It defines how the shape is rendered.
+- `virtual void draw(const point& canvasPosition, const size& canvasSize) const = 0`: A pure virtual function that must be implemented by derived shape classes. It defines how the shape is rendered and need the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the canvas area.
 
 - `float get_thickness() const`: Retrieves the thickness of the shape's lines.
 
 - `bool is_fill() const`: Checks whether the shape is filled or not.
 
-- `const point& get_center() const`: Retrieves the center [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the shape.
+- `const color& get_color() const`: Retrieves the [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) of the shape.
+
+- `const ShapeData& get_data() const`: Retrieves the [ShapeData](https://github.com/Horizon-NTH/HorizonGUI/wiki/Drawing-Utilities#shapedata) of the shape.
 
 # Circle
 
@@ -71,7 +86,7 @@ The `Circle` class, part of the `hgui::kernel::shape` namespace, represents a ci
 
 ## Member Functions
 
-- `void draw(const std::shared_ptr<Shader>& shader) const override`: Renders the circle shape using the provided [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader).
+- `void draw(const point& canvasPosition, const size& canvasSize) const override`: Renders the circle shape using the provided [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the canvas area.
 
 # Rectangle
 
@@ -85,7 +100,7 @@ The `Rectangle` class, part of the `hgui::kernel::shape` namespace, represents a
 
 ## Member Functions
 
-- `void draw(const std.shared_ptr<Shader>& shader) const override`: Renders the rectangle shape using the provided [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader).
+- `void draw(const point& canvasPosition, const size& canvasSize) const override`: Renders the rectangle shape using the provided [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the canvas area.
 
 # Straight Line
 
@@ -101,7 +116,7 @@ The `Straight Line` class, part of the `hgui::kernel::shape` namespace, represen
 
 ## Member Functions
 
-- `void draw(const std.shared_ptr<Shader>& shader) const override`: Renders the straight line using the provided [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader).
+- `void draw(const point& canvasPosition, const size& canvasSize) const override`: Renders the straight line using the provided [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the canvas area.
 
 # Triangle
 
@@ -115,4 +130,4 @@ The `Triangle` class, part of the `hgui::kernel::shape` namespace, represents a 
 
 ## Member Functions
 
-- `void draw(const std.shared_ptr<Shader>& shader) const override`: Renders the triangle shape using the provided [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader).
+- `void draw(const point& canvasPosition, const size& canvasSize) const override`: Renders the triangle shape using the provided [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the canvas area.
