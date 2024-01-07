@@ -52,6 +52,8 @@ void hgui::kernel::resources_cleaner();
 
 Cleans up resources used by the library, and is automatically called after all [windows](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window) destruction or the call of the [end](https://github.com/Horizon-NTH/HorizonGUI/wiki/_new#end) so you must not call this function yourself.
 
+## Developping utilities
+
 ### **`debug`**
 
 ```cpp
@@ -92,6 +94,34 @@ Loads an image from the specified file path and returns a shared pointer to the 
 
 **Returns:**
 A shared pointer to the loaded image.
+
+### **`gif_loader`**
+
+```cpp
+std::shared_ptr<hgui::kernel::GIF> hgui::gif_loader(const std::string& gifPath);
+```
+
+Loads an animated gif from the specified path and returns a shared pointer to the loaded gif.
+
+**Parameters:**
+- `gifPath`: Path to the gif file.
+
+**Returns:**
+A shared pointer to the loaded gif.
+
+### **`audio_loader`**
+
+```cpp
+std::shared_ptr<hgui::kernel::Audio> hgui::audio_loader(const std::string& audioPath);
+```
+
+Loads an audio from the specified path and returns a shared pointer to the loaded audio.
+
+**Parameters:**
+- `audioPath`: Path to the audio file.
+
+**Returns:**
+A shared pointer to the loaded audio.
 
 ### **`file_reader`**
 
