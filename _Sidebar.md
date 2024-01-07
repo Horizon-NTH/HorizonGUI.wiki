@@ -33,6 +33,7 @@
     * [Label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label)
     * [Sprite](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite)
   * Others:
+    * [Audio](https://github.com/Horizon-NTH/HorizonGUI/wiki/Audio)
     * [Buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer)
     * [Cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor)
     * [Drawing Utilities](https://github.com/Horizon-NTH/HorizonGUI/wiki/Drawing-Utilities)
