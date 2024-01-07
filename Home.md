@@ -34,7 +34,7 @@
 
 - **[OpenAL-Soft](https://github.com/kcat/openal-soft/tree/master)** is used to play sound.
 
-- **[Libsndfile](https://github.com/libsndfile/libsndfile)** is used to load audio file.
+- **[Libsndfile](http://www.mega-nerd.com/libsndfile/)** is used to load audio file.
 
 # License
 
