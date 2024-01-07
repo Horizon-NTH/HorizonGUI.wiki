@@ -46,7 +46,7 @@ The `ButtonManager` class, located in the `hgui` namespace and operating in DYNA
 
 ### Overview
 
-The `ButtonManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Buttons`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) creation in your graphical application. It allows you to create buttons with unique identifiers, and the `ButtonManager` class stores them for later use. The class can be found inside the header file [`ButtonManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ButtonManager.h).
+The `ButtonManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Buttons`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) creation in your graphical application. It allows you to create buttons with unique identifiers, and the `ButtonManager` class stores them for later use. The class can be found inside the header file [`ButtonManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ButtonManager.h).
 
 >**Note**: The STATIC `ButtonManager` allows you to create buttons with unique identifiers stored inside the class. These buttons are permanent until the user calls the appropriate function to delete them.
 
