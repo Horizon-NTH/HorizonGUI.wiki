@@ -12,7 +12,7 @@ The `Canvas` class, located in the `hgui::kernel` namespace, is an essential ele
 
 - `void draw() const override`: Renders the `Canvas`, displaying the shapes and lines drawn on it.
 
-- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the widget.
+- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the canvas.
 
 - `void set_position(const point& newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the `Canvas`.
 
