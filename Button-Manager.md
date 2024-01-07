@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `ButtonManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, is a versatile tool for managing [`Buttons`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) creation in your graphical application. In this mode, it allows you to create buttons on the fly. The class can be found inside the header file [`ButtonManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ButtonManager.h).
+The `ButtonManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, is a versatile tool for managing [`Buttons`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) creation in your graphical application. In this mode, it allows you to create buttons on the fly. The class can be found inside the header file [`ButtonManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ButtonManager.h).
 
 >**Note**: The DYNAMIC `ButtonManager` allows you to create buttons on the fly and store them as needed. These buttons are not kept permanently and are the responsibility of the user to manage and clear as required.
 
@@ -83,7 +83,7 @@ const std::string buttonID = "my_button";
     // (Apply button effects here)
 
     // Destroy or clear buttons as needed
-    hgui::ButtonManager::destroy({ "my_button" }); // Here the destructor of the button will be called
+    hgui::ButtonManager::destroy({ buttonID  }); // Here the destructor of the button will be called
 }
 ```
 
