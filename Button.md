@@ -14,7 +14,7 @@ The `Button` class, located in the `hgui::kernel` namespace, is a user interface
 
 - `void draw() const override`: Draws the button.
 
-- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the widget.
+- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the button.
 
 - `void set_position(const point& newPosition) override`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the button.
 
