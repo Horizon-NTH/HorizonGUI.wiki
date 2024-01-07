@@ -32,6 +32,10 @@
 
 - **[GLM](https://glm.g-truc.net/0.9.9/index.html)**: GLM serves as the library for various mathematical operations.
 
+- **[OpenAL-Soft](https://github.com/kcat/openal-soft/tree/master)** is used to play sound.
+
+- **[Libsndfile](https://github.com/libsndfile/libsndfile)** is used to load audio file.
+
 # License
 
 HorizonGUI is licensed under the [MIT license](https://github.com/Horizon-NTH/HorizonGUI/blob/master/LICENSE).
