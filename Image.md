@@ -9,7 +9,8 @@ The `ImageData` structure represents essential information about an image, inclu
 - `int width`: Width of the image in pixels.
 - `int height`: Height of the image in pixels.
 - `channels channel`: [color channels](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#channels) of the image.
-- `std::unique_ptr<unsigned char[], void(*)(unsigned char*)> pixels`: A pointer to the pixel data of the image.
+- `pointer pixels`: A pointer to the pixel data of the image.
+> `using pointer = std::unique_ptr<unsigned char[], void(*)(unsigned char*)>;`
 
 ## Constructors
 
