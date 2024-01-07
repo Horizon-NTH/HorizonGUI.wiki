@@ -22,7 +22,7 @@ In this section, we document various code constructs that include macros, enumer
 
 ## SHADER
 
-- **Description:** The `HGUI_SHADER_*` macros define shader tags for different elements of the HorizonGUI library.
+- **Description:** The `HGUI_SHADER_*` macros define differents shaders ids for different shader used by the HorizonGUI library in STATIC mode.
 
 ```cpp
 #define HGUI_SHADER_BUTTON "HGUI_SHADER_BUTTON"
@@ -34,7 +34,7 @@ In this section, we document various code constructs that include macros, enumer
 
 ## FRAMEBUFFER
 
-- **Description:** The `HGUI_FRAMEBUFFER_*` macros define framebuffer tags for the HorizonGUI library.
+- **Description:** The `HGUI_FRAMEBUFFER_*` macros define framebuffer ids used by the HorizonGUI library in STATIC mode.
 
 ```cpp
 #define HGUI_FRAMEBUFFER_POST_PROCESSING "HGUI_FRAMEBUFFER_POST_PROCESSING"
@@ -42,7 +42,7 @@ In this section, we document various code constructs that include macros, enumer
 
 ## CURSOR
 
-- **Description:** The `HGUI_CURSOR_*` macros define cursor tags for different cursor types.
+- **Description:** The `HGUI_CURSOR_*` macros define cursor ids for different cursor types used with the library in STATIC mode..
 
 ```cpp
 #define HGUI_CURSOR_ARROW "HGUI_CURSOR_ARROW"
