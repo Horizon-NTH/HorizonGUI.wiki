@@ -8,9 +8,9 @@ The `Font` class in the `hgui::kernel` namespace is responsible for managing [fo
 
 The `Character` structure is used to represent individual characters loaded from a font file. It provides information about the character's rendering properties and information about the glyphs.
 
-- `GLuint textureID`: The OpenGL texture ID associated with the character. This texture is used when rendering the character to the screen. It contains the character's glyph or image.
+- `std::shared_ptr<Texture> texture`: The texture associated with the character. This texture is used when rendering the character to the screen. It contains the character's glyph or image.
 
-- `size size`: The [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the character.
+- `hgui::size size`: The [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the character.
 
 - `ivec2 bearing`: The bearing, represented as an instance of [ivec2](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#typedefs). The bearing is an offset from the baseline to the top-left corner of the character. It is important for positioning the character correctly in text rendering.
 
@@ -20,7 +20,7 @@ The `Character` structure is used to represent individual characters loaded from
 
 ## Constructors
 
-- `explicit Font(const std::string& fontPath)`: Constructs a `Font` object, specifying the file path of the font to be loaded.
+- `explicit Font(std::string fontPath)`: Constructs a `Font` object, specifying the file path of the font to be loaded.
 
 ## Member Functions
 
@@ -48,12 +48,12 @@ if (font.is_load(18))
     // Render text using the loaded font
     hgui::kernel::Character charInfo = font.get_char('A', 18);
 
-    // Retrieve texture ID, size, bearing, and advance
-    GLuint textureID = charInfo.textureID;
+    // Retrieve texture, size, bearing, and advance
+    std::shared_ptr<Texture> texture = charInfo.texture;
     hgui::size charSize = charInfo.size;
     ivec2 bearing = charInfo.bearing;
     unsigned int advance = charInfo.advance;
 }
 ```
 
->**Note**: In the "Example Usage" section, you should load fonts for various sizes as needed, and then check if a font is loaded for a specific size using `is_load`. Once loaded, you can retrieve character information using `get_char`, which provides details such as texture ID, size, bearing, and advance.
+>**Note**: In the "Example Usage" section, you should load fonts for various sizes as needed, and then check if a font is loaded for a specific size using `is_load`. Once loaded, you can retrieve character information using `get_char`, which provides details such as texture, size, bearing, and advance.
