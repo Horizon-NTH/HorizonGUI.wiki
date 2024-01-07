@@ -9,13 +9,13 @@
 
 ### Overview
 
-The `BufferManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, is a versatile tool for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. In this mode, it allows you to create buffers on the fly. The class can be found inside the header file [`BufferManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
+The `BufferManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, is a versatile tool for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. In this mode, it allows you to create buffers on the fly. The class can be found inside the header file [`BufferManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
 
 >**Note**: The DYNAMIC `BufferManager` allows you to create buffers on the fly and store them as needed. These buffers are not kept permanently and are the responsibility of the user to manage and clear as required.
 
 ### Member Functions
 
-- `std::shared_ptr<kernel::Buffer> create(const std::shared_ptr<kernel::Shader>& shader, const size& bufferSize)`: Creates a new [buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) and buffer size.
+- `std::shared_ptr<kernel::Buffer> create(const std::shared_ptr<kernel::Shader>& shader, const size& bufferSize)`: Creates a new [buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) and buffer [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/vectors#size).
 
 ### Example Usage
 
@@ -26,14 +26,13 @@ The `BufferManager` class, located in the `hgui` namespace and operating in DYNA
     std::shared_ptr<hgui::kernel::Shader> shader = /* initialize shader */;
     hgui::size bufferSize(800, 600);
 
-    // Create a buffer with a unique identifier
-    const std::string bufferID = "my_buffer";
-    std::shared_ptr<hgui::kernel::Buffer> myBuffer = hgui::BufferManager::create(bufferID, shader, bufferSize);
+    // Create a buffer
+    std::shared_ptr<hgui::kernel::Buffer> myBuffer = hgui::BufferManager::create(shader, bufferSize);
 
-    myBuffer ->bind();
+    myBuffer->bind();
     // (Apply shader effects here)
-    myBuffer ->unbind();
-} // Here the destructor of myBUffer is called
+    myBuffer->unbind();
+} // Here the destructor of myBuffer is called
 
 ```
 
@@ -45,13 +44,13 @@ The `BufferManager` class, located in the `hgui` namespace and operating in DYNA
 
 ### Overview
 
-The `BufferManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. It allows you to create buffers with unique identifiers and the `BufferManager` class stores them for later use. The class can be found inside the header file [`BufferManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
+The `BufferManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Buffers`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) creation in your graphical application. It allows you to create buffers with unique identifiers and the `BufferManager` class stores them for later use. The class can be found inside the header file [`BufferManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/BufferManager.h).
 
->**Note**: The STATIC `BufferManager` allows you to create buffers with unique identifier stored inside the class. These buffers are permanently until the user calls the appropriate function to delete them.
+>**Note**: The STATIC `BufferManager` allows you to create buffers with unique identifier stored inside the class. These buffers are permanently store until the user calls the appropriate function to delete them.
 
 ### Member Functions
 
-- `const std::shared_ptr<kernel::Buffer>& create(const std::string& bufferID, const std::shared_ptr<kernel::Shader>& shader, const size& bufferSize)`: Creates a new [buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) with a unique identifier, the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), and buffer size.
+- `const std::shared_ptr<kernel::Buffer>& create(const std::string& bufferID, const std::shared_ptr<kernel::Shader>& shader, const size& bufferSize)`: Creates a new [buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) with a unique identifier, the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), and buffer [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/vectors#size).
 
 - `const std::shared_ptr<kernel::Buffer>& get(const std::string& bufferID)`: Retrieves the [buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer) associated with the provided unique identifier.
 
@@ -82,7 +81,7 @@ const std::string bufferID = "my_buffer";
     retrievedBuffer->unbind();
 
     // Destroy or clear buffers as needed
-    hgui::BufferManager::destroy({ "my_buffer" }); // Here the destructor of the buffer will be called
+    hgui::BufferManager::destroy({ bufferID  }); // Here the destructor of the buffer will be called
 }
 ```
 
