@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `CursorManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, provides a flexible way to manage [`Cursors`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor)in your graphical application. In this mode, it allows you to create cursors on-the-fly, enabling you to switch between cursors dynamically. The class can be found inside the header file [`CursorManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CursorManager.h).
+The `CursorManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, provides a flexible way to manage [`Cursors`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor)in your graphical application. In this mode, it allows you to create cursors on-the-fly, enabling you to switch between cursors dynamically. The class can be found inside the header file [`CursorManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CursorManager.h).
 
 >**Note**: The DYNAMIC `CursorManager` allows you to create cursors on-the-fly and change them as needed. These cursors are not stored permanently and are the responsibility of the user to manage.
 
@@ -55,7 +55,7 @@ The `CursorManager` class, located in the `hgui` namespace and operating in DYNA
 
 ### Overview
 
-The `CursorManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Cursors`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) in your graphical application. It allows you to create cursors with unique identifiers, and the `CursorManager` class stores them for later use. The class can be found inside the header file [`CursorManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CursorManager.h).
+The `CursorManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Cursors`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) in your graphical application. It allows you to create cursors with unique identifiers, and the `CursorManager` class stores them for later use. The class can be found inside the header file [`CursorManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CursorManager.h).
 
 >**Note**: The STATIC `CursorManager` allows you to create cursors with unique identifiers stored inside the class. These cursors are permanent until the user calls the appropriate function to delete them.
 
