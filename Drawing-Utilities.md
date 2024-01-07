@@ -37,7 +37,7 @@ The `Drawer` class, part of the `hgui::kernel` namespace, provides a versatile t
 
 - `const std::shared_ptr<std::vector<std::shared_ptr<shape::Shape>>>& get_shapes() const`: Retrieves a collection of [shapes](#shape) drawn with the `Drawer`.
 
-- `void draw() const`: Renders all the shapes created with the `Drawer`.
+- `void draw() const`: Renders all the [shapes](#shape) created with the `Drawer`.
 
 # Shape
 
