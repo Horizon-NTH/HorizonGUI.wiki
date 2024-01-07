@@ -10,8 +10,6 @@ The `Cursor` class in the `hgui::kernel` namespace is designed to work with [GLF
 
 - `Cursor(const std::shared_ptr<Image>& customCursor, const point& clickPosition)`: Constructs a `Cursor` object using a custom cursor [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) and click [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point).
 
-- `~Cursor()`: Destructs the `Cursor`, releasing any resources associated with it.
-
 ## Member Functions
 
 - `void use() const`: Sets the cursor as the active mouse cursor for the application.
@@ -22,7 +20,7 @@ The `Cursor` class in the `hgui::kernel` namespace is designed to work with [GLF
 #include <hgui/header/Cursor.h>
 
 // Example Usage of Cursor class
-hgui::kernel::Cursor cursor(hgui::kernel::cursors::ARROW);
+hgui::kernel::Cursor cursor(hgui::cursors::ARROW);
 
 // Use the cursor
 cursor.use();
