@@ -9,7 +9,7 @@
 
 ### Overview
 
-The `CanvasManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, is a versatile tool for managing [`Canvases`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) creation in your graphical application. In this mode, it allows you to create canvases on the fly. The class can be found inside the header file [`CanavasManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CanavasManager.h).
+The `CanvasManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, is a versatile tool for managing [`Canvas`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) creation in your graphical application. In this mode, it allows you to create canvases on the fly. The class can be found inside the header file [`CanavasManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CanavasManager.h).
 
 >**Note**: The DYNAMIC `CanvasManager` allows you to create canvases on the fly and store them as needed. These canvases are not kept permanently and are the responsibility of the user to manage and clear as required.
 
@@ -17,7 +17,7 @@ The `CanvasManager` class, located in the `hgui` namespace and operating in DYNA
 
 - `std::shared_ptr<hgui::kernel::Canvas> create(const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position, const color& color = HGUI_COLOR_WHITE, float angularRotation = 0.0f)`: Creates a new [canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) with the specified parameters.
 
->**Note**: The shader parameter let you choose if you want to use the default canvas [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) by passing nullptr or creating you own shader. If you want to know how work the default [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/SHader), please take a look at the [source code](https://github.com/Horizon-NTH/HorizonGUI/blob/master/src/CanvasManager.cpp).
+>**Note**: The shader parameter let you choose if you want to use the default canvas [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) by passing nullptr or creating you own shader. If you want to know how work the default [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/SHader), please take a look at the [source code](https://github.com/Horizon-NTH/HorizonGUI/tree/master/src/shaders).
 
 ### Example Usage
 
@@ -29,7 +29,7 @@ The `CanvasManager` class, located in the `hgui` namespace and operating in DYNA
     hgui::size canvasSize(800, 600);
     hgui::point canvasPosition(200, 200);
 
-    // Create a canvas with a unique identifier
+    // Create a canvas
     std::shared_ptr<hgui::kernel::Canvas> myCanvas = hgui::CanvasManager::create(shader, canvasSize, canvasPosition, HGUI_COLOR_WHITE, 0.0f);
 
     myCanvas->draw();
@@ -46,7 +46,7 @@ The `CanvasManager` class, located in the `hgui` namespace and operating in DYNA
 
 ### Overview
 
-The `CanvasManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Canvases`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) creation in your graphical application. It allows you to create canvases with unique identifiers, and the `CanvasManager` class stores them for later use. The class can be found inside the header file [`CanavasManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CanavasManager.h)
+The `CanvasManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Canvas`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) creation in your graphical application. It allows you to create canvases with unique identifiers, and the `CanvasManager` class stores them for later use. The class can be found inside the header file [`CanavasManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CanavasManager.h)
 
 >**Note**: The STATIC `CanvasManager` allows you to create canvases with unique identifiers stored inside the class. These canvases are permanent until the user calls the appropriate function to delete them.
 
