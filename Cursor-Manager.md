@@ -94,7 +94,7 @@ const std::string customCursorID = "my_custom_cursor";
     // (Change custom cursor behavior here)
 
     // Destroy or clear cursors as needed
-    hgui::CursorManager::destroy({ "my_custom_cursor" }); // Here the custom cursor is destroyed
+    hgui::CursorManager::destroy({ customCursorID }); // Here the custom cursor is destroyed
 }
 
 { // Create a predefined cursor with a unique identifier
@@ -103,7 +103,7 @@ const std::string customCursorID = "my_custom_cursor";
     myPredefinedCursor->hide();
     // (Change predefined cursor behavior here)
     myPredefinedCursor->reveal();
-} // Here the predefined cursor is destroyed
+} // Here the predefined cursor is not destroyed only the shared_ptr
 ```
 
 >**Note**: In the "Example Usage" section, we demonstrate how to create a custom cursor with a unique identifier, retrieve the custom cursor later using the identifier, and apply cursor effects. We also demonstrate how to create predefined cursors with unique identifiers. The STATIC `CursorManager` allows you to create, retrieve, and manage cursors with ease for different cursor styles and behaviors.
