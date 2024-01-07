@@ -29,7 +29,7 @@ The `ButtonManager` class, located in the `hgui` namespace and operating in DYNA
     hgui::size buttonSize(100, 40);
     hgui::point buttonPosition(200, 200);
 
-    // Create a button with a unique identifier
+    // Create a button
     std::shared_ptr<hgui::kernel::Button> myButton = hgui::ButtonManager::create(buttonFunction, buttonSize, buttonPosition);
 
     myButton->press();
