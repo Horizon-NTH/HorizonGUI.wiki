@@ -29,7 +29,32 @@ This header provides access to all the constants, types, functions and classes o
 
 ## Link the library
 
-In you application project you must link all the `.lib` file loacted in the `bin` folder.
+In you application project you must link all the libraries loacted in the `lib` folder.
+
+```cmake
+# An example of the minimum CMakeLists.txt you must create in order to use the HorizonGUI library:
+
+cmake_minimum_required(VERSION 3.12)
+
+project(YourProject VERSION 1.0)
+
+add_subdirectory(path/to/HorizonGUI)
+
+# Set your files
+set(HEADER_FILES
+    # List your header files here
+)
+
+set(SOURCE_FILES
+    # List your source files here
+)
+
+add_executable(${PROJECT_NAME} ${HEADER_FILES} ${SOURCE_FILES})
+
+target_compile_features(${PROJECT_NAME} PUBLIC cxx_std_20)
+target_include_directories(${PROJECT_NAME} PRIVATE path/to/HorizonGUI/include)
+target_link_libraries(${PROJECT_NAME} PRIVATE horizongui glfw freetype OpenAL sndfile)
+```
 
 ## Initializing HGUI
 
@@ -71,11 +96,11 @@ Widgets are the building blocks of your user interface. HGUI provides a variety 
 
 ```cpp
 // DYNAMIC API
-auto button = hgui::WindowManager(myFunction, hgui::size(200, 100), hgui::point(640, 256));
+auto button = hgui::ButtonManager::create(myFunction, hgui::size(200, 100), hgui::point(640, 256));
 
 // STATIC API
 auto buttonID = get_unique_id();
-hgui::WindowManager(buttonID, myFunction, hgui::size(200, 100), hgui::point(640, 256));
+hgui::ButtonManager::create(buttonID, myFunction, hgui::size(200, 100), hgui::point(640, 256));
 ```
 
 ## Processing Binds
