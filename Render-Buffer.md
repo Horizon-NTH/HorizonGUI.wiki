@@ -12,7 +12,7 @@ The `RenderBuffer` class in the `hgui::kernel` namespace provides a mechanism fo
 
 ## Member Functions
 
-- `void bind() const`: Binds the Render Buffer to the current OpenGL context, making it the active Render Buffer for subsequent operations.
+- `void bind() const`: Binds the Render Buffer to the current [OpenGL context](https://www.khronos.org/opengl/wiki/OpenGL_Context), making it the active Render Buffer for subsequent operations.
 
 - `void unbind() const`: Unbinds the currently bound Render Buffer, restoring the default state for operations.
 
