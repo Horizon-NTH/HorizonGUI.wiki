@@ -3,8 +3,8 @@
 * [Getting started](https://github.com/Horizon-NTH/HorizonGUI/wiki/Getting-started)
 * Documentation
   * Base Function/Definition/Class:
-    * [Function](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function)
     * [Define](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define)
+    * [Function](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function)
     * [Renderer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Renderer)
     * [Vectors](https://github.com/Horizon-NTH/HorizonGUI/wiki/vectors)
   * Widgets Manager:
@@ -13,25 +13,26 @@
     * [LabelManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label-Manager)
     * [SpriteManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite-Manager)
   * Resource Managers:
-    * [ShaderManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader-Manager)
-    * [TextureManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture-Manager)
     * [BufferManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer-Manager)
     * [FontManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font-Manager)
+    * [ShaderManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader-Manager)
+    * [TextureManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture-Manager)
   * Input Managers:
     * [KeyboardManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Keyboard-Manager)
     * [MouseManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager)
   * Other Managers:
-    * [TagManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-Manager)
-    * [TaskManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Task-Manager)
     * [CursorManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor-Manager)
     * [MonitorManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Monitor-Manager)
+    * [TagManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-Manager)
+    * [TaskManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Task-Manager)
     * [WindowManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window-Manager)
   * Widgets:
-    * [Widget](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget)
     * [Button](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button)
     * [Canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas)
     * [Label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label)
+    * [Slider](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider)
     * [Sprite](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite)
+    * [Widget](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget)
   * Others:
     * [Audio](https://github.com/Horizon-NTH/HorizonGUI/wiki/Audio)
     * [Buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer)
