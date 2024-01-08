@@ -14,7 +14,7 @@ The `Texture` class in the `hgui::kernel` namespace is designed for handling 2D 
 
 - `GLuint get_id() const`: Retrieves the ID of the texture.
 
-- `const std::shared_ptr<Image>& get_image() const`: Retrieves the associated image as a shared pointer.
+- `const std::shared_ptr<Image>& get_image() const`: Retrieves the associated [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) as a shared pointer.
 
 ## Example Usage
 
@@ -31,4 +31,4 @@ texture.bind();
 // Use the texture for rendering
 ```
 
->**Note**: In the "Example Usage" section, ensure you replace `"path_to_texture.png"` with the actual path to the texture image you want to use and if you want to read more about the image_loader function, see [this]().
+>**Note**: In the "Example Usage" section, ensure you replace `"path_to_texture.png"` with the actual path to the texture image you want to use and if you want to read more about the image_loader function, see [this](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function#image_loader).
