@@ -39,6 +39,7 @@
     * [Drawing Utilities](https://github.com/Horizon-NTH/HorizonGUI/wiki/Drawing-Utilities)
     * [Font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font)
     * [FrameBuffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Frame-Buffer)
+    * [GIF](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF)
     * [Image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image)
     * [Iterator](https://github.com/Horizon-NTH/HorizonGUI/wiki/Iterator)
     * [Monitor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Monitor)
