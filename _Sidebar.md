@@ -11,6 +11,7 @@
     * [ButtonManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button-Manager)
     * [CanvasManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas-Manager)
     * [LabelManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label-Manager)
+    * [SliderManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider-Manager)
     * [SpriteManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite-Manager)
   * Resource Managers:
     * [BufferManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer-Manager)
