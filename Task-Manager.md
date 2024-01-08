@@ -6,7 +6,9 @@ The `TaskManager` class, part of the `hgui` namespace, is a utility for scheduli
 
 ## Member Functions
 
-- `void program(const std::chrono::milliseconds& delay, std::function<void()> function, std::string id = "")`: Schedules a task for execution after the specified delay. This function takes a delay duration and a function to be executed after the delay and can take an id to be associated with this task.
+- `std::string program(const std::chrono::milliseconds& delay, std::function<void()> function, std::string id = "")`: Schedules a task for execution after the specified delay. This function takes a delay duration and a function to be executed after the delay. It can also take an ID to be associated with this task; if no ID is passed, a custom one is created. This function also retrieves the ID of the newly created task.
+
+- `bool is_program(const std::string& id)`: Retrive true if a program is scheduled for the given id.
 
 - `void deprogram(const std::string& id)`: Deprogram the task with the associated id.
 
