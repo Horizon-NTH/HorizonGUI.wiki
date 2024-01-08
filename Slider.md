@@ -21,23 +21,23 @@ The `Ranges` structure represents the range of values the slider can take, inclu
 
 ### Constructors
 
-- `Slider(const Ranges& range, const color& inactiveBarColor, const color& activeBarColor, const size& size, const point& position, const color& color, Function function, HGUI_PRECISION angularRotation)`: Constructs a `Slider` object with the specified [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#color), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point), function, and angular rotation.
+- `Slider(const Ranges& range, const color& inactiveBarColor, const color& activeBarColor, const size& size, const point& position, const color& color, Function function, HGUI_PRECISION angularRotation)`: Constructs a `Slider` object with the specified [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), function, and angular rotation.
 
 ### Member Functions
 
 - `void draw() const override`: Draws the slider.
 
-- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point) is over the slider.
+- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the slider.
 
 - `HGUI_PRECISION get_value() const`: Retrieves the current value of the slider.
 
 - `const Ranges& get_range() const`: Retrieves the [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure) of the slider.
 
-- `const point& get_slider_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point) of the slider.
+- `const point& get_slider_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the slider.
 
 - `const Function& get_function() const`: Retrieves the function associated with the slider.
 
-- `void set_position(const point& newPosition) override`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point) of the slider.
+- `void set_position(const point& newPosition) override`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the slider.
 
 - `void set_rotation(HGUI_PRECISION newAngularRotation) override`: Sets the angular rotation of the slider.
 
@@ -45,7 +45,7 @@ The `Ranges` structure represents the range of values the slider can take, inclu
 
 - `void set_range(const Ranges& newRange)`: Sets the [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure) of the slider.
 
-- `void set_slider_position(point newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point) of the slider cursor.
+- `void set_slider_position(point newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the slider cursor.
 
 - `void set_function(const Function& newFunction)`: Sets the function associated with the slider.
 
