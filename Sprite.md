@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `Sprite` class, located in the `hgui::kernel` namespace, represents a graphical element that displays an image or texture. [Sprites](https://en.wikipedia.org/wiki/Sprite_(computer_graphics)) are commonly used to render images, textures, or icons within your graphical application. This class extends the [`Widget`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget) class and allows you to create and manipulate sprites with various properties, such as [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture). The class can be found in the header file [`Sprite.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Sprite.h).
+The `Sprite` class, located in the `hgui::kernel` namespace, represents a graphical element that displays an [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) or [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture). [Sprites](https://en.wikipedia.org/wiki/Sprite_(computer_graphics)) are commonly used to render images, textures, or icons within your graphical application. This class extends the [`Widget`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget) class and allows you to create and manipulate sprites with various properties, such as [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture). The class can be found in the header file [`Sprite.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Sprite.h).
 
 ## Constructors
 
@@ -11,6 +11,8 @@ The `Sprite` class, located in the `hgui::kernel` namespace, represents a graphi
 ## Member Functions
 
 - `void draw() const override`: Draws the sprite.
+
+- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the sprite.
 
 - `void set_position(const point& newPosition) override`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the sprite.
 
