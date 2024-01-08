@@ -21,7 +21,7 @@ The `Ranges` structure represents the range of values the slider can take, inclu
 
 ### Constructors
 
-- `Slider(const Ranges& range, const color& inactiveBarColor, const color& activeBarColor, const size& size, const point& position, const color& color, Function function, HGUI_PRECISION angularRotation)`: Constructs a `Slider` object with the specified [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#rages-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#color), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point), function, and angular rotation.
+- `Slider(const Ranges& range, const color& inactiveBarColor, const color& activeBarColor, const size& size, const point& position, const color& color, Function function, HGUI_PRECISION angularRotation)`: Constructs a `Slider` object with the specified [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#color), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point), function, and angular rotation.
 
 ### Member Functions
 
@@ -31,7 +31,7 @@ The `Ranges` structure represents the range of values the slider can take, inclu
 
 - `HGUI_PRECISION get_value() const`: Retrieves the current value of the slider.
 
-- `const Ranges& get_range() const`: Retrieves the [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#rages-structure) of the slider.
+- `const Ranges& get_range() const`: Retrieves the [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure) of the slider.
 
 - `const point& get_slider_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point) of the slider.
 
@@ -43,7 +43,7 @@ The `Ranges` structure represents the range of values the slider can take, inclu
 
 - `void set_value(HGUI_PRECISION newValue)`: Sets the value of the slider.
 
-- `void set_range(const Ranges& newRange)`: Sets the [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#rages-structure) of the slider.
+- `void set_range(const Ranges& newRange)`: Sets the [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure) of the slider.
 
 - `void set_slider_position(point newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector#point) of the slider cursor.
 
