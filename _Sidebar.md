@@ -47,6 +47,7 @@
     * [Monitor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Monitor)
     * [RenderBuffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Render-Buffer)
     * [Shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader)
+    * [SoundPlayer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sound-Player)
     * [Texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture)
     * [Timer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Timer)
     * [Vector](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector)
