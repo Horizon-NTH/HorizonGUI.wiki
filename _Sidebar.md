@@ -24,6 +24,7 @@
   * Other Managers:
     * [CursorManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor-Manager)
     * [MonitorManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Monitor-Manager)
+    * [SoundPlayerManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sound-Player-Manager)
     * [TagManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-Manager)
     * [TaskManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Task-Manager)
     * [WindowManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window-Manager)
