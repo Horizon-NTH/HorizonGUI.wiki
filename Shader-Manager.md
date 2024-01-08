@@ -9,13 +9,13 @@
 
 ### Overview
 
-The `ShaderManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, offers a dynamic way to manage [`Shader`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) in your graphical application. In this mode, it allows you to create shaders on-the-fly, enabling you to generate shaders dynamically as needed. The class can be found inside the header file [`ShaderManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ShaderManager.h).
+The `ShaderManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, offers a dynamic way to manage [`Shader`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) in your graphical application. In this mode, it allows you to create shaders on-the-fly, enabling you to generate shaders dynamically as needed. The class can be found inside the header file [`ShaderManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ShaderManager.h).
 
 >**Note**: The DYNAMIC `ShaderManager` allows you to create shaders dynamically and use them as needed. These shaders are not stored permanently and are the responsibility of the user to manage.
 
 ### Member Functions
 
-- `std::shared_ptr<kernel::Shader> create(const std::string& vertexShaderCode, const std::string& fragmentShaderCode, const std::string& geometryShaderCode)`: Creates a new [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) by specifying vertex shader code, fragment shader code, and an optional geometry shader code.
+- `std::shared_ptr<kernel::Shader> create(const std::string& vertexShaderCode, const std::string& fragmentShaderCode, const std::string& geometryShaderCode = "")`: Creates a new [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) by specifying vertex shader code, fragment shader code, and an optional geometry shader code.
 
 ### Example Usage
 
@@ -54,13 +54,13 @@ The `ShaderManager` class, located in the `hgui` namespace and operating in DYNA
 
 ### Overview
 
-The `ShaderManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [``](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) in your graphical application. It allows you to create shaders with unique identifiers and stores them for later use. The class can be found inside the header file [`ShaderManager`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ShaderManager.h).
+The `ShaderManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Shader`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) in your graphical application. It allows you to create shaders with unique identifiers and stores them for later use. The class can be found inside the header file [`ShaderManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/ShaderManager.h).
 
 >**Note**: The STATIC `ShaderManager` enables you to create shaders with unique identifiers stored inside the class. These shaders are permanent until the user calls the appropriate function to delete them.
 
 ### Member Functions
 
-- `const std::shared_ptr<kernel::Shader>& create(const std.string& shaderID, const std::string& vertexShaderCode, const std::string& fragmentShaderCode, const std::string& geometryShaderCode)`: Creates a new [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) with a unique identifier, specifying vertex shader code, fragment shader code, and an optional geometry shader code.
+- `const std::shared_ptr<kernel::Shader>& create(const std.string& shaderID, const std::string& vertexShaderCode, const std::string& fragmentShaderCode, const std::string& geometryShaderCode = "")`: Creates a new [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) with a unique identifier, specifying vertex shader code, fragment shader code, and an optional geometry shader code.
 
 - `const std.shared_ptr<kernel::Shader>& get(const std::string& shaderID)`: Retrieves the [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) associated with the provided unique identifier.
 
@@ -101,7 +101,7 @@ const std::string customShaderID = "my_custom_shader";
     // (Render objects using the custom shader here)
 
     // Destroy or clear shaders as needed
-    hgui::ShaderManager::destroy({ "my_custom_shader" }); // Here the custom shader is destroyed
+    hgui::ShaderManager::destroy({ customShaderID }); // Here the custom shader is destroyed
 }
 ```
 
