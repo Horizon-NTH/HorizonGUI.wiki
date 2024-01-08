@@ -29,6 +29,7 @@
     * [TaskManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Task-Manager)
     * [WindowManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window-Manager)
   * Widgets:
+    * [AnimatedSprite](https://github.com/Horizon-NTH/HorizonGUI/wiki/Animated-Sprite)
     * [Button](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button)
     * [Canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas)
     * [Label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label)
