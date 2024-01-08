@@ -12,25 +12,35 @@ The `Widget` class in the `hgui::kernel` namespace is a fundamental component de
 
 ## Member Functions
 
-- `const point& get_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point of the widget.
+- `const point& get_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the widget.
 
-- `virtual void set_position(const point& newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point of the widget to the specified `newPosition`.
+- `HGUI_PRECISION get_rotation() const`: Retrieves the rotation of the widget.
+
+- `virtual void set_position(const point& newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the widget to the specified `newPosition`.
+
+- `virtual void set_rotation(HGUI_PRECISION newAngularRotation)`: Sets the rotation of the widget to the specified `newRotation`.
 
 - `const size& get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the widget.
 
-- `void bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action, const std::function<void()>& function)`: Binds an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) action  or (...) to a user-defined function, allowing interaction with the widget.
+- `void bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action, const std::function<void()>& function)`: Binds an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or an [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) to a user-defined function, allowing interaction with the widget.
 
-- `void unbind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: Unbinds a previously bound [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) action  or (...) from the widget.
+- `bool is_bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>>& action)`: Check if an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or an [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) is already bind to the widget.
+
+- `void unbind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: Unbinds a previously bound [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or an [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) from the widget.
 
 - `virtual void draw() const = 0`: A pure virtual function that must be implemented by derived widget classes to define the rendering behavior.
 
+- `virtual bool is_inside(const point& point) const = 0`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the widget. A pure virtual function that must be implemented by derived widget classes to define the inputs behavior.
+
 ## Static Functions
 
-- `static void bind(const std::variant<std::shared_ptr<Widget>, std::string, std::vector<std::string>>& widgets, const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>>& action, const std::function<void()>& function)`: Binds an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) action  or [inputs combination](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) to a specific widget, a group of widgets, or widgets based on their tags.
+- `void bind(const std::variant<std::shared_ptr<Widget>, std::string, std::vector<std::string>>& widgets, const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>>& action, const std::function<void()>& function)`: Binds an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or an [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) to a specific widget, a group of widgets, or widgets based on their [tags](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-manager).
 
-- `static void unbind(const std::variant<std::shared_ptr<Widget>, std::string, std::vector<std::string>>& widgets, const std::variant<inputs, std. pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: Unbinds a previously bound [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) action  or [inputs combination](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) from one or more widgets.
+- `bool is_bind(const std::shared_ptr<Widget>& widget, const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>>& action)`: Check if an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or an [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) is already bind to a specific widget.
 
-- `static void active(const std::vector<std::string>& tags = {})`: Activates widgets based on their [tags](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-manager), allowing you to specify which group of widgets should be active.
+- `void unbind(const std::variant<std::shared_ptr<Widget>, std::string, std::vector<std::string>>& widgets, const std::variant<inputs, std. pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: Unbinds a previously bound [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or an [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) from one or more widgets.
+
+- `void active(const std::vector<std::string>& tags = {})`: Activates widgets based on their [tags](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-manager), allowing you to specify which group of widgets should be active.
 
 >**Note**: If a widget is not activated, all the binds for this widgets will not be processed.
 
@@ -43,12 +53,20 @@ The `Widget` class in the `hgui::kernel` namespace is a fundamental component de
 class MyCustomWidget : public hgui::kernel::Widget {
 public:
     MyCustomWidget(const std::shared_ptr<hgui::kernel::Shader>& shader, const hgui::size& size, const hgui::point& position, const hgui::color& color)
-        : hgui::kernel::Widget(shader, size, position, color) {
+        : hgui::kernel::Widget(shader, size, position, color)
+    {
     }
 
-    void draw() const override {
+    void draw() const override
+    {
         // Implement custom rendering behavior
         // This function will be called for rendering the widget
+    }
+
+    bool is_inside(const point& point) const override
+    {
+        // Implement custom binds behavior
+        // This function will be called at each bind.
     }
 };
 
