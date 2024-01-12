@@ -42,6 +42,10 @@ The `Widget` class in the `hgui::kernel` namespace is a fundamental component de
 
 - `void active(const std::vector<std::string>& tags = {})`: Activates widgets based on their [tags](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-manager), allowing you to specify which group of widgets should be active.
 
+- `const std::vector<std::string>& get_active_tag()`: Retrieve all [tags](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-manager) that are actually active.
+
+- `const std::vector<std::weak_ptr<Widget>>& get_widgets(const std::string& tag)`: Return all widgets as `std::weak_ptr` that are associated to the given [tag](https://github.com/Horizon-NTH/HorizonGUI/wiki/Tag-manager).
+
 >**Note**: If a widget is not activated, all the binds for this widgets will not be processed.
 
 ## Example Usage
