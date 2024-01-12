@@ -18,6 +18,8 @@ The `Widget` class in the `hgui::kernel` namespace is a fundamental component de
 
 - `virtual void set_position(const point& newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the widget to the specified `newPosition`.
 
+- `virtual void set_size(const size& newSize)`: Sets the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the widget to the specified `newSize`.
+
 - `virtual void set_rotation(HGUI_PRECISION newAngularRotation)`: Sets the rotation of the widget to the specified `newRotation`.
 
 - `const size& get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size) of the widget.
