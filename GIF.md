@@ -1,10 +1,14 @@
 # GIF
 
-The `GIF` class in the `hgui::kernel` namespace is designed for handling animated GIF image data. It encapsulates GIF information in the form of a structure (`GIFData`) and provides functions for retrieving GIF data and frames from a file. The class is defined in the header file [`GIF.h`](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF) and utilizes the [stb_image](https://github.com/nothings/stb) library to handle image loading.
+The `GIF` class in the `hgui::kernel` namespace is designed for handling animated GIF image data. 
+It encapsulates GIF information in the form of a structure (`GIFData`) and provides functions for retrieving 
+GIF data and frames from a file. The class is defined in the header file [`GIF.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/GIF.h) and utilizes the 
+[stb_image](https://github.com/nothings/stb) library to handle image loading.
 
 ## `GIFData` Structure
 
-The `GIFData` structure represents essential information about a GIF, including width, height, number of frames, color channels, and pixel data.
+The `GIFData` structure represents essential information about a GIF, including width, height, number of frames, 
+color channels, and pixel data.
 
 - `unsigned int width`: Width of the GIF in pixels.
 - `unsigned int height`: Height of the GIF in pixels.
@@ -21,23 +25,26 @@ The `GIFData` structure represents essential information about a GIF, including 
 
 - `explicit GIF(const std::string& gifPath)`: Constructs a `GIF` object by specifying the path to the GIF file.
 
-- `explicit GIF(GIFData&& data)`: Constructs a `GIF` object using [GIF data](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF#gifdata-structure) provided as an rvalue reference.
+- `explicit GIF(GIFData&& data)`: Constructs a `GIF` object using [GIF data](#gifdata-structure) provided as a rvalue reference.
 
-> **Note**: The parameter is an rvalue reference. Be sure to use `std::move` when passing data, and avoid accessing the old data afterwards.
+> **Note**: The parameter is a rvalue reference. Be sure to use `std::move` when passing data, 
+    and avoid accessing the old data afterward.
 
 ## Member Functions
 
-- `GIFData& get_data()`: Retrieves the [GIF data](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF#gifdata-structure) stored in the `GIF` object.
+- `GIFData& get_data()`: Retrieves the [GIF data](#gifdata-structure) stored in the `GIF` object.
 
-- `size get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/vectors#size) of the GIF (dimensions).
+- `size get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the GIF (dimensions).
 
 - `Frame get_frame(unsigned int frameNumber) const`: Retrieves a specific frame of the GIF, including the [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) and delay.
 
 > `using Frame = std::pair<std::shared_ptr<Image>, GIFData::delay>;`
 
-- `void set_data(GIFData&& newData)`: Sets the [GIF data](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF#gifdata-structure) in the `GIF` object to the provided `GIFData` structure as an rvalue reference.
+- `void set_data(GIFData&& newData)`: Sets the [GIF data](#gifdata-structure) in the `GIF` object to the 
+    provided `GIFData` structure as a rvalue reference.
 
-> **Note**: The parameter is an rvalue reference. Be sure to use `std::move` when passing data, and avoid accessing the old data afterwards.
+> **Note**: The parameter is a rvalue reference. Be sure to use `std::move` when passing data, 
+    and avoid accessing the old data afterward.
 
 - `void set_delay(const GIFData::delay& delay, unsigned int frameNumber)`: Sets the delay for a specific frame in the GIF.
 
@@ -45,7 +52,7 @@ The `GIFData` structure represents essential information about a GIF, including 
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/GIF.h>
 
 // Example Usage of GIF class

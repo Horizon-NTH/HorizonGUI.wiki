@@ -2,7 +2,10 @@
 
 ## Overview
 
-The `KeyBoardManager` class in the `hgui` namespace facilitates keyboard input handling in your graphical user interface. It allows you to bind specific [key](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#keys) with a specific [actions](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#actions) to corresponding functions, enabling you to respond to key action. The class supports binding both individual keys and key combinations. The class is designed as a static class and can be found in the header file [`KeyBoardManager.h)`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/KeyBoardManager.h).
+The `KeyBoardManager` class in the `hgui` namespace facilitates keyboard input handling in your graphical user interface. 
+It allows you to bind specific [key](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#keys) with a specific [actions](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#actions) to corresponding functions, 
+enabling you to respond to key action. The class supports binding both individual keys and key combinations. 
+The class is designed as a static class and can be found in the header file [`KeyBoardManager.h)`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/KeyBoardManager.h).
 
 ## Types
 
@@ -12,17 +15,21 @@ The `KeyBoardManager` class in the `hgui` namespace facilitates keyboard input h
 
 ## Member Functions
 
-- `static void bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action, const std::function<void()>& function)`: Binds a keyboard action or combination to a specific function.
+- `static void bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action, const std::function<void()>& function)`: 
+    Binds a keyboard action or combination to a specific function.
 
-- `static bool is_bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`: Checks if a keyboard action or combination is already bound.
+- `static bool is_bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`: 
+    Checks if a keyboard action or combination is already bound.
 
-- `static void unbind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`: Unbinds a previously bound keyboard action or combination.
+- `static void unbind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`: 
+    Unbinds a previously bound keyboard action or combination.
 
-- `static void bind_key_callback(const std::variant<std::function<void()>, std::function<void(keys, actions)>& function)`: Binds a key callback function that can handle either a single key or key-action pair or receive [key](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#keys) and [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#actions) information.
+- `static void bind_key_callback(const std::variant<std::function<void()>, std::function<void(keys, actions)>& function)`: 
+    Binds a key callback function that can handle either a single key or key-action pair or receive [key](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#keys) and [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#actions) information.
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/KeyBoardManager.h>
 
 // Create a function to be called when the 'W' key is pressed
@@ -62,4 +69,6 @@ int main() {
 }
 ```
 
->**Note**: The `KeyBoardManager` class allows you to bind key actions and combinations to specific functions and provides flexibility for handling keyboard input. Be sure to handle unbinding and processing of key events appropriately for your application's requirements.
+>**Note**: The `KeyBoardManager` class allows you to bind key actions and combinations to specific functions and 
+    provides flexibility for handling keyboard input. Be sure to handle unbinding and processing of key events 
+    appropriately for your application's requirements.

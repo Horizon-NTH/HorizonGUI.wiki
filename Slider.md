@@ -1,10 +1,14 @@
 # Slider
 
-The `Slider` class in the `hgui::kernel` namespace is designed to provide a graphical slider within your graphical application. Sliders are interactive controls that allow users to select a value from a specified range. This class extends the [`Widget`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget) class and includes features for setting and managing the slider's range, appearance, and behavior. The class can be found in the header file [`Slider.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Slider.h).
+The `Slider` class in the `hgui::kernel` namespace is designed to provide a graphical slider within your 
+graphical application. Sliders are interactive controls that allow users to select a value from a specified range. 
+This class extends the [`Widget`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget) class and includes features for setting and managing the slider's range, 
+appearance, and behavior. The class can be found in the header file [`Slider.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Slider.h).
 
 ## `Ranges` Structure
 
-The `Ranges` structure represents the range of values the slider can take, including minimum and maximum values, step size, and precision.
+The `Ranges` structure represents the range of values the slider can take, 
+including minimum and maximum values, step size, and precision.
 
 - `HGUI_PRECISION min`: Minimum value of the slider.
 - `HGUI_PRECISION max`: Maximum value of the slider.
@@ -13,7 +17,7 @@ The `Ranges` structure represents the range of values the slider can take, inclu
 
 ### Member Functions
 
-- `[[nodiscard]] HGUI_PRECISION round(HGUI_PRECISION value) const`: Rounds the given value based on the precision.
+- `HGUI_PRECISION round(HGUI_PRECISION value) const`: Rounds the given value based on the precision.
 
 - `void sort()`: Sorts the minimum and maximum values.
 
@@ -21,37 +25,32 @@ The `Ranges` structure represents the range of values the slider can take, inclu
 
 ### Constructors
 
-- `Slider(const Ranges& range, const color& inactiveBarColor, const color& activeBarColor, const size& size, const point& position, const color& color, Function function, HGUI_PRECISION angularRotation)`: Constructs a `Slider` object with the specified [range](#ranges-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), function, and angular rotation.
+- `Slider(const Ranges& range, const color& inactiveBarColor, const color& activeBarColor, const size& size, 
+    const point& position, const color& color, Function function, HGUI_PRECISION angularRotation)`: 
+    Constructs a `Slider` object with the specified [range](#ranges-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), 
+    function, and angular rotation.
 
 ### Member Functions
-
-- `void draw() const override`: Draws the slider.
-
-- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the slider.
 
 - `HGUI_PRECISION get_value() const`: Retrieves the current value of the slider.
 
 - `const Ranges& get_range() const`: Retrieves the [range](#ranges-structure) of the slider.
 
-- `const point& get_slider_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the slider.
+- `const point& get_slider_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) of the slider.
 
 - `const Function& get_function() const`: Retrieves the function associated with the slider.
-
-- `void set_position(const point& newPosition) override`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the slider.
-
-- `void set_rotation(HGUI_PRECISION newAngularRotation) override`: Sets the angular rotation of the slider.
 
 - `void set_value(HGUI_PRECISION newValue)`: Sets the value of the slider.
 
 - `void set_range(const Ranges& newRange)`: Sets the [range](#ranges-structure) of the slider.
 
-- `void set_slider_position(point newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) of the slider cursor.
+- `void set_slider_position(point newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) of the slider cursor.
 
 - `void set_function(const Function& newFunction)`: Sets the function associated with the slider.
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Slider.h>
 
 // Example Usage of Slider class
@@ -85,4 +84,7 @@ slider.set_function(newFunction);
 slider.draw();
 ```
 
->**Note**: In the "Example Usage" section, we demonstrate how to create a `Slider` object with specific range, colors, size, position, color, function, and angular rotation settings. You can get and set the slider's value, range, position, and associated function. The slider can be interacted with by the user and can trigger the associated function when manipulated. This class is suitable for implementing interactive sliders in your user interface.
+>**Note**: In the "Example Usage" section, we demonstrate how to create a `Slider` object with specific range, 
+    colors, size, position, color, function, and angular rotation settings. You can get and set the slider's value, 
+    range, position, and associated function. The slider can be interacted with by the user and can trigger the 
+    associated function when manipulated. This class is suitable for implementing interactive sliders in your user interface.

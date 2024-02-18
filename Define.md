@@ -1,6 +1,8 @@
 # Introduction
 
-In this section, we document various code constructs that include macros, enumerations (enums), typedefs, and associated constants used in the `hgui` library. All those definitions can be found mainely in the header file [`Define.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Define.h).
+In this section, we document various code constructs that include macros, enumerations (enums), typedefs, 
+and associated constants used in the `hgui` library. All those definitions can be found mainly in the header 
+file [`Define.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Define.h).
 
 # Table of Contents
 
@@ -10,21 +12,22 @@ In this section, we document various code constructs that include macros, enumer
 
 ---
 
-# Macros
+# [Macros](#table-of-contents)
 
 ## TAG
 
 - **Description:** The `HGUI_TAG_MAIN` macro is used to define the main tag for the HorizonGUI library.
 
-```cpp
+```c++
 #define HGUI_TAG_MAIN "HGUI_TAG_MAIN"
 ```
 
 ## SHADER
 
-- **Description:** The `HGUI_SHADER_*` macros define differents shaders ids for different shader used by the HorizonGUI library in STATIC mode.
+- **Description:** The `HGUI_SHADER_*` macros define different shaders ids for different shader used by the 
+    HorizonGUI library in STATIC mode.
 
-```cpp
+```c++
 #define HGUI_SHADER_BUTTON "HGUI_SHADER_BUTTON"
 #define HGUI_SHADER_SPRITE "HGUI_SHADER_SPRITE"
 #define HGUI_SHADER_LABEL "HGUI_SHADER_LABEL"
@@ -36,15 +39,16 @@ In this section, we document various code constructs that include macros, enumer
 
 - **Description:** The `HGUI_FRAMEBUFFER_*` macros define framebuffer ids used by the HorizonGUI library in STATIC mode.
 
-```cpp
+```c++
 #define HGUI_FRAMEBUFFER_POST_PROCESSING "HGUI_FRAMEBUFFER_POST_PROCESSING"
 ```
 
 ## CURSOR
 
-- **Description:** The `HGUI_CURSOR_*` macros define cursor ids for different cursor types used with the library in STATIC mode..
+- **Description:** The `HGUI_CURSOR_*` macros define cursor ids for different cursor 
+    types used with the library in STATIC mode.
 
-```cpp
+```c++
 #define HGUI_CURSOR_ARROW "HGUI_CURSOR_ARROW"
 #define HGUI_CURSOR_IBEAM "HGUI_CURSOR_IBEAM"
 #define HGUI_CURSOR_CROSSHAIR "HGUI_CURSOR_CROSSHAIR"
@@ -57,7 +61,7 @@ In this section, we document various code constructs that include macros, enumer
 
 - **Description:** The `HGUI_COLOR_*` macros define color presets for the HorizonGUI library.
 
-```cpp
+```c++
 #define HGUI_COLOR_BLACK hgui::color(0.f)
 #define HGUI_COLOR_WHITE hgui::color(1.f)
 #define HGUI_COLOR_RED hgui::color(1.f, 0.f, 0.f)
@@ -69,7 +73,7 @@ In this section, we document various code constructs that include macros, enumer
 
 - **Description:** The `HGUI_PRECISION` macro defines the precision used in the HorizonGUI library, with a default value of `float`.
 
-```cpp
+```c++
 #ifndef HGUI_PRECISION
 #define HGUI_PRECISION float
 #endif // !HGUI_PRECISION
@@ -77,13 +81,13 @@ In this section, we document various code constructs that include macros, enumer
 
 ---
 
-# Enums
+# [Enums](#table-of-contents)
 
 ## keys
 
 - **Description:** The `keys` enumeration defines constants for keyboard keys and their corresponding keycodes.
 
-```cpp
+```c++
 enum class keys
 {
     UNKNOWN,
@@ -198,7 +202,7 @@ enum class keys
 
 - **Description:** The `buttons` enumeration defines constants for mouse buttons.
 
-```cpp
+```c++
 enum class buttons
 {
 	LEFT,
@@ -217,10 +221,10 @@ enum class buttons
 
 - **Description:** The `inputs` enumeration defines constants for various input events.
 
-```cpp
+```c++
 enum class inputs
 {
-    	OVER,
+    OVER,
 	NOVER,
 	MOTION,
 	SCROLL,
@@ -233,10 +237,10 @@ enum class inputs
 
 - **Description:** The `actions` enumeration defines constants for input actions, such as press, repeat, and release.
 
-```cpp
+```c++
 enum class actions
 {
-    	PRESS,
+    PRESS,
 	REPEAT,
 	RELEASE
 };
@@ -246,10 +250,10 @@ enum class actions
 
 - **Description:** The `effects` enumeration defines constants for visual effects.
 
-```cpp
+```c++
 enum class effects
 {
-    	CLASSIC,
+    CLASSIC,
 	BLURRED,
 	NEGATIVE
 };
@@ -259,10 +263,10 @@ enum class effects
 
 - **Description:** The `options` enumeration defines constants for window options.
 
-```cpp
+```c++
 enum class options
 {
-    	RESIZABLE,
+    RESIZABLE,
 	VISIBLE,
 	DECORATED,
 	FOCUSED,
@@ -279,10 +283,10 @@ enum class options
 
 - **Description:** The `channels` enumeration defines constants for color channels.
 
-```cpp
+```c++
 enum class channels
 {
-    	GREYSCALE,
+    GREYSCALE,
 	GREYSCALE_ALPHA,
 	RGB,
 	RGBA
@@ -293,7 +297,7 @@ enum class channels
 
 - **Description:** The `state` enumeration defines constants for the state of GUI elements.
 
-```cpp
+```c++
 enum class state
 {
    	NORMAL,
@@ -306,25 +310,39 @@ enum class state
 
 - **Description:** The `cursors` enumeration defines constants for cursor types.
 
-```cpp
+```c++
 enum class cursors
 {
-    	ARROW,
-	IBEAM,
-	CROSSHAIR,
-	HAND,
-	HRESIZE,
-	VRESIZE
+    ARROW,
+    IBEAM,
+    CROSSHAIR,
+    HAND,
+    HRESIZE,
+    VRESIZE
+};
+```
+
+## reference
+
+- **Description:** The `reference` enumeration is used to define which metrics the application's 
+    responsiveness should be relative to.
+
+```c++
+enum class reference
+{
+    WIDTH,
+    HEIGHT,
+    BOTH
 };
 ```
 
 ---
 
-# Typedefs
+# [Typedefs](#table-of-contents)
 
-- **Description:** Those are used to have the smae name as the [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) vectors.
+- **Description:** These are used to have the same name as the [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) vectors.
 
-```cpp
+```c++
 typedef kernel::GLSLvec2<float> vec2;
 typedef kernel::GLSLvec3<float> vec3;
 typedef kernel::GLSLvec4<float> vec4;
@@ -337,7 +355,7 @@ typedef kernel::GLSLvec4<int> ivec4;
 typedef kernel::GLSLvec2<unsigned int> uvec2;
 typedef kernel::GLSLvec3<unsigned int> uvec3;
 typedef kernel::GLSLvec4<unsigned int> uvec4;
-typedef kernel::Point<HGUI_PRECISION> point;
 typedef kernel::Color<HGUI_PRECISION> color;
+typedef kernel::Point<HGUI_PRECISION> point;
 typedef kernel::Size<HGUI_PRECISION> size;
 ```

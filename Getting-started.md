@@ -12,24 +12,28 @@
 8. [Processing Binds](#processing-binds)
 9. [Example](#example)
 
-## API Type
+## [API Type](#table-of-contents)
 
-The API currently has two versions: one called DYNAMIC, and the other called STATIC. The API type is chosen at compile time, and if you want to change it, you will need to recompile the library by following these [instructions](https://github.com/Horizon-NTH/HorizonGUI#installation-instructions).  
-The only difference between these two APIs is for Manager classes. In STATIC mode, the Manager classes will create and store the widgets or resources they are associated with, but in the DYNAMIC mode, these classes will only create them, and it's the responsibility of the user to manage them.
+The API currently has two versions: one called DYNAMIC, and the other called STATIC. 
+The API type is chosen at compile time, and if you want to change it, you will need to recompile the library 
+by following these [instructions](https://github.com/Horizon-NTH/HorizonGUI#installation-instructions).  
+The only difference between these two APIs is for Manager classes. In STATIC mode, the Manager classes will create 
+and store the widgets or resources they are associated with, but in the DYNAMIC mode, 
+these classes will only create them, and it's the responsibility of the user to manage them.
 
-## Including the HGUI Header
+## [Including the HGUI Header](#table-of-contents)
 
 In your application's source files where you intend to use HGUI, make sure to include HGUI's header file:
 
-```cpp
+```c++
 #include <hgui/HorizonGUI.h>
 ```
 
 This header provides access to all the constants, types, functions and classes of the HGUI API.
 
-## Link the library
+## [Link the library](#table-of-contents)
 
-In you application project you must link all the libraries loacted in the `lib` folder.
+In you application project you must link all the libraries located in the `lib` folder.
 
 ```cmake
 # An example of the minimum CMakeLists.txt you must create in order to use the HorizonGUI library:
@@ -51,36 +55,38 @@ set(SOURCE_FILES
 
 add_executable(${PROJECT_NAME} ${HEADER_FILES} ${SOURCE_FILES})
 
-target_compile_features(${PROJECT_NAME} PUBLIC cxx_std_20)
+target_compile_features(${PROJECT_NAME} PUBLIC cxx_std_20)  #Be sure to use at least c++20
 target_include_directories(${PROJECT_NAME} PRIVATE path/to/HorizonGUI/include)
 target_link_libraries(${PROJECT_NAME} PRIVATE horizongui glfw freetype OpenAL sndfile)
 ```
 
-## Initializing HGUI
+## [Initializing HGUI](#table-of-contents)
 
-To use HGUI functions and classes, you must initialize the library by calling the [`init`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function#init) function:
+Before using HGUI functions and classes, you must initialize the library by calling the [`init`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function#init) function:
 
-```cpp
+```c++
 hgui::init();
 ```
 
 HGUI's initialization sets up various resources and prepares for window and widget creation.
 
-## Terminating HGUI
+## [Terminating HGUI](#table-of-contents)
 
 When you're done using HGUI, typically just before your application exits, you should terminate HGUI by calling the [`end`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function#end) function:
 
-```cpp
+```c++
 hgui::end();
 ```
 
-This will clean up resources, destroy any windows, leave render loop and release other resources allocated by HGUI. After this call, you must initialize HGUI again before using any HGUI functions that require it.
+This will clean up resources, destroy any windows, leave render loop and release other resources allocated by HGUI. 
+After this call, you must initialize HGUI again before using any HGUI functions that require it.
 
-## Creating a Window
+## [Creating a Window](#table-of-contents)
 
-Before using any function or classes related to any widgets in your application you must have an active window that you can create by using the [`WindowManager`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window-Manager):
+Before using any function or classes related to any widgets in your application you 
+must have an active window that you can create by using the [`WindowManager`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window-Manager):
 
-```cpp
+```c++
 auto myIcon = hgui::image_loader(path/to/your/icon.png)
 // DYNAMIC API
 auto window = hgui::WindowManager("myWindow", hgui::size(1920, 1080), hgui::point(0), myIcon);
@@ -90,11 +96,12 @@ auto windowID = get_unique_id();
 hgui::WindowManager(windowID, "myWindow", hgui::size(1920, 1080), hgui::point(0), myIcon);
 ```
 
-## Creating Widgets
+## [Creating Widgets](#table-of-contents)
 
-Widgets are the building blocks of your user interface. HGUI provides a variety of widgets, including buttons, labels, canvas, and more. Use the following functions to create and manipulate widgets:
+Widgets are the building blocks of your user interface. HGUI provides a variety of widgets, including buttons, 
+labels, canvas, and more. Use the following functions to create and manipulate widgets:
 
-```cpp
+```c++
 // DYNAMIC API
 auto button = hgui::ButtonManager::create(myFunction, hgui::size(200, 100), hgui::point(640, 256));
 
@@ -103,11 +110,11 @@ auto buttonID = get_unique_id();
 hgui::ButtonManager::create(buttonID, myFunction, hgui::size(200, 100), hgui::point(640, 256));
 ```
 
-## Processing Binds
+## [Processing Binds](#table-of-contents)
 
 Widgets can be bound to specific actions, such as button clicks or mouse movement. Use the following functions to bind actions:
 
-```cpp
+```c++
 // Keyboard bind
 hgui::KeyBoardManager::bind(hgui::KeyBoardAction(hgui::keys::A, hgui::PRESS), myFunction); // myFunction will be called when the key A is pressed
 
@@ -118,11 +125,11 @@ hgui::MouseManager::bind(hgui::MouseAction(hgui::buttons::LEFT, hgui::RELEASE), 
                                                                                              // mouse is released
 ```
 
-## Example
+## [Example](#table-of-contents)
 
 Now that you have read this, it's possible to create a simple program using the DYNAMIC API:
 
-```cpp
+```c++
 #include <hgui/HorizonGUI.h>
 
 int main()
@@ -147,7 +154,7 @@ int main()
 
 Or if you prefer the STATIC API:
 
-```cpp
+```c++
 #include <hgui/HorizonGUI.h>
 
 int main()

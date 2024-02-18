@@ -1,6 +1,8 @@
 # Introduction
 
-We've implemented four iterator classes, namely `ConstIterator`, `ConstReverseIterator`, `Iterator`, and `ReverseIterator`, which provide essential functionality for iterating over the Vector class. These classes are located in the `hgui::kernel` namespace and are defined in the header file [`Iterator.hpp`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Iterator.hpp).
+We've implemented four iterator classes, namely `ConstIterator`, `ConstReverseIterator`, `Iterator`, and `ReverseIterator`, 
+which provide essential functionality for iterating over the Vector class. 
+These classes are located in the `hgui::kernel` namespace and are defined in the header file [`Iterator.hpp`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Iterator.hpp).
 
 # Table of Contents
 
@@ -42,7 +44,7 @@ The `ConstIterator` class provides a const iterator for iterating over elements 
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Iterator.h>
 
 // Example Usage of ConstIterator
@@ -52,7 +54,8 @@ for (; it != /* end const iterator */; it++) {
 }
 ```
 
->**Note**: In the "Example Usage" section, make sure to replace `/* initialize const iterator */` and `/* end const iterator */` with actual code that initializes and specifies the end of your `ConstIterator`.
+>**Note**: In the "Example Usage" section, make sure to replace `/* initialize const iterator */` and 
+    `/* end const iterator */` with actual code that initializes and specifies the end of your `ConstIterator`.
 
 ---
 
@@ -87,7 +90,7 @@ The `ConstReverseIterator` class provides a const reverse iterator for iterating
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Iterator.h>
 
 // Example Usage of ConstReverseIterator
@@ -97,7 +100,8 @@ for (; it != /* end reverse iterator */; it++) {
 }
 ```
 
->**Note**: In the "Example Usage" section, make sure to replace `/* initialize reverse iterator */` and `/* end reverse iterator */` with actual code that initializes and specifies the end of your `ConstReverseIterator`.
+>**Note**: In the "Example Usage" section, make sure to replace `/* initialize reverse iterator */` and 
+    `/* end reverse iterator */` with actual code that initializes and specifies the end of your `ConstReverseIterator`.
 
 ---
 
@@ -132,7 +136,7 @@ The `Iterator` class provides a non-const iterator for iterating over elements o
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Iterator.h>
 
 // Example Usage of Iterator
@@ -142,7 +146,8 @@ for (; it != /* end iterator */; it++) {
 }
 ```
 
->**Note**: In the "Example Usage" section, make sure to replace `/* initialize iterator */` and `/* end iterator */` with actual code that initializes and specifies the end of your `Iterator`.
+>**Note**: In the "Example Usage" section, make sure to replace `/* initialize iterator */` and 
+    `/* end iterator */` with actual code that initializes and specifies the end of your `Iterator`.
 
 ---
 
@@ -177,7 +182,7 @@ The `ReverseIterator` class provides a non-const reverse iterator for iterating 
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Iterator.h>
 
 // Example Usage of ReverseIterator
@@ -187,6 +192,7 @@ for (; it != /* end reverse iterator */; it++) {
 }
 ```
 
->**Note**: In the "Example Usage" section, make sure to replace `/* initialize reverse iterator */` and `/* end reverse iterator */` with actual code that initializes and specifies the end of your `ReverseIterator`.
+>**Note**: In the "Example Usage" section, make sure to replace `/* initialize reverse iterator */` and 
+    `/* end reverse iterator */` with actual code that initializes and specifies the end of your `ReverseIterator`.
 
 ---

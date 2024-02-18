@@ -2,7 +2,9 @@
 
 # Introduction
 
-**HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL. It provides a simple and versatile API for creating windows, widgets, and managing binds. With different API types available, it adapts to the needs of individual developers.
+**HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL. 
+It provides a simple and versatile API for creating windows, widgets, and managing binds. 
+With different API types available, it adapts to the needs of individual developers.
 
 > **Note**: While the library is primarily maintained under Windows, it is also compatible with Linux.
 
@@ -20,22 +22,22 @@
 
 # Dependencies
 
-- **[OpenGL](https://www.opengl.org)**: HorizonGUI utilizes OpenGL for all graphics within your applications.
+- [**OpenGL**](https://www.opengl.org): HorizonGUI utilizes OpenGL for all graphics within your applications.
 
-- **[GLFW](https://www.glfw.org)**: GLFW is used to create windows, contexts, and handle user input efficiently.
+- [**GLFW**](https://www.glfw.org): GLFW is used to create windows, contexts, and handle user input efficiently.
 
-- **[Glad](https://glad.dav1d.de)**: Glad is employed to load OpenGL functions seamlessly.
+- [**Glad**](https://glad.dav1d.de): Glad is employed to load OpenGL functions seamlessly.
 
-- **[Freetype](https://freetype.org/index.html)**: For text rendering and font loading, Freetype is used.
+- [**Freetype**](https://freetype.org/index.html): For text rendering and font loading, Freetype is used.
 
-- **[STB](https://github.com/nothings/stb)**: STB library is used for loading and saving images with ease.
+- [**STB**](https://github.com/nothings/stb): STB library is used for loading and saving images with ease.
 
-- **[GLM](https://glm.g-truc.net/0.9.9/index.html)**: GLM serves as the library for various mathematical operations.
+- [**GLM**](https://glm.g-truc.net/0.9.9/index.html): GLM serves as the library for various mathematical operations.
 
-- **[OpenAL-Soft](https://github.com/kcat/openal-soft/tree/master)** is used to play sound.
+- [**OpenAL-Soft**](https://github.com/kcat/openal-soft/tree/master) is used to play sound.
 
-- **[Libsndfile](http://www.mega-nerd.com/libsndfile/)** is used to load audio file.
+- [**Libsndfile**](http://www.mega-nerd.com/libsndfile/) is used to load audio file.
 
 # License
 
-HorizonGUI is licensed under the [MIT license](https://github.com/Horizon-NTH/HorizonGUI/blob/master/LICENSE).
+HorizonGUI is licensed under the [**MIT license**](https://github.com/Horizon-NTH/HorizonGUI/blob/master/LICENSE).

@@ -1,10 +1,13 @@
 # Audio
 
-The `Audio` class in the `hgui::kernel` namespace is designed for handling audio data. It encapsulates audio information in the form of a structure (`AudioData`) and provides functions for retrieving audio data and information from a file. The class is defined in the header file [`Audio.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Audio.h) and utilizes the [libsndfile](http://www.mega-nerd.com/libsndfile/) library to handle audio files.
+The `Audio` class in the `hgui::kernel` namespace is designed for handling audio data. It encapsulates audio information 
+in the form of a structure (`AudioData`) and provides functions for retrieving audio data and information from a file. 
+The class is defined in the header file [`Audio.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Audio.h) and utilizes the [libsndfile](http://www.mega-nerd.com/libsndfile/) library to handle audio files.
 
 ## `AudioData` Structure
 
-The `AudioData` structure represents essential information about audio, including the number of frames, sample rate, number of channels, audio format, and other properties.
+The `AudioData` structure represents essential information about audio, including the number of frames, sample rate, 
+number of channels, audio format, and other properties.
 
 - `sf_count_t frames`: Number of frames in the audio.
 - `int samplerate`: Sample rate of the audio.
@@ -29,11 +32,11 @@ The `AudioData` structure represents essential information about audio, includin
 
 - `const float* data() const`: Retrieves a pointer to the audio data stored in the `Audio` object.
 
-- `const AudioData& get_audio_data() const`: Retrieves the [audio data](https://github.com/Horizon-NTH/HorizonGUI/wiki/Audio#audiodata-structure) stored in the `Audio` object.
+- `const AudioData& get_audio_data() const`: Retrieves the [audio data](#audiodata-structure) stored in the `Audio` object.
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Audio.h>
 
 // Example Usage of Audio class
@@ -49,4 +52,5 @@ const float* audioSamples = audio.data();
 // Process or play the audio data
 ```
 
-> **Note**: In the "Example Usage" section, replace `"path_to_audio.wav"` with the actual path to the audio file you want to use.
+> **Note**: In the "Example Usage" section, replace `"path_to_audio.wav"` with the actual path 
+    to the audio file you want to use.

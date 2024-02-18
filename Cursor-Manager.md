@@ -5,17 +5,21 @@
 - [DYNAMIC API Version](#dynamic-api-version)
 - [STATIC API Version](#static-api-version)
 
-## DYNAMIC API Version
+## [DYNAMIC API Version](#table-of-contents)
 
 ### Overview
 
-The `CursorManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, provides a flexible way to manage [`Cursors`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor)in your graphical application. In this mode, it allows you to create cursors on-the-fly, enabling you to switch between cursors dynamically. The class can be found inside the header file [`CursorManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CursorManager.h).
+The `CursorManager` class, located in the `hgui` namespace and operating in DYNAMIC mode, provides a flexible 
+way to manage [`Cursors`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor)in your graphical application. In this mode, it allows you to create cursors on-the-fly, 
+enabling you to switch between cursors dynamically. The class can be found inside the header file [`CursorManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CursorManager.h).
 
->**Note**: The DYNAMIC `CursorManager` allows you to create cursors on-the-fly and change them as needed. These cursors are not stored permanently and are the responsibility of the user to manage.
+>**Note**: The DYNAMIC `CursorManager` allows you to create cursors on-the-fly and change them as needed. 
+    These cursors are not stored permanently and are the responsibility of the user to manage.
 
 ### Member Functions
 
-- `std::shared_ptr<kernel::Cursor> create(std::shared_ptr<kernel::Image>& cursor, const point& clickPosition)`: Creates a new [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) with a custom [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) and a specified click [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point).
+- `std::shared_ptr<kernel::Cursor> create(std::shared_ptr<kernel::Image>& cursor, const point& clickPosition)`: 
+    Creates a new [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) with a custom [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) and a specified click [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point).
 
 - `std::shared_ptr<kernel::Cursor> create(cursors cursor)`: Creates a new [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) using one of the predefined [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#cursors) types.
 
@@ -25,7 +29,7 @@ The `CursorManager` class, located in the `hgui` namespace and operating in DYNA
 
 ### Example Usage
 
-```cpp
+```c++
 #include <hgui/header/CursorManager.h>
 
 { // Example Usage of CursorManager (DYNAMIC)
@@ -51,23 +55,31 @@ The `CursorManager` class, located in the `hgui` namespace and operating in DYNA
 
 ---
 
-## STATIC API Version
+## [STATIC API Version](#table-of-contents)
 
 ### Overview
 
-The `CursorManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component for managing [`Cursors`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) in your graphical application. It allows you to create cursors with unique identifiers, and the `CursorManager` class stores them for later use. The class can be found inside the header file [`CursorManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CursorManager.h).
+The `CursorManager` class, located in the `hgui` namespace and configured in STATIC mode, is an essential component 
+for managing [`Cursors`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) in your graphical application. It allows you to create cursors with unique identifiers, 
+and the `CursorManager` class stores them for later use. The class can be found inside the header file [`CursorManager.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/CursorManager.h).
 
->**Note**: The STATIC `CursorManager` allows you to create cursors with unique identifiers stored inside the class. These cursors are permanent until the user calls the appropriate function to delete them.
+>**Note**: The STATIC `CursorManager` allows you to create cursors with unique identifiers stored inside the class. 
+    These cursors are permanent until the user calls the appropriate function to delete them.
 
 ### Member Functions
 
-- `const std::shared_ptr<kernel::Cursor>& create(const std::string& cursorID, const std::shared_ptr<kernel::Image>& customCursor, const point& clickPosition)`: Creates a new [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) with a unique identifier, a custom [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image), and a specified click [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point).
+- `const std::shared_ptr<kernel::Cursor>& create(const std::string& cursorID, 
+    const std::shared_ptr<kernel::Image>& customCursor, const point& clickPosition)`: Creates a new [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) 
+    with a unique identifier, a custom [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image), and a specified click [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point).
 
-- `const std::shared_ptr<kernel::Cursor>& get(const std::string& cursorID)`: Retrieves the [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) associated with the provided unique identifier.
+- `const std::shared_ptr<kernel::Cursor>& get(const std::string& cursorID)`: Retrieves the [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) associated 
+    with the provided unique identifier.
 
->**Note**: You can get the default [cursors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) id with predifined [macro](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#cursor).
+>**Note**: You can get the default [cursors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) id with predefined 
+    [macro](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#cursor).
 
-- `void destroy(const std::initializer_list<std::string>& cursorsID)`: Destroys the [cursors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) associated with the provided unique identifiers or clears all created [cursors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) if no identifiers are specified.
+- `void destroy(const std::initializer_list<std::string>& cursorsID)`: Destroys the [cursors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) associated with the 
+    provided unique identifiers or clears all created [cursors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) if no identifiers are specified.
 
 - `void hide()`: Hides the [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Cursor) from view.
 
@@ -75,7 +87,7 @@ The `CursorManager` class, located in the `hgui` namespace and configured in STA
 
 ### Example Usage
 
-```cpp
+```c++
 #include <hgui/header/CursorManager.h>
 
 // Example Usage of CursorManager (STATIC)

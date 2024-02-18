@@ -2,11 +2,16 @@
 
 ## Overview
 
-The `Buffer` class, located in the `hgui::kernel` namespace, serves as a powerful tool for encapsulating [render buffers](https://github.com/Horizon-NTH/HorizonGUI/wiki/Render-Buffer) and [frame buffers](https://github.com/Horizon-NTH/HorizonGUI/wiki/Frame-Buffer). It simplifies the process of applying visual effects with [shaders](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) and displaying the content of [frame buffers](https://github.com/Horizon-NTH/HorizonGUI/wiki/Frame-Buffer) on the screen. This class is a fundamental component for achieving advanced graphical rendering in your application. The class can be found in the header file [`Buffer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Buffer.h).
+The `Buffer` class, located in the `hgui::kernel` namespace, serves as a powerful tool for encapsulating 
+[render buffers](https://github.com/Horizon-NTH/HorizonGUI/wiki/Render-Buffer) and [frame buffers](https://github.com/Horizon-NTH/HorizonGUI/wiki/Frame-Buffer). It simplifies the process of applying visual effects with 
+[shaders](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) and displaying the content of [frame buffers](https://github.com/Horizon-NTH/HorizonGUI/wiki/Frame-Buffer) on the screen. This class is a fundamental component 
+for achieving advanced graphical rendering in your application. The class can be found in the header file [`Buffer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Buffer.h).
 
 ## Constructors
 
-- `Buffer(const std::shared_ptr<Shader>& shader, const std::shared_ptr<kernel::Texture>& texture)`: Constructs a `Buffer` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) and [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture). The constructor sets up the necessary components to encapsulate rendering processes effectively.
+- `Buffer(const std::shared_ptr<Shader>& shader, const std::shared_ptr<kernel::Texture>& texture)`: Constructs a `Buffer` 
+    object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader) and [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture). The constructor sets up the necessary components to 
+    encapsulate rendering processes effectively.
 
 ## Member Functions
 
@@ -20,7 +25,7 @@ The `Buffer` class, located in the `hgui::kernel` namespace, serves as a powerfu
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Buffer.h>
 
 // Example Usage of Buffer class
@@ -43,4 +48,8 @@ buffer.show();
 buffer.clear();
 ```
 
->**Note**: In the "Example Usage" section, we demonstrate how to create a `Buffer` object with a shader and texture. You can bind the buffer to render scene with visual effects or no, unbind it to complete the rendering process, show the content of the frame buffer on the screen, and clear the buffer to prepare for further rendering. The `Buffer` class is an indispensable tool for managing rendering operations and applying advanced visual effects within your graphical application.
+>**Note**: In the "Example Usage" section, we demonstrate how to create a `Buffer` object with a shader and texture. 
+    You can bind the buffer to render scene with visual effects or no, unbind it to complete the rendering process, 
+    show the content of the frame buffer on the screen, and clear the buffer to prepare for further rendering. 
+    The `Buffer` class is an indispensable tool for managing rendering operations and applying advanced visual effects 
+    within your graphical application.

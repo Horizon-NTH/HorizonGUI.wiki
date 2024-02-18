@@ -2,13 +2,15 @@
 
 ## Overview
 
-The `FrameBuffer` class in the `hgui::kernel` namespace provides a means to work with [OpenGL Framebuffers](https://www.khronos.org/opengl/wiki/Framebuffer_Object). Framebuffers are widely used in computer graphics for off-screen rendering and rendering to [textures](https://www.khronos.org/opengl/wiki/Texture). This class enables the creation, binding, management, and manipulation of Framebuffers, making it suitable for advanced rendering techniques. The class requires an active [OpenGL context](https://www.khronos.org/opengl/wiki/OpenGL_Context). The class can be found in the header file [`FrameBuffer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/FrameBuffer.h).
+The `FrameBuffer` class in the `hgui::kernel` namespace provides a means to work with [OpenGL Frame buffers](https://www.khronos.org/opengl/wiki/Framebuffer_Object). 
+Frame buffers are widely used in computer graphics for off-screen rendering and rendering to [textures](https://www.khronos.org/opengl/wiki/Texture). 
+This class enables the creation, binding, management, and manipulation of Frame buffers, 
+making it suitable for advanced rendering techniques. The class requires an active [OpenGL context](https://www.khronos.org/opengl/wiki/OpenGL_Context). 
+The class can be found in the header file [`FrameBuffer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/FrameBuffer.h).
 
 ## Constructors
 
 - `FrameBuffer()`: Constructs a `FrameBuffer` object, generating a new Framebuffer ID.
-
-- `~FrameBuffer()`: Destructs the `FrameBuffer`, releasing the associated Framebuffer ID.
 
 ## Member Functions
 
@@ -22,13 +24,15 @@ The `FrameBuffer` class in the `hgui::kernel` namespace provides a means to work
 
 - `bool is_complete() const`: Checks if the Framebuffer is complete and ready for rendering.
 
-- `void attach_texture(const std::shared_ptr<Texture>& texture) const`: Attaches a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) to the Framebuffer, enabling rendering into the provided texture.
+- `void attach_texture(const std::shared_ptr<Texture>& texture) const`: Attaches a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) to the Framebuffer, 
+    enabling rendering into the provided texture.
 
-- `void attach_render_buffer(const std::shared_ptr<RenderBuffer>& renderBuffer) const`: Attaches a [Render Buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Render-Buffer) to the Framebuffer, allowing depth and stencil information storage.
+- `void attach_render_buffer(const std::shared_ptr<RenderBuffer>& renderBuffer) const`: Attaches a [Render Buffer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Render-Buffer) 
+    to the Framebuffer, allowing depth and stencil information storage.
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/FrameBuffer.h>
 
 // Example Usage of FrameBuffer class
@@ -53,4 +57,6 @@ if (framebuffer.is_complete()) {
 framebuffer.unbind();
 ```
 
->**Note**: In the "Example Usage" section, you should bind the Framebuffer, attach textures or Render Buffers as needed, perform rendering operations, and clear the Framebuffer if required. Always unbind the Framebuffer when finished to avoid interfering with subsequent rendering operations.
+>**Note**: In the "Example Usage" section, you should bind the Framebuffer, attach textures or Render Buffers as needed, 
+    perform rendering operations, and clear the Framebuffer if required. Always unbind the Framebuffer when finished 
+    to avoid interfering with subsequent rendering operations.

@@ -4,6 +4,7 @@
 * Documentation
   * Base Function/Definition/Class:
     * [Define](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define)
+    * [Coordinate](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate)
     * [Function](https://github.com/Horizon-NTH/HorizonGUI/wiki/Function)
     * [Renderer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Renderer)
     * [Vectors](https://github.com/Horizon-NTH/HorizonGUI/wiki/vectors)
@@ -52,7 +53,6 @@
     * [SoundPlayer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sound-Player)
     * [Texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture)
     * [Timer](https://github.com/Horizon-NTH/HorizonGUI/wiki/Timer)
-    * [Vector](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector)
     * [Vertex Array Object](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vertex-Array-Object)
     * [Vertex Buffer Object](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vertex-Buffer-Object)
     * [Window](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window)

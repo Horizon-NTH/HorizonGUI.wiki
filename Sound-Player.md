@@ -1,6 +1,8 @@
 # SoundPlayer
 
-The `SoundPlayer` class in the `hgui::kernel` namespace is designed for playing audio data. It is closely associated with the [`Audio`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Audio) class. This class utilizes the [OpenAL-Soft](https://github.com/kcat/openal-soft?tab=readme-ov-file) library for audio playback. The class can be found in the header file [`SoundPlayer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/SoundPlayer.h).
+The `SoundPlayer` class in the `hgui::kernel` namespace is designed for playing audio data. 
+It is closely associated with the [`Audio`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Audio) class. This class utilizes the [OpenAL-Soft](https://github.com/kcat/openal-soft?tab=readme-ov-file) library for 
+audio playback. The class can be found in the header file [`SoundPlayer.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/SoundPlayer.h).
 
 ## Constructors
 
@@ -28,7 +30,7 @@ The `SoundPlayer` class in the `hgui::kernel` namespace is designed for playing 
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/SoundPlayer.h>
 
 // Example Usage of SoundPlayer class
@@ -63,4 +65,7 @@ soundPlayer.set_volume(0.8f);
 float currentVolume = soundPlayer.get_volume();
 ```
 
-> **Note**: In the "Example Usage" section, we demonstrate how to create a `SoundPlayer` object using an [`Audio`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Audio) object, and perform various operations such as playing, pausing, stopping, setting loop, checking status, and adjusting volume. Replace `/* initialize Audio object */` with the actual initialization of your `Audio` object.
+> **Note**: In the "Example Usage" section, we demonstrate how to create a `SoundPlayer` object 
+    using an [`Audio`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Audio) object, and perform various operations 
+    such as playing, pausing, stopping, setting loop, checking status, and adjusting volume. 
+    Replace `/* initialize Audio object */` with the actual initialization of your `Audio` object.

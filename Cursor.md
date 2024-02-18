@@ -2,13 +2,18 @@
 
 ## Overview
 
-The `Cursor` class in the `hgui::kernel` namespace is designed to work with [GLFW Cursors](https://www.glfw.org/docs/latest/input_guide.html#cursor_object). It allows you to set and customize the mouse cursor appearance for your graphical user interface. This class offers the flexibility to use standard system cursors or create custom cursors with specific images and click positions. The class should be used within a graphical application with an active [OpenGL context](https://www.khronos.org/opengl/wiki/OpenGL_Context). The class can be found in the header file [`Cursor.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Cursor.h).
+The `Cursor` class in the `hgui::kernel` namespace is designed to work with [GLFW Cursors](https://www.glfw.org/docs/latest/input_guide.html#cursor_object). 
+It allows you to set and customize the mouse cursor appearance for your graphical user interface. 
+This class offers the flexibility to use standard system cursors or create custom cursors with specific images 
+and click positions. The class should be used within a graphical application with an active [OpenGL context](https://www.khronos.org/opengl/wiki/OpenGL_Context). 
+The class can be found in the header file [`Cursor.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Cursor.h).
 
 ## Constructors
 
 - `explicit Cursor(cursors standardCursor)`: Constructs a `Cursor` object using a standard [cursor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#cursors).
 
-- `Cursor(const std::shared_ptr<Image>& customCursor, const point& clickPosition)`: Constructs a `Cursor` object using a custom cursor [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) and click [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point).
+- `Cursor(const std::shared_ptr<Image>& customCursor, const point& clickPosition)`: Constructs a `Cursor` object using 
+    a custom cursor [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) and click [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point).
 
 ## Member Functions
 
@@ -16,7 +21,7 @@ The `Cursor` class in the `hgui::kernel` namespace is designed to work with [GLF
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Cursor.h>
 
 // Example Usage of Cursor class

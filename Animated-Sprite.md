@@ -1,10 +1,16 @@
 # AnimatedSprite
 
-The `AnimatedSprite` class, located in the `hgui::kernel` namespace, is an extension of the [`Sprite`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite) class, designed specifically for handling animated sprites. Animated sprites are graphical elements that display a sequence of images or frames. This class extends the functionality of the [`Sprite`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite) class by introducing features for playing, pausing, stopping, and looping animated sequences and use [`GIF`](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF) class as data. The class can be found in the header file [`AnimatedSprite.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/AnimatedSprite.h).
+The `AnimatedSprite` class, located in the `hgui::kernel` namespace, is an extension of the [`Sprite`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite) class, 
+designed specifically for handling animated sprites. Animated sprites are graphical elements that display a 
+sequence of images or frames. This class extends the functionality of the [`Sprite`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite) 
+class by introducing features for playing, pausing, stopping, and looping animated sequences and 
+use [`GIF`](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF) class as data. The class can be found in the header file [`AnimatedSprite.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/AnimatedSprite.h).
 
 ## Constructors
 
-- `AnimatedSprite(const std::shared_ptr<Shader>& shader, const std::shared_ptr<GIF>& gif, const size& size, const point& position, const color& color, float angularRotation)`: Constructs an `AnimatedSprite` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [GIF](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and angular rotation.
+- `AnimatedSprite(const std::shared_ptr<Shader>& shader, const std::shared_ptr<GIF>& gif, const size& size, 
+    const point& position, const color& color, float angularRotation)`: Constructs an `AnimatedSprite` object with the 
+    specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [GIF](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and angular rotation.
 
 ## Member Functions
 
@@ -28,7 +34,7 @@ The `AnimatedSprite` class, located in the `hgui::kernel` namespace, is an exten
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/AnimatedSprite.h>
 
 // Example Usage of AnimatedSprite class
@@ -62,4 +68,6 @@ bool isPlaying = animatedSprite.is_playing();
 bool isLooping = animatedSprite.is_looping();
 ```
 
->**Note**: In the "Example Usage" section, we demonstrate how to create an `AnimatedSprite` object with a shader, GIF, size, position, color, and angular rotation. You can set a new GIF, play, pause, stop, loop, and check the playback status of the animated sequence. This class is ideal for handling animated sprites in your graphical application.
+>**Note**: In the "Example Usage" section, we demonstrate how to create an `AnimatedSprite` object with a shader, GIF, 
+    size, position, color, and angular rotation. You can set a new GIF, play, pause, stop, loop, and check the playback 
+    status of the animated sequence. This class is ideal for handling animated sprites in your graphical application.

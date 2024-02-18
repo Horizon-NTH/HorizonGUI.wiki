@@ -1,60 +1,98 @@
 # Introduction
 
-We have developed a collection of classes designed to streamline vector manipulation, inspired by the vector class in [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language), resulting in more readable and efficient code. These classes are part of the `hgui::kernel` namespace, defined in the header file [`Math.hpp`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Maths.hpp), and all inherit from the [Vector](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vector) class.
+We have developed a collection of classes designed to streamline vector manipulation, inspired by the vector class 
+in [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language), resulting in more readable and efficient code.  
+These classes are part of the `hgui::kernel` namespace, defined in the header 
+file [`Maths.hpp`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Maths.hpp), and all inherit from the 
+[Vector](#vector) class defined in the header file [`Vector.hpp`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Vector.hpp).
 
->**Note**: If you want to have the same name as the [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) vectors, check the  [typdefs](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#typedefs).
+>**Notes**: 
+> - If you want to have the same name as the [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) 
+> vectors, check the  [typedefs](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#typedefs).
+> - Many of the constructors and functions of the following classes are implemented for multiple template
+> parameters to avoid implicit `conversion` warning.
 
 # Table of Contents
 
-- [EM](#em)
+- [Vector](#vector)
 - [GLSLvec2](#glslvec2)
 - [GLSLvec3](#glslvec3)
 - [GLSLvec4](#glslvec4)
-- [Point](#point)
-- [Size](#size)
 - [Color](#color)
+- [Additional Functions](#additional-functions)
 
 ---
 
-# EM
+# Vector
 
 ## Overview
 
-The `EM` class provides a flexible type for expressing responsive design units, based on a reference size. It is equipped with support for common arithmetic operators, making it a powerful tool for building a responsive application.
+The `Vector` class is a generic class template that represents a mathematical vector with a specified dimension.  
+It provides essential functionality for working with vectors, including mathematical operations and iteration.
 
 ## Template Parameters
 
-- `T`: Type of the elements.
+- `T`: Type of the elements in the vector.
+- `dimension`: The dimension of the vector.
 
 ## Constructors
 
-- `EM()`: Default constructor.
-- `EM(T value)`: Constructor with an initial value.
-- `EM(const EM<T>& EM)`: Copy constructor.
+- `Vector() noexcept`: Default constructor.
+- `Vector(const T& initializationValue) noexcept`: Constructor that initializes all the vector coordinates with a specified value.
+- `Vector(const Vector& vector) noexcept`: Copy constructor.
+- `Vector(Vector&& vector) noexcept`: Move constructor.
+- `Vector(const std::valarray<T>& vector) noexcept`: Constructor that initializes the vector from a [`std::valarray`](https://en.cppreference.com/w/cpp/numeric/valarray).
+- `Vector(const std::valarray<T>&& vector) noexcept`: Move constructor from a [`std::valarray`](https://en.cppreference.com/w/cpp/numeric/valarray).
 
-## Arithmetic Operators
+## Assignment Operators
 
-- `EM<T> operator+(EM<T> EM, T element)`: Addition.
-- `EM<T> operator+(T element, EM<T> EM)`: Addition with reversed order.
-- `EM<T> operator-(EM<T> EM, T element)`: Subtraction.
-- `EM<T> operator-(T element, EM<T> EM)`: Subtraction with reversed order.
-- `EM<T> operator*(EM<T> EM, T element)`: Multiplication.
-- `EM<T> operator*(T element, EM<T> EM)`: Multiplication with reversed order.
-- `EM<T> operator/(EM<T> EM, T element)`: Division.
-- `EM<T> operator/(T element, EM<T> EM)`: Division with reversed order.
+- `Vector& operator=(const Vector& vector) noexcept`: Copy assignment operator.
+- `Vector& operator=(Vector&& vector) noexcept`: Move assignment operator.
 
-## Literal Operators
+## Member Functions
 
-- `EM<HGUI_PRECISION> operator""_em(unsigned long long value)`.
-- `EM<HGUI_PRECISION> operator""_em(long double value)`.
+- `T length() const`: Calculate and return the length (magnitude) of the vector.
+- `void normalize()`: Normalize the vector to make its length 1 while maintaining direction.
+- `void set(const std::initializer_list<T>& newValues) noexcept`: Set the values of the vector using an [`std::initializer_list`](https://en.cppreference.com/w/cpp/utility/initializer_list).
+- `T& operator[](int indice) noexcept`: Access the element at the specified index.
+- `const T& operator[](int indice) const noexcept`: Access the element at the specified index (const).
+- `void operator-() noexcept`: Return the negated vector.
 
->**Note**: HGUI_PRECISION is generaly either a float or a double, to have more information read [this]().
+## Operator
+
+Various operators are overloaded for this class as follows:
+- You can add `+` or subtract `-` vectors between them.
+- You can multiply `*` or divide `/` a vector with a scalar.
+- You can compare vectors between them with classic operator `==` and `!=`.
+- You can stream the vector in an [`std::ostream`](https://en.cppreference.com/w/cpp/io/basic_ostream).
+
+## Iterator Functions
+
+All standard [iterator](https://github.com/Horizon-NTH/HorizonGUI/wiki/Iterator) function are implemented allowing you to use
+your vector in [`range-base`](https://en.cppreference.com/w/cpp/language/range-for) for loop
+or in some algorithms even if it was not created for and may produce unpredictable results.
 
 ## Example Usage
 
-```cpp
-hgui::kernel::EM<float> expression = 10.0f_em + 5.0f - 3.0f_em * 2.0f;
+```c++
+#include <hgui/header/Vector.hpp>
+
+// Example Usage of Vector
+hgui::kernel::Vector<int, 3> vec;
+for (auto& component : vec)
+    componant = /* Set some value */;
+
+// Perform operations
+auto scaledVector = 3 * vec;
+auto newVector = scaledVector - hgui::kernel::Vector<int, 3>(3);
+
+newVector.normalize();
+
+// See the result
+std::cout << newVector << std::endl;
 ```
+
+>**Note**: In the "Example Usage" section, make sure to replace `/* Set some value */` with actual code that initializes your `Vector` components.
 
 ---
 
@@ -62,7 +100,8 @@ hgui::kernel::EM<float> expression = 10.0f_em + 5.0f - 3.0f_em * 2.0f;
 
 ## Overview
 
-The `GLSLvec2` class defines a 2-dimensional vector in the style of GLSL. This class simplifies operations involving 2D vectors and is compatible with various data types.
+The `GLSLvec2` class defines a 2-dimensional vector in the style of GLSL.  
+This class simplifies operations involving 2D vectors and is compatible with various data types.
 
 ## Template Parameters
 
@@ -71,27 +110,39 @@ The `GLSLvec2` class defines a 2-dimensional vector in the style of GLSL. This c
 ## Constructors
 
 - `GLSLvec2()`: Default constructor.
-- `GLSLvec2(T initializationValue)`: Constructor with an initialization value.
+- `GLSLvec2(T initializationValue)`: Constructor that initializes both coordinates with a specified value.
 - `GLSLvec2(T x, T y)`: Constructor with x and y components.
-- `GLSLvec2(const GLSLvec2<T>& vector)`: Copy constructor.
-- `GLSLvec2(const kernel::Vector<T, 2>& vector)`: Constructor with a 2D vector from another class.
+- `GLSLvec2(const GLSLvec2& vector)`: Copy constructor.
+- `GLSLvec2(const Vector<T, 2>& vector)`: Constructor with a [vector](#vector).
+- `GLSLvec2(const glm::vec<2, T>& vector)`: Constructor with a [`glm::vec<2, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
 
 ## Assignment Operators
 
-- `GLSLvec2<T>& operator=(const GLSLvec2<T>& vector)`: Assignment operator.
-- `GLSLvec2<T>& operator=(const glm::vec2& vector)`: Assignment operator from `glm::vec2`.
+- `GLSLvec2& operator=(const GLSLvec2& vector)`: Assignment operator.
+- `GLSLvec2& operator=(const glm::vec2& vector)`: Assignment operator from a [`glm::vec2`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+
+## Operator
+
+This class have the same [operators](#operator) that from its [base class](#vector).
 
 ## Public Variables
 
-- `T x` : Represents the x-coordinate of the vector.
-- `T y` : Represents the y-coordinate of the vector.
+- `T& x` : Represents the x-coordinate of the vector.
+- `T& y` : Represents the y-coordinate of the vector.
 
 ## Example Usage
 
-```cpp
+```c++
+// Create your vector
 hgui::kernel::GLSLvec2<float> vec = {1.0f, 2.0f};
 float x = vec.x;
 float y = vec.y;
+
+// Perform some operations
+auto vec2 = vec * 3
+
+// See the results
+std::cout << vec2 << std::endl;
 ```
 
 ---
@@ -100,7 +151,8 @@ float y = vec.y;
 
 ## Overview
 
-The `GLSLvec3` class defines a 3-dimensional vector in the style of GLSL. This class simplifies operations involving 3D vectors and is compatible with various data types.
+The `GLSLvec3` class defines a 3-dimensional vector in the style of GLSL.  
+This class simplifies operations involving 3D vectors and is compatible with various data types.
 
 ## Template Parameters
 
@@ -109,29 +161,43 @@ The `GLSLvec3` class defines a 3-dimensional vector in the style of GLSL. This c
 ## Constructors
 
 - `GLSLvec3()`: Default constructor.
-- `GLSLvec3(T initializationValue)`: Constructor with an initialization value.
-- `GLSLvec3(T x, T y, T z)`: Constructor with x, y, and z components.
-- `GLSLvec3(const GLSLvec3<T>& vector)`: Copy constructor.
-- `GLSLvec3(const kernel::Vector<T, 3>& vector)`: Constructor with a 3D vector from another class.
+- `GLSLvec3(T initializationValue)`: Constructor that initializes both coordinates with a specified value.
+- `GLSLvec3(T x, T y, T z)`: Constructor with x, y and z components.
+- `GLSLvec3(const GLSLvec3& vector)`: Copy constructor.
+- `GLSLvec3(const Vector<T, 3>& vector)`: Constructor with a [vector](#vector).
+- `GLSLvec3(const glm::vec<2, T>& vector, T z = {})`: Constructor that initialize x and y component with a [`glm::vec<2, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html) and another facultative z component.
+- `GLSLvec3(const glm::vec<3, T>& vector)`: Constructor with a [`glm::vec<3, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
 
 ## Assignment Operators
 
-- `GLSLvec3<T>& operator=(const GLSLvec3<T>& vector)`: Assignment operator.
-- `GLSLvec3<T>& operator=(const glm::vec3& vector)`: Assignment operator from `glm::vec3`.
+- `GLSLvec3& operator=(const GLSLvec3& vector)`: Assignment operator.
+- `GLSLvec3& operator=(const glm::vec2& vector)`: Assignment operator from a [`glm::vec2`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+- `GLSLvec3& operator=(const glm::vec3& vector)`: Assignment operator from a [`glm::vec3`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+
+## Operator
+
+This class have the same [operators](#operator) that from its [base class](#vector).
 
 ## Public Variables
 
-- `T x` : Represents the x-coordinate of the vector.
-- `T y` : Represents the y-coordinate of the vector.
-- `T z` : Represents the z-coordinate of the vector.
+- `T& x` : Represents the x-coordinate of the vector.
+- `T& y` : Represents the y-coordinate of the vector.
+- `T& z` : Represents the z-coordinate of the vector.
 
 ## Example Usage
 
-```cpp
+```c++
+// Create your vector
 hgui::kernel::GLSLvec3<float> vec = {1.0f, 2.0f, 3.0f};
 float x = vec.x;
 float y = vec.y;
 float z = vec.z;
+
+// Perform some operations
+auto vec3 = vec * 3
+
+// See the results
+std::cout << vec3 << std::endl;
 ```
 
 ---
@@ -140,7 +206,8 @@ float z = vec.z;
 
 ## Overview
 
-The `GLSLvec4` class defines a 4-dimensional vector in the style of GLSL. This class simplifies operations involving 4D vectors and is compatible with various data types.
+The `GLSLvec4` class defines a 4-dimensional vector in the style of GLSL.  
+This class simplifies operations involving 4D vectors and is compatible with various data types.
 
 ## Template Parameters
 
@@ -149,109 +216,47 @@ The `GLSLvec4` class defines a 4-dimensional vector in the style of GLSL. This c
 ## Constructors
 
 - `GLSLvec4()`: Default constructor.
-- `GLSLvec4(T initializationValue)`: Constructor with an initialization value.
-- `GLSLvec4(T x, T y, T z, T w)`: Constructor with x, y, z, and w components.
-- `GLSLvec4(const GLSLvec4<T>& vector)`: Copy constructor.
-- `GLSLvec4(const kernel::Vector<T, 4>& vector)`: Constructor with a 4D vector from another class.
+- `GLSLvec4(T initializationValue)`: Constructor that initializes both coordinates with a specified value.
+- `GLSLvec4(T x, T y, T z, T w)`: Constructor with x, y and z components.
+- `GLSLvec4(const GLSLvec4& vector)`: Copy constructor.
+- `GLSLvec4(const Vector<T, 4>& vector)`: Constructor with a [vector](#vector).
+- `GLSLvec4(const glm::vec<2, T>& vector, T z = {}, T w = {})`: Constructor that initialize x and y component with a [`glm::vec<2, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html) and facultative z, w components.
+- `GLSLvec4(const glm::vec<3, T>& vector, T w = {})`: Constructor that initialize x, y and z component with a [`glm::vec<3, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html) and another facultative w component.
+- `GLSLvec4(const glm::vec<4, T>& vector)`: Constructor with a [`glm::vec<4, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
 
 ## Assignment Operators
 
-- `GLSLvec4<T>& operator=(const GLSLvec4<T>& vector)`: Assignment operator.
-- `GLSLvec4<T>& operator=(const glm::vec4& vector)`: Assignment operator from `glm::vec4`.
+- `GLSLvec4& operator=(const GLSLvec4& vector)`: Assignment operator.
+- `GLSLvec4& operator=(const glm::vec2& vector)`: Assignment operator from a [`glm::vec2`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+- `GLSLvec4& operator=(const glm::vec3& vector)`: Assignment operator from a [`glm::vec3`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+- `GLSLvec4& operator=(const glm::vec4& vector)`: Assignment operator from a [`glm::vec4`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+
+## Operator
+
+This class have the same [operators](#operator) that from its [base class](#vector).
 
 ## Public Variables
 
-- `T x` : Represents the x-coordinate of the vector.
-- `T y` : Represents the y-coordinate of the vector.
-- `T z` : Represents the z-coordinate of the vector.
-- `T w` : Represents the w-coordinate of the vector.
+- `T& x` : Represents the x-coordinate of the vector.
+- `T& y` : Represents the y-coordinate of the vector.
+- `T& z` : Represents the z-coordinate of the vector.
+- `T& w` : Represents the w-coordinate of the vector.
 
 ## Example Usage
 
-```cpp
-hgui::kernel::GLSLvec4<float> vec = {1.0f, 2.0f, 3.0f, 4.0f};
+```c++
+// Create your vector
+hgui::kernel::GLSLvec4<float> vec = {1.0f, 2.0f, 3.0f, 1.0f};
 float x = vec.x;
 float y = vec.y;
 float z = vec.z;
 float w = vec.w;
-```
 
----
+// Perform some operations
+auto vec4 = vec * 3
 
-# Point
-
-## Overview
-
-The `Point` class represents a 2-dimensional point in space. This class is designed for working with point coordinates and simplifies operations on 2D points.
-
-## Template Parameters
-
-- `T`: Type of the elements.
-
-## Constructors
-
-- `Point()`: Default constructor.
-- `Point(T xy)`: Constructor with the same value for x and y components.
-- `Point(T x, T y)`: Constructor with x and y components.
-- `Point(const Point<T>& point)`: Copy constructor.
-- `Point(const kernel::Vector<T, 2>& point)`: Constructor with a 2D vector from another class.
-- `Point(const glm::vec2& point)`: Constructor with a `glm::vec2`.
-
-## Assignment Operators
-
-- `Point<T>& operator=(const Point<T>& point)`: Assignment operator.
-- `Point<T>& operator=(const glm::vec2& point)`: Assignment operator from `glm::vec2`.
-
-## Public Variables
-
-- `T x` : Represents the x-coordinate of the point.
-- `T y` : Represents the y-coordinate of the point.
-
-## Example Usage
-
-```cpp
-hgui::kernel::Point<float> point = {1.0f, 2.0f};
-float x = point.x;
-float y = point.y;
-```
-
----
-
-# Size
-
-## Overview
-
-The `Size` class represents a 2-dimensional size or dimension. It simplifies operations involving the width and height of objects.
-
-## Template Parameters
-
-- `T`: Type of the elements.
-
-## Constructors
-
-- `Size()`: Default constructor.
-- `Size(T widthANDheight)`: Constructor with equal width and height.
-- `Size(T width, T height)`: Constructor with width and height components.
-- `Size(const Size<T>& size)`: Copy constructor.
-- `Size(const kernel::Vector<T, 2>& size)`: Constructor with a 2D vector from another class.
-- `Size(const glm::vec2& size)`: Constructor with a `glm::vec2`.
-
-## Public Variables
-
-- `T width` : Represents the width of an object.
-- `T height` : Represents the height of an object.
-
-## Assignment Operators
-
-- `Size<T>& operator=(const Size<T>& size)`: Assignment operator.
-- `Size<T>& operator=(const glm::vec2& size)`: Assignment operator from `glm::vec2`.
-
-## Example Usage
-
-```cpp
-hgui::kernel::Size<float> size = {10.0f, 20.0f};
-float width = size.width;
-float height = size.height;
+// See the results
+std::cout << vec4 << std::endl;
 ```
 
 ---
@@ -261,6 +266,7 @@ float height = size.height;
 ## Overview
 
 The `Color` class is designed to represent colors, both in RGB and RGBA formats. This class provides a convenient way to work with colors.
+The range of the colors' component is between 0 and 1.
 
 ## Template Parameters
 
@@ -269,19 +275,19 @@ The `Color` class is designed to represent colors, both in RGB and RGBA formats.
 ## Constructors
 
 - `Color()`: Default constructor.
-- `Color(T rgb, T a = 1.0f)`: Constructor with the same value for RGB components and optional alpha.
+- `Color(T rgb, T a = 1.0f)`: Constructor with the same value for all RGB components and optional alpha.
 - `Color(T r, T g, T b, T a = 1.0f)`: Constructor with separate components and optional alpha.
-- `Color(const Color<T>& color)`: Copy constructor.
-- `Color(const kernel::Vector<T, 3>& color)`: Constructor with a 3D color vector from another class.
-- `Color(const kernel::Vector<T, 4>& color)`: Constructor with a 4D color vector from another class.
-- `Color(const glm::vec3& color)`: Constructor with a `glm::vec3`.
-- `Color(const glm::vec4& color)`: Constructor with a `glm::vec4`.
+- `Color(const Color& color)`: Copy constructor.
+- `Color(const kernel::Vector<T, 3>& color)`: Constructor with a 3D [vector](#vector).
+- `Color(const kernel::Vector<T, 4>& color)`: Constructor with a 4D [vector](#vector).
+- `Color(const glm::vec<3, T>& color)`: Constructor with a [`glm::vec<3, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+- `Color(const glm::vec<4, T>& color)`: Constructor with a [`glm::vec<4, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
 
 ## Assignment Operators
 
 - `Color<T>& operator=(const Color<T>& color)`: Assignment operator.
-- `Color<T>& operator=(const glm::vec3& color)`: Assignment operator from `glm::vec3`.
-- `Color<T>& operator=(const glm::vec4& color)`: Assignment operator from `glm::vec4`.
+- `Color<T>& operator=(const glm::vec3& color)`: Assignment operator from [`glm::vec2`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+- `Color<T>& operator=(const glm::vec4& color)`: Assignment operator from [`glm::vec3`](https://glm.g-truc.net/0.9.9/api/a00281.html).
 
 ## Public Variables
 
@@ -292,7 +298,7 @@ The `Color` class is designed to represent colors, both in RGB and RGBA formats.
 
 ## Example Usage
 
-```cpp
+```c++
 hgui::kernel::Color<float> color = {1.0f, 0.5f, 0.0f, 1.0f};
 float r = color.r;
 float g = color.g;
@@ -301,3 +307,9 @@ float a = color.a;
 ```
 
 ---
+
+# Additional Functions
+
+- `dot(const Vector<T, dimension>& u, const Vector<T, dimension>& v)`: Calculate the dot product of two vectors.
+- `cross(const Vector<T, 3>& u, const Vector<T, 3>& v)`: Calculate the cross product of two 3-dimensional vectors.
+- `distance(const Vector<T, dimension>& u, const Vector<T, dimension>& v)`: Calculate the Euclidean distance between two vectors.

@@ -2,7 +2,10 @@
 
 ## Overview
 
-The `Label` class in the `hgui::kernel` namespace is designed to display labels within your graphical application. Labels can be used to present information, titles, or any textual content. This class extends the [`Widget`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget) class and includes features for setting and managing text, font, font size, color, and scale. The class can be found in the header file [`Label.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Label.h).
+The `Label` class in the `hgui::kernel` namespace is designed to display labels within your graphical application. 
+Labels can be used to present information, titles, or any textual content. 
+This class extends the [`Widget`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget) class and includes features for setting and managing text, font, font size, 
+color, and scale. The class can be found in the header file [`Label.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Label.h).
 
 ## Custom Types
 
@@ -10,7 +13,10 @@ The `Label` class in the `hgui::kernel` namespace is designed to display labels 
 
 ## Constructors
 
-- `Label(const std::string& text, const std::shared_ptr<Shader>& shader, const point& position, const std::shared_ptr<Font>& font, unsigned int fontSize, const color& color, float scale, floatangularRotation)`: Constructs a `Label` object with the specified text, [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point), [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font), font size, [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), scale and anggular roatation.
+- `Label(const std::string& text, const std::shared_ptr<Shader>& shader, const point& position, 
+    const std::shared_ptr<Font>& font, unsigned int fontSize, const color& color, float scale, floatangularRotation)`: 
+    Constructs a `Label` object with the specified text, [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font), font size,
+  [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), scale and angular rotation.
 
 ## Member Functions
 
@@ -24,19 +30,15 @@ The `Label` class in the `hgui::kernel` namespace is designed to display labels 
 
 - `void set_width(unsigned int newWidth)`: Sets the width of the label.
 
->**Note**: This function can take some times so use it with parsimoni. It will also change the height of the label.
+>**Note**: This function can take some times so use it with parsimony. It will also change the height of the label.
 
 - `void set_height(unsigned int newHeight)`: Sets the height of the label.
 
->**Note**: This function can take some times so use it with parsimoni. It will also change the width of the label.
-
-- `void draw() const override`: Draws the label.
-
-- `bool is_inside(const point& point) const override`: Indicates whether the given [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#point) is over the label.
+>**Note**: This function can take some times so use it with parsimony. It will also change the width of the label.
 
 ## Example Usage
 
-```cpp
+```c++
 #include <hgui/header/Label.h>
 
 // Example Usage of Label class
@@ -64,4 +66,8 @@ label.set_height(50);
 label.draw();
 ```
 
->**Note**: In the "Example Usage" section, we demonstrate how to create a `Label` object with specific text, font, font size, color, scale and rotation settings. You can get and set the label's text content, font size, and dimensions. The label can be rendered within your graphical application using the `draw` function, which displays the text according to the specified configuration. This class is suitable for displaying text labels in your user interface.
+>**Note**: In the "Example Usage" section, we demonstrate how to create a `Label` object with specific text, 
+    font, font size, color, scale and rotation settings. You can get and set the label's text content, font size, 
+    and dimensions. The label can be rendered within your graphical application using the `draw` function, which 
+    displays the text according to the specified configuration. This class is suitable for displaying text labels 
+    in your user interface.
