@@ -174,3 +174,14 @@ Generates a unique identifier string. Each call to this function produces a new 
 
 **Returns:**
 A unique identifier string.
+
+### **`get_delta_time`**
+
+```c++
+double hgui::get_delta_time();
+```
+
+Retrieve the [delta time](https://en.wikipedia.org/wiki/Delta_timing) of the application.
+
+**Returns:**
+delta time as a `double`
