@@ -124,6 +124,9 @@ It provides essential functionality working along with [`EM`](#em) to allow you 
 - `Coordinate& set_reference(const reference& newReference) noexcept`: Set the [`reference`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#reference) of the coordinate.
 - `virtual void update()`: Used to update coordinates so that they can be recalculated in the event of a change, 
 for example in the size of the window, according to the values set with [`EM`](#em).
+- `Coordinate& undo_responsivness() noexcept`: Disable all the added responsiveness implemented thus far to improve efficiency.
+
+> This function is useful after a long serie of calcul when the responsiveness is not useful.
 
 ## Operator
 
