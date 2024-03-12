@@ -21,8 +21,8 @@ The class can be found inside the header file [`SpriteManager.h`](https://github
 
 - `std::shared_ptr<kernel::Sprite> create(const std::variant<std::shared_ptr<kernel::Texture>, 
     std::shared_ptr<kernel::Image>>& texture, const size& size, const point& position, const color& color = HGUI_COLOR_WHITE, 
-    float angularRotation = 0.0f)`: Creates a new [sprite](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite) by specifying a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) or 
-    [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and angular rotation.
+    float rotation = 0.0f)`: Creates a new [sprite](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite) by specifying a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) or 
+    [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and a rotation.
 
 - `std::shared_ptr<kernel::AnimatedSprite> create(const std::shared_ptr<kernel::GIF>& gif, const size& size, 
     const point& position, const color& color = HGUI_COLOR_WHITE, float angularRotation = 0.0f)`: 
@@ -74,9 +74,9 @@ The class can be found inside the header file [`SpriteManager.h`](https://github
 
 - `const std::shared_ptr<kernel::Sprite>& create(const std.string& spriteID, 
     const std::variant<std::shared_ptr<kernel::Texture>, std::shared_ptr<kernel::Image>>& texture, 
-    const size& size, const point& position, const color& color = HGUI_COLOR_WHITE, float angularRotation = 0.0f)`: 
+    const size& size, const point& position, const color& color = HGUI_COLOR_WHITE, float rotation = 0.0f)`: 
     Creates a new [sprite](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite) with a unique identifier, specifying a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) or [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), 
-    [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and angular rotation.
+    [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and a rotation.
 
 - `const std::shared_ptr<kernel::AnimatedSprite>& create(const std.string& spriteID, 
     const std::shared_ptr<kernel::GIF>& gif, const size& size, const point& position, 
