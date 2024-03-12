@@ -22,7 +22,7 @@ buttons on the fly. The class can be found inside the header file [`ButtonManage
     const point& position, const std::shared_ptr<kernel::Texture>& texture = nullptr, 
     const color& color = HGUI_COLOR_WHITE, float borderRadius = 100.f, const std::string& text = "", 
     const std::shared_ptr<kernel::Font>& font = nullptr, const hgui::color& textColor = HGUI_COLOR_BLACK, 
-    float angularRotation = 0.0f)`: Creates a new [button](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) with the specified parameters.
+    float rotation = 0.0f)`: Creates a new [button](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) with the specified parameters.
 
 >**Note**: If you want to use the default look for the button, please set the [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) 
     as nullptr and if you want to add text you must give a [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font).
@@ -68,7 +68,7 @@ The class can be found inside the header file [`ButtonManager.h`](https://github
     const size& size, const point& position, const std.shared_ptr<kernel::Texture>& texture = nullptr, 
     const color& color = HGUI_COLOR_WHITE, float borderRadius = 100.f, const std::string& text = "", 
     const std::shared_ptr<kernel::Font>& font = nullptr, const hgui::color& textColor = HGUI_COLOR_BLACK, 
-    float angularRotation = 0.0f)`: Creates a new [button](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) with a unique identifier and the specified parameters.
+    float rotation = 0.0f)`: Creates a new [button](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) with a unique identifier and the specified parameters.
 
 >**Note**: If you want to use the default look for the button, please set the [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) 
     as nullptr and if you want to add text you must give a [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font).
