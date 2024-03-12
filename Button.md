@@ -11,10 +11,10 @@ and defining button behavior. The class can be found in the header file [`Button
 ## Constructors
 
 - `Button(const std::function<void()>& function, const std::shared_ptr<Shader>& shader, const size& size, 
-    const point& position, const std::shared_ptr<Label>& text, const color& color, float angularRotation, 
+    const point& position, const std::shared_ptr<Label>& text, const color& color, HGUI_PRECISION rotation, 
     float cornerAngularRadius, const std::shared_ptr<Texture>& = nullptr)`: Constructs a `Button` object with the 
     specified action function, [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [text label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), 
-    angular rotation, corner angular radius, and optional [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture).
+    rotation, corner angular radius, and optional [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture).
 
 ## Member Functions
 
