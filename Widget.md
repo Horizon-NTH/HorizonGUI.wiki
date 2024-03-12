@@ -9,8 +9,8 @@ The class can be found in the header file [`Widget.h`](https://github.com/Horizo
 
 ## Constructors
 
-- `Widget(const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position, const color& color)`: 
-    Constructs a `Widget` object with the specified rendering [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), and [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color).
+- `Widget(const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position, HGUI_PRECISION rotation)`: 
+    Constructs a `Widget` object with the specified rendering [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), and a rotation.
 
 - `virtual ~Widget()`: Destructs the `Widget`, releasing associated resources.
 
@@ -26,7 +26,7 @@ The class can be found in the header file [`Widget.h`](https://github.com/Horizo
 
 - `virtual void set_size(const size& newSize)`: Sets the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the widget to the specified `newSize`.
 
-- `virtual void set_rotation(HGUI_PRECISION newAngularRotation)`: Sets the rotation of the widget to the specified `newRotation`.
+- `virtual void set_rotation(HGUI_PRECISION newRotation)`: Sets the rotation of the widget to the specified `newRotation`.
 
 - `void bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action, const std::function<void()>& function)`: 
     Binds an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or an [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) to a user-defined function, allowing interaction with the widget.
@@ -75,8 +75,8 @@ The class can be found in the header file [`Widget.h`](https://github.com/Horizo
 // Create a custom widget class that derives from Widget
 class MyCustomWidget : public hgui::kernel::Widget {
 public:
-    MyCustomWidget(const std::shared_ptr<hgui::kernel::Shader>& shader, const hgui::size& size, const hgui::point& position, const hgui::color& color)
-        : hgui::kernel::Widget(shader, size, position, color)
+    MyCustomWidget(const std::shared_ptr<hgui::kernel::Shader>& shader, const hgui::size& size, const hgui::point& position, HGUI_PRECISION rotation)
+        : hgui::kernel::Widget(shader, size, position, rotation)
     {
     }
 
@@ -98,7 +98,7 @@ int main() {
     std::shared_ptr<hgui::kernel::Shader> customShader = /* initialize custom shader */;
 
     // Create a custom widget
-    std::shared_ptr<MyCustomWidget> customWidget = std::make_shared<MyCustomWidget>(customShader, hgui::size(100, 100), hgui::point(0, 0), hgui::color(1.0f, 0.0f, 0.0f));
+    std::shared_ptr<MyCustomWidget> customWidget = std::make_shared<MyCustomWidget>(customShader, hgui::size(100, 100), hgui::point(0, 0), 0.f);
 
     // Bind an input action to the custom widget
     customWidget->bind(hgui::inputs::OVER, [] {
