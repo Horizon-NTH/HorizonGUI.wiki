@@ -14,9 +14,9 @@ color, and scale. The class can be found in the header file [`Label.h`](https://
 ## Constructors
 
 - `Label(const std::string& text, const std::shared_ptr<Shader>& shader, const point& position, 
-    const std::shared_ptr<Font>& font, unsigned int fontSize, const color& color, float scale, floatangularRotation)`: 
+    const std::shared_ptr<Font>& font, unsigned int fontSize, const color& color, float scale, HGUI_PRECISION rotation)`: 
     Constructs a `Label` object with the specified text, [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font), font size,
-  [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), scale and angular rotation.
+  [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), scale and a rotation.
 
 ## Member Functions
 
