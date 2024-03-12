@@ -21,8 +21,8 @@ The class can be found inside the header file [`SliderManager.h`](https://github
 
 - `std::shared_ptr<kernel::Slider> create(const kernel::Ranges& range, const size& size, const point& position, 
     const color& inactiveBarColor = hgui::color(66), const color& activeBarColor = hgui::color(9, 127, 224), 
-    const color& sliderColor = HGUI_COLOR_WHITE, const Function& function = []{}, HGUI_PRECISION angularRotation = 0.f)`: 
-    Creates a new [slider](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider) by specifying [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), function, and rotation.
+    const color& sliderColor = HGUI_COLOR_WHITE, const Function& function = []{}, HGUI_PRECISION rotation = 0.f)`: 
+    Creates a new [slider](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider) by specifying [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), function, and a rotation.
 
 ### Example Usage
 
@@ -65,8 +65,7 @@ identifiers and stores them for later use. The class can be found inside the hea
 - `static const std::shared_ptr<kernel::Slider>& create(const std::string& sliderID, const kernel::Ranges& range, 
     const size& size, const point& position, const color& inactiveBarColor = color(66), 
     const color& activeBarColor = color(9, 127, 224), const color& sliderColor = HGUI_COLOR_WHITE, 
-    const Function& function = []{}, HGUI_PRECISION angularRotation = 0.f)`: Creates a new [slider](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider) with a unique 
-    identifier, specifying [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), function, and rotation.
+    const Function& function = []{}, HGUI_PRECISION rotation = 0.f)`: Creates a new [slider](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider) with a unique identifier, specifying [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), function, and a rotation.
 
 - `[[nodiscard]] static const std::shared_ptr<kernel::Slider>& get(const std::string& sliderID)`: 
     Retrieves the [slider](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider) associated with the provided unique identifier.
