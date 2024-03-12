@@ -19,7 +19,7 @@ on the fly. The class can be found inside the header file [`CanavasManager.h`](h
 ### Member Functions
 
 - `std::shared_ptr<hgui::kernel::Canvas> create(const std::shared_ptr<kernel::Shader>& shader, const size& size, 
-    const point& position, const color& color = HGUI_COLOR_WHITE, float angularRotation = 0.0f)`: 
+    const point& position, const color& color = HGUI_COLOR_WHITE, float rotation = 0.0f)`: 
     Creates a new [canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) with the specified parameters.
 
 >**Note**: The shader parameter let you choose if you want to use the default canvas 
@@ -66,7 +66,7 @@ The class can be found inside the header file [`CanavasManager.h`](https://githu
 
 - `const std::shared_ptr<hgui::kernel::Canvas>& create(const std::string& canvasID, 
     const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position, 
-    const color& color = HGUI_COLOR_WHITE, float angularRotation = 0.0f)`: Creates a new [canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) with a 
+    const color& color = HGUI_COLOR_WHITE, float rotation = 0.0f)`: Creates a new [canvas](https://github.com/Horizon-NTH/HorizonGUI/wiki/Canvas) with a 
     unique identifier and the specified parameters.
 
 >**Note**: The shader parameter let you choose if you want to use the default canvas 
