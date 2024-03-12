@@ -12,8 +12,8 @@ The class can be found in the header file [`Sprite.h`](https://github.com/Horizo
 ## Constructors
 
 - `Sprite(const std::shared_ptr<Shader>& shader, const std::shared_ptr<Texture>& texture, const size& size, 
-    const point& position, const color& color, float angularRotation)`: Constructs a `Sprite` object with the 
-    specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and angular rotation.
+    const point& position, const color& color, float rotation)`: Constructs a `Sprite` object with the 
+    specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and a rotation.
 
 ## Member Functions
 
