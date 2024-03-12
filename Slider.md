@@ -26,9 +26,9 @@ including minimum and maximum values, step size, and precision.
 ### Constructors
 
 - `Slider(const Ranges& range, const color& inactiveBarColor, const color& activeBarColor, const size& size, 
-    const point& position, const color& color, Function function, HGUI_PRECISION angularRotation)`: 
+    const point& position, const color& color, Function function, HGUI_PRECISION rotation)`: 
     Constructs a `Slider` object with the specified [range](#ranges-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), 
-    function, and angular rotation.
+    function, and a rotation.
 
 ### Member Functions
 
