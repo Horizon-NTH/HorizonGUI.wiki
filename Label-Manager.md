@@ -20,8 +20,7 @@ on-the-fly, enabling dynamic label generation. The class can be found inside the
 
 - `std::shared_ptr<kernel::Label> create(const std::string& text, const point& position, 
     const std::shared_ptr<kernel::Font>& font, const std::tuple<unsigned int, color, float>& textOptions = 
-    {12u, HGUI_COLOR_WHITE, 1.0f}, float angularRoation = 0.0f)`: Creates a new [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) by specifying text, 
-    [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font), [text options](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label#custom-types) and rotation.
+    {12u, HGUI_COLOR_WHITE, 1.0f}, float rotation = 0.0f)`: Creates a new [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) by specifying text, [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font), [text options](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label#custom-types) and a rotation.
 
 ### Example Usage
 
@@ -61,8 +60,8 @@ stores them for later use. The class can be found inside the header file [`Label
 
 - `const std::shared_ptr<kernel::Label>& create(const std.string& labelID, const std::string& text, 
     const point& position, const std::shared_ptr<kernel::Font>& font, const std::tuple<unsigned int, color, float>& textOptions = 
-    {12u, HGUI_COLOR_WHITE, 1.0f}, float angularRotation = 0.0f)`: Creates a new [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) with a unique identifier, 
-    specifying text, [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font), [text options](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label#custom-types) and rotation.
+    {12u, HGUI_COLOR_WHITE, 1.0f}, float rotation = 0.0f)`: Creates a new [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) with a unique identifier, 
+    specifying text, [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font), [text options](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label#custom-types) and a rotation.
 
 - `const std.shared_ptr<kernel::Label>& get(const std::string& labelID)`:
     Retrieves the [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) associated with the provided unique identifier.
