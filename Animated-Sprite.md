@@ -9,8 +9,8 @@ use [`GIF`](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF) class as data. T
 ## Constructors
 
 - `AnimatedSprite(const std::shared_ptr<Shader>& shader, const std::shared_ptr<GIF>& gif, const size& size, 
-    const point& position, const color& color, float angularRotation)`: Constructs an `AnimatedSprite` object with the 
-    specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [GIF](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and angular rotation.
+    const point& position, const color& color, HGUI_PRECISION rotation)`: Constructs an `AnimatedSprite` object with the 
+    specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [GIF](https://github.com/Horizon-NTH/HorizonGUI/wiki/GIF), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and a rotation.
 
 ## Member Functions
 
