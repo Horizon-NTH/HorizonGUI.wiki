@@ -10,8 +10,8 @@ creating interactive graphics and visual elements. This class is highly versatil
 ## Constructors
 
 - `Canvas(const std::shared_ptr<Shader>& shader, const size& size, const point& position, const color& color, 
-    float angularRotation)`: Constructs a `Canvas` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), 
-    [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and angular rotation.
+    HGUI_PRECISION rotation)`: Constructs a `Canvas` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), 
+    [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and a rotation.
 
 ## Member Functions
 
