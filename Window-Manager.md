@@ -21,7 +21,7 @@ The class can be found inside the header file [`WindowManager.h`](https://github
 
 - `std::shared_ptr<kernel::Window> create(const std::string& windowName, const size& size, const point& position, 
     const std::shared_ptr<kernel::Image>& icon = nullptr, const std::shared_ptr<kernel::Monitor>& monitor = nullptr, 
-    const std::initializer_list<std::pair<options, bool>>& options = {})`: Creates a new [window](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window) with the 
+    const std::map<options, bool>& options = {})`: Creates a new [window](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window) with the 
     specified properties, such as window name, [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [icon](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image), [monitor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Monitor), and additional [options](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#options).
 
 ### Example Usage
@@ -65,7 +65,7 @@ The class can be found inside the header file [`WindowManager.h`](https://github
 
 - `const std::shared_ptr<kernel::Window>& create(const std.string& windowID, const std::string& windowName, 
     const size& size, const point& position, const std::shared_ptr<kernel::Image>& icon = nullptr, 
-    const std::shared_ptr<kernel::Monitor>& monitor = nullptr, const std::initializer_list<std::pair<options, bool>>& options = {})`: 
+    const std::shared_ptr<kernel::Monitor>& monitor = nullptr, const std::map<options, bool>& options = {})`: 
     Creates a new [window](https://github.com/Horizon-NTH/HorizonGUI/wiki/Window) with a unique identifier and specified properties, such as window name, 
     [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [icon](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image), [monitor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Monitor), and additional [options](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#options).
 
