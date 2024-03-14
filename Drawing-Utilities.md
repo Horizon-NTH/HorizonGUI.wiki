@@ -29,7 +29,7 @@ geometric shapes such as rectangles, triangles, circles, and lines. The class ca
 ## Constructors
 
 - `Drawer(const point& position, const size& size, HGUI_PRECISION, rotation = 0.f)`: Constructs a `Drawer` object with the 
-    [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the drawing area.
+    [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) and rotation of the drawing area.
 
 ## Member Functions
 
