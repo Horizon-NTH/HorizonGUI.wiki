@@ -33,6 +33,8 @@ color channels, and pixel data.
 
 - `GIFData& get_data()`: Retrieves the [GIF data](#gifdata-structure) stored in the `GIF` object.
 
+- `unsigned int get_frames_count() const`: Retrieves the GIF'a frames count.
+
 - `size get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the GIF (dimensions).
 
 - `Frame get_frame(unsigned int frameNumber) const`: Retrieves a specific frame of the GIF, including the [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) and delay.
