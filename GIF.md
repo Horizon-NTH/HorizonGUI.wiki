@@ -10,8 +10,7 @@ GIF data and frames from a file. The class is defined in the header file [`GIF.h
 The `GIFData` structure represents essential information about a GIF, including width, height, number of frames, 
 color channels, and pixel data.
 
-- `unsigned int width`: Width of the GIF in pixels.
-- `unsigned int height`: Height of the GIF in pixels.
+- `Size<unsigned> size`: Size of the GIF in pixels.
 - `unsigned int framesCount`: Number of frames in the GIF.
 - `channels channel`: [color channels](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#channels) of the GIF.
 - `GIFData::data pixels`: Vector of frames, each containing pixel data and delay.
