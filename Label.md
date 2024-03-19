@@ -24,6 +24,10 @@ color, and scale. The class can be found in the header file [`Label.h`](https://
 
 - `void set_text(const std::string& newText)`: Sets the text content of the label to the specified text.
 
+- `const color& get_color() const`: Retrieves the current text color.
+
+- `void set_colro(const color& newColor)`: Sets the text color.
+
 - `unsigned int get_font_size() const`: Retrieves the font size used for rendering the label.
 
 - `void set_font_size(unsigned int fontSize)`: Sets the font size for rendering the label.
