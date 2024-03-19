@@ -11,10 +11,9 @@ and defining button behavior. The class can be found in the header file [`Button
 ## Constructors
 
 - `Button(const std::function<void()>& function, const std::shared_ptr<Shader>& shader, const size& size, 
-    const point& position, const std::shared_ptr<Label>& text, const color& color, HGUI_PRECISION rotation, 
-    float cornerAngularRadius, const std::shared_ptr<Texture>& = nullptr)`: Constructs a `Button` object with the 
-    specified action function, [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [text label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), 
-    rotation, corner angular radius, and optional [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture).
+    const point& position, const std::shared_ptr<Label>& text, const std::tuple<color, color, color>& colors, HGUI_PRECISION rotation, 
+    float cornerAngularRadius, bool blurrOnHover = true, const std::shared_ptr<Texture>& = nullptr)`: Constructs a `Button` object with the 
+    specified action function, [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [text label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) (normal color, hover color and pressed color), rotation, corner angular radius, and optional [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) and let you choose if the button will be blurred when in focus.
 
 ## Member Functions
 
@@ -24,11 +23,21 @@ and defining button behavior. The class can be found in the header file [`Button
 
 - `void set_text(const std::shared_ptr<Label>& text)`: Sets the [text label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label) of the button.
 
-- `void set_color(const color& newColor)`: Sets the [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) of the button.
+- `void set_color(const std::tuple<color, color, color>& newColors)`: Sets the [colors ](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) of the button (normal color, hover color and pressed color).
+
+- `void set_textures(const std::shared_ptr<Texture>& texture)`: Sets a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) for the button, customizing its appearance.
+
+- `void set_blurr_on_hover(bool blurrOnHover)`: Set the option of blurring button when in focus
 
 - `const state& get_state() const`: Retrieves the current [state](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#state) of the button.
 
-- `void set_textures(const std::shared_ptr<Texture>& texture)`: Sets a [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) for the button, customizing its appearance.
+- `const std::tuple<color, color, color>& get_color() const`: Retrieves the current [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) of the button (normal color, hover color and pressed color).
+
+- `const std::shared_ptr<Texture>& get_texture() const`: Retrieves the current [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) of the button.
+
+- `const std::function<void()>& get_function() const`: Retrieves the current [function](https://en.cppreference.com/w/cpp/utility/functional/function) of the button.
+
+- `bool get_blurr_on_hover() const`: Retrieves the current status of the blurr on hover option.
 
 ## Example Usage
 
