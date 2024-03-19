@@ -48,9 +48,16 @@ It is equipped with support for common arithmetic operators, making it a powerfu
 ## Member Functions
 
 - `T get_width_value() const`: Returns the EM value relative to the width of the reference size.
+
 - `T get_height_value() const`: Returns the EM value relative to the height of the reference size.
+
 - `void set_reference(const reference& ref) noexcept`: Set the [`reference`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#reference) of the EM.
+
 - `const reference& get_reference() const noexcept`: Return the [`reference`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#reference) currently used.
+
+- `void set_base_value(T baseValue) noexcept`: Set the base value of the EM.
+
+- `T get_base_value() const noexcept`: Return the base value of the EM.
 
 ## Operator
 
@@ -122,8 +129,18 @@ It provides essential functionality working along with [`EM`](#em) to allow you 
 ## Member Functions
 
 - `Coordinate& set_reference(const reference& newReference) noexcept`: Set the [`reference`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#reference) of the coordinate.
+
+- `const EM<T>& get_first_coord() const noexcept`: Retrieves the second component of the coordinate as an [`EM`](#em)
+
+- `void set_first_coord(const EM<T>& em) noexcept`: Set the second component of the coordinate with an [`EM`](#em).
+
+- `const EM<T>& get_first_coord() const noexcept`: Retrieves the second component of the coordinate as an [`EM`](#em)
+
+- `void set_second_coord(const EM<T>& em) noexcept`: Setthe second component of the coordinate with an [`EM`](#em).
+
 - `virtual void update()`: Used to update coordinates so that they can be recalculated in the event of a change, 
 for example in the size of the window, according to the values set with [`EM`](#em).
+
 - `Coordinate& undo_responsivness() noexcept`: Disable all the added responsiveness implemented thus far to improve efficiency.
 
 > This function is useful after a long serie of calcul when the responsiveness is not useful.
