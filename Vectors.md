@@ -274,14 +274,15 @@ The range of the colors' component is between 0 and 1.
 
 ## Constructors
 
-- `Color()`: Default constructor.
-- `Color(T rgb, T a = 1.0f)`: Constructor with the same value for all RGB components and optional alpha.
-- `Color(T r, T g, T b, T a = 1.0f)`: Constructor with separate components and optional alpha.
-- `Color(const Color& color)`: Copy constructor.
-- `Color(const kernel::Vector<T, 3>& color)`: Constructor with a 3D [vector](#vector).
-- `Color(const kernel::Vector<T, 4>& color)`: Constructor with a 4D [vector](#vector).
-- `Color(const glm::vec<3, T>& color)`: Constructor with a [`glm::vec<3, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
-- `Color(const glm::vec<4, T>& color)`: Constructor with a [`glm::vec<4, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+- `Color() noexcept`: Default constructor.
+- `explicit Color(T rgb, T a = 1.0f) noexcept`: Constructor with the same value for all RGB components and optional alpha.
+- `explicit Color(const std::string& hexColor, T a = static_cast<T>(1)) noexcept`: Constructor from an hexadecimal value and optional alpha.
+- `Color(T r, T g, T b, T a = 1.0f) noexcept`: Constructor with separate components and optional alpha.
+- `Color(const Color& color) noexcept`: Copy constructor.
+- `Color(const kernel::Vector<T, 3>& color) noexcept`: Constructor with a 3D [vector](#vector).
+- `Color(const kernel::Vector<T, 4>& color) noexcept`: Constructor with a 4D [vector](#vector).
+- `explicit Color(const glm::vec<3, T>& color) noexcept`: Constructor with a [`glm::vec<3, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
+- `explicit Color(const glm::vec<4, T>& color) noexcept`: Constructor with a [`glm::vec<4, T>`](https://glm.g-truc.net/0.9.9/api/a00281.html).
 
 ## Assignment Operators
 
