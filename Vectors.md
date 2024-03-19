@@ -54,6 +54,8 @@ It provides essential functionality for working with vectors, including mathemat
 - `T length() const`: Calculate and return the length (magnitude) of the vector.
 - `void normalize()`: Normalize the vector to make its length 1 while maintaining direction.
 - `void set(const std::initializer_list<T>& newValues) noexcept`: Set the values of the vector using an [`std::initializer_list`](https://en.cppreference.com/w/cpp/utility/initializer_list).
+- `const std::valarray<T>& get_data() const noexcept`: Retrieves the vector [data](https://en.cppreference.com/w/cpp/numeric/valarray).
+- `void set_data(const std::valarray<T>& valarray) noexcept`: Setthe vector [data](https://en.cppreference.com/w/cpp/numeric/valarray).
 - `T& operator[](int indice) noexcept`: Access the element at the specified index.
 - `const T& operator[](int indice) const noexcept`: Access the element at the specified index (const).
 - `void operator-() noexcept`: Return the negated vector.
