@@ -20,7 +20,7 @@ buttons on the fly. The class can be found inside the header file [`ButtonManage
 
 - `std::shared_ptr<hgui::kernel::Button> create(const std::function<void()>& function, const size& size, 
     const point& position, const std::shared_ptr<kernel::Texture>& texture = nullptr, 
-    const color& color = HGUI_COLOR_WHITE, float borderRadius = 100.f, const std::string& text = "", 
+    const std::variant<std::tuple<color, color, color>, color>& color = HGUI_COLOR_WHITE, float borderRadius = 100.f, bool blurrOnHover = true, const std::string& text = "", 
     const std::shared_ptr<kernel::Font>& font = nullptr, const hgui::color& textColor = HGUI_COLOR_BLACK, 
     float rotation = 0.0f)`: Creates a new [button](https://github.com/Horizon-NTH/HorizonGUI/wiki/Button) with the specified parameters.
 
