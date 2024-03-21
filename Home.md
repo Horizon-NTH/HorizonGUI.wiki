@@ -2,23 +2,40 @@
 
 # Introduction
 
-**HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL. 
-It provides a simple and versatile API for creating windows, widgets, and managing binds. 
+**HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL.
+It provides a simple and versatile API for creating windows, widgets, and managing binds.
 With different API types available, it adapts to the needs of individual developers.
 
 > **Note**: While the library is primarily maintained under Windows, it is also compatible with Linux.
 
 # Documentation
 
-- If you haven't already installed the library, please refer to the [installation guide](https://github.com/Horizon-NTH/HorizonGUI#readme) in the main repository.
+## C++ library
 
-- [Getting Started](https://github.com/Horizon-NTH/HorizonGUI/wiki/Getting-started): This guide is perfect for users new to HGUI and takes you through creating a small but complete program.
+- If you haven't already installed the library, please refer to
+  the [installation guide](https://github.com/Horizon-NTH/HorizonGUI#readme) in the main repository.
 
-- Explore the [Wiki](https://github.com/Horizon-NTH/HorizonGUI/wiki) for comprehensive information about using the library, its features, and advanced topics.
+- [Getting Started](https://github.com/Horizon-NTH/HorizonGUI/wiki/Getting-started): This guide is perfect for users new
+  to HGUI and takes you through creating a small but complete program.
 
-- To see practical examples of projects that use the library, check out:
-  - [FractalExplorer](https://github.com/Horizon-NTH/FractalExplorer)
-  - [SpaceInvaders](https://github.com/Horizon-NTH/SpaceInvaders)
+- Explore the [Wiki](https://github.com/Horizon-NTH/HorizonGUI/wiki) for comprehensive information about using the
+  library, its features, and advanced topics.
+
+## Python Binding
+
+While the overall structure of the library is maintained, differences between Python and C++, combined with the goal of
+making the Python version as user-friendly as possible, have led to some differences in functionality. Not all
+functionalities are identical or even present in the Python version. Presently, the Python documentation is primarily
+accessible through Python's built-in `help` function. For further explanations, you can refer to the documentation of
+the [C++ library](#c-library).
+
+## Examples
+
+For practical demonstrations of projects utilizing the library, explore the following:
+
+- [FractalExplorer](https://github.com/Horizon-NTH/FractalExplorer) (Implemented using the C++ library)
+- [SpaceInvaders](https://github.com/Horizon-NTH/SpaceInvaders) (Implemented using the C++ library)
+- [ChessMate](https://github.com/Horizon-NTH/ChessMate) (Implemented using the Python binding)
 
 # Dependencies
 
@@ -37,6 +54,9 @@ With different API types available, it adapts to the needs of individual develop
 - [**OpenAL-Soft**](https://github.com/kcat/openal-soft/tree/master) is used to play sound.
 
 - [**Libsndfile**](http://www.mega-nerd.com/libsndfile/) is used to load audio file.
+
+- [**Pybind11**](https://github.com/pybind/pybind11) is used to create Python binding.
+
 
 # License
 
