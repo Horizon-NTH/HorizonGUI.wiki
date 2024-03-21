@@ -21,6 +21,8 @@ The only difference between these two APIs is for Manager classes. In STATIC mod
 and store the widgets or resources they are associated with, but in the DYNAMIC mode, 
 these classes will only create them, and it's the responsibility of the user to manage them.
 
+> **Note**: The library is now primarily developed with the DYNAMIC API type. Please exercise caution when using other types, as they may have more bugs or missing functionality.
+
 ## [Including the HGUI Header](#table-of-contents)
 
 In your application's source files where you intend to use HGUI, make sure to include HGUI's header file:
