@@ -17,9 +17,17 @@ The class can be found in the header file [`Sprite.h`](https://github.com/Horizo
 
 ## Member Functions
 
+- `const std::shared_ptr<Texture>& get_texture() const`: Retrieves the sprite texture.
+
 - `void set_texture(const std::shared_ptr<Texture>& newTexture)`: Sets a new [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/texture) for the sprite, allowing you to change the [image](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image) or [texture](https://github.com/Horizon-NTH/HorizonGUI/wiki/Texture) displayed.
 
-- `const std::shared_ptr<Texture>& get_texture() const`: Retrieves the sprite texture.
+- `const color& get_color() const`: Retrieves the sprite color.
+
+- `void set_color(const color& newColor)`: Sets a new [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) for the sprite.
+
+- `HGUI_PRECISION get_rotation() const`: Retrieves the sprite rotation.
+
+- `void set_rotation(HGUI_PRECISION rotation)`: Sets a new rotation for the sprite.
 
 ## Example Usage
 

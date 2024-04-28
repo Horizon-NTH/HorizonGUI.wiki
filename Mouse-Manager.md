@@ -17,22 +17,22 @@ The class can be found in the header file [`MouseManager.h`](https://github.com/
 
 ## Member Functions
 
-- `static void bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action, 
+- `void bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action, 
     const std::function<void()>& function)`: Binds one of the mouses [inputs](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or [actions](#custom-types) to a user-defined function.
 
-- `static bool is_bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>>& action)`:
+- `bool is_bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>>& action)`:
   Retrieve if one of the mouses [inputs](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or [actions](#custom-types) is already bind.
 
-- `static void unbind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: 
+- `void unbind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action)`: 
     Unbinds a previously bound one of the mouses [inputs](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or [actions](#custom-types).
 
-- `static void bind_click_callback(const std::variant<std::function<void()>, std::function<void(buttons, actions)>>& function)`: 
+- `void bind_click_callback(const std::variant<std::function<void()>, std::function<void(buttons, actions)>>& function)`: 
     Binds a callback function for handling mouse button [clicks](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#buttons).
 
-- `static void bind_scroll_callback(const std::variant<std::function<void()>, std::function<void(double, double)>>& function)`: 
+- `void bind_scroll_callback(const std::variant<std::function<void()>, std::function<void(double, double)>>& function)`: 
     Binds a callback function for handling [mouse scroll](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) events.
 
-- `static kernel::Point<HGUI_PRECISION> get_position()`: Retrieves the current cursor position as a [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) vector.
+- `kernel::Point<HGUI_PRECISION> get_position()`: Retrieves the current cursor position as a [point](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) vector.
 
 ## Example Usage
 

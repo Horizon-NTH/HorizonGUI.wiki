@@ -6,12 +6,12 @@ The `Canvas` class, located in the `hgui::kernel` namespace, is an essential ele
 for drawing and managing various shapes and lines. It extends the [`Widget`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget) class and provides a canvas for 
 creating interactive graphics and visual elements. This class is highly versatile, enabling you to customize by drawing 
 [shapes](https://github.com/Horizon-NTH/HorizonGUI/wiki/Drawing-Utilities) with the associated [`Drawer`](https://github.com/Horizon-NTH/HorizonGUI/wiki/Drawing-Utilities#drawer) class, or render complex graphics  with a custom [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader).
+The class can be found in the header file [`Canvas.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/hgui/header/Canvas.h).
 
 ## Constructors
 
-- `Canvas(const std::shared_ptr<Shader>& shader, const size& size, const point& position, const color& color, 
-    HGUI_PRECISION rotation)`: Constructs a `Canvas` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), 
-    [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), and a rotation.
+- `Canvas(const std::shared_ptr<Shader>& shader, const size& size, const point& position, const color& color)`:
+    Constructs a `Canvas` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) and [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color).
 
 ## Member Functions
 
@@ -28,9 +28,8 @@ std::shared_ptr<hgui::kernel::Shader> shader = /* initialize shader */;
 hgui::size canvasSize(800, 600);
 hgui::point canvasPosition(100, 100);
 hgui::color canvasColor(0.7f, 0.2f, 0.4f);
-float rotation = 0.3f;
 
-hgui::kernel::Canvas canvas(shader, canvasSize, canvasPosition, canvasColor, rotation);
+hgui::kernel::Canvas canvas(shader, canvasSize, canvasPosition, canvasColor);
 
 // Set the position of the Canva
 hgui::point newPosition(200, 200);
@@ -46,6 +45,6 @@ canvas.draw();
 ```
 
 >**Note**: In the "Example Usage" section, we demonstrate how to create a `Canvas` object with a shader, 
-    size, position, color, and angular rotation. You can customize the position of the `Canvas`, access the 
+    size, position, color. You can customize the position of the `Canvas`, access the 
     associated `Drawer` to draw shapes and lines, and render the `Canvas`. The `Canvas` class is an ideal tool for 
     creating interactive graphics and visual elements within your graphical application.

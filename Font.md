@@ -35,6 +35,8 @@ It provides information about the character's rendering properties and informati
 - `Character get_char(char character, unsigned int size) const`: Retrieves a [`Character`](#character-structure) struct for the 
     specified character and font size.
 
+- `std::string get_printable_characters(unsigned int size) const`: Retrieves all the printable characters that are available in the `Font`.
+
 - `void load_font(unsigned int size)`: Loads the font for a specific size. The loaded font can be accessed 
     using the `get_char` function.
 

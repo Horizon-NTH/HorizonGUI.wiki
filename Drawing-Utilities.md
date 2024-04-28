@@ -28,8 +28,8 @@ geometric shapes such as rectangles, triangles, circles, and lines. The class ca
 
 ## Constructors
 
-- `Drawer(const point& position, const size& size, HGUI_PRECISION, rotation = 0.f)`: Constructs a `Drawer` object with the 
-    [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) and rotation of the drawing area.
+- `Drawer(const point& position, const size& size)`: Constructs a `Drawer` object with the 
+    [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the drawing area.
 
 ## Member Functions
 
@@ -52,6 +52,10 @@ geometric shapes such as rectangles, triangles, circles, and lines. The class ca
     [shapes](#shape) drawn with the `Drawer`.
 
 - `void draw() const`: Renders all the [shapes](#shape) created with the `Drawer`.
+
+- `std::pair<point, size> get_placement() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the drawing area.
+
+- `void set_placement(const point& position, const size& size)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the drawing area.
 
 ---
 
@@ -83,7 +87,7 @@ typedef std::variant<
 
 ## Member Functions
 
-- `virtual void draw(const point& canvasPosition, const size& canvasSize, float canvasRotation) const = 0`: 
+- `virtual void draw(const point& canvasPosition, const size& canvasSize) const = 0`: 
     A pure virtual function that must be implemented by derived shape classes. It defines how the shape is rendered and 
     need the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) and [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the canvas area.
 
@@ -92,6 +96,8 @@ typedef std::variant<
 - `bool is_fill() const`: Checks whether the shape is filled or not.
 
 - `const color& get_color() const`: Retrieves the [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) of the shape.
+
+- `void set_color(const color& newColor)`: Sets the [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) of the shape.
 
 - `const ShapeData& get_data() const`: Retrieves the [ShapeData](#shapedata) of the shape.
 

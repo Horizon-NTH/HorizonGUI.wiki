@@ -14,9 +14,10 @@ color, and scale. The class can be found in the header file [`Label.h`](https://
 ## Constructors
 
 - `Label(const std::string& text, const std::shared_ptr<Shader>& shader, const point& position, 
-    const std::shared_ptr<Font>& font, unsigned int fontSize, const color& color, float scale, HGUI_PRECISION rotation)`: 
+    const std::shared_ptr<Font>& font, unsigned int fontSize, const color& color, bool align, float scale, HGUI_PRECISION rotation)`: 
     Constructs a `Label` object with the specified text, [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font), font size,
-  [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), scale and a rotation.
+  [color](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), scale and a rotation. You can also specify whether the text should be aligned based on all printable character (true)
+  or only the one displayed (false).
 
 ## Member Functions
 
@@ -26,11 +27,27 @@ color, and scale. The class can be found in the header file [`Label.h`](https://
 
 - `const color& get_color() const`: Retrieves the current text color.
 
-- `void set_colro(const color& newColor)`: Sets the text color.
+- `void set_color(const color& newColor)`: Sets the text color.
 
 - `unsigned int get_font_size() const`: Retrieves the font size used for rendering the label.
 
 - `void set_font_size(unsigned int fontSize)`: Sets the font size for rendering the label.
+
+- `const std::shared_ptr<Font>& get_font() const`: Retrieves the [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font) used for rendering the label.
+
+- `void set_font(const std::shared_ptr<Font>& font)`: Sets the [font](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font) for rendering the label.
+
+- `bool is_align() const`: Retrieves the type of alignement used.
+
+- `void set_alignement(bool align)`: Sets the type of alignement used.
+
+- `HGUI_PRECISION get_scale() const`: Retrieves the scale of the label.
+
+- `void set_scale(HGUI_PRECISION scale)`: Sets the scale of the label.
+
+- `HGUI_PRECISION get_rotation() const`: Retrieves the rotation of the label.
+
+- `void set_rotation(HGUI_PRECISION rotation)`: Sets the rotation of the label.
 
 - `void set_width(unsigned int newWidth)`: Sets the width of the label.
 

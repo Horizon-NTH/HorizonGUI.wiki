@@ -22,41 +22,6 @@ file [`Define.h`](https://github.com/Horizon-NTH/HorizonGUI/blob/master/include/
 #define HGUI_TAG_MAIN "HGUI_TAG_MAIN"
 ```
 
-## SHADER
-
-- **Description:** The `HGUI_SHADER_*` macros define different shaders ids for different shader used by the 
-    HorizonGUI library in STATIC mode.
-
-```c++
-#define HGUI_SHADER_BUTTON "HGUI_SHADER_BUTTON"
-#define HGUI_SHADER_SPRITE "HGUI_SHADER_SPRITE"
-#define HGUI_SHADER_LABEL "HGUI_SHADER_LABEL"
-#define HGUI_SHADER_FRAMEBUFFER "HGUI_SHADER_FRAMEBUFFER"
-#define HGUI_SHADER_CANVA "HGUI_SHADER_CANVA"
-```
-
-## FRAMEBUFFER
-
-- **Description:** The `HGUI_FRAMEBUFFER_*` macros define framebuffer ids used by the HorizonGUI library in STATIC mode.
-
-```c++
-#define HGUI_FRAMEBUFFER_POST_PROCESSING "HGUI_FRAMEBUFFER_POST_PROCESSING"
-```
-
-## CURSOR
-
-- **Description:** The `HGUI_CURSOR_*` macros define cursor ids for different cursor 
-    types used with the library in STATIC mode.
-
-```c++
-#define HGUI_CURSOR_ARROW "HGUI_CURSOR_ARROW"
-#define HGUI_CURSOR_IBEAM "HGUI_CURSOR_IBEAM"
-#define HGUI_CURSOR_CROSSHAIR "HGUI_CURSOR_CROSSHAIR"
-#define HGUI_CURSOR_HAND "HGUI_CURSOR_HAND"
-#define HGUI_CURSOR_HRESIZE "HGUI_CURSOR_HRESIZE"
-#define HGUI_CURSOR_VRESIZE "HGUI_CURSOR_VRESIZE"
-```
-
 ## COLOR
 
 - **Description:** The `HGUI_COLOR_*` macros define color presets for the HorizonGUI library.

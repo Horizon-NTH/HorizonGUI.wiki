@@ -9,24 +9,20 @@ The class can be found in the header file [`Widget.h`](https://github.com/Horizo
 
 ## Constructors
 
-- `Widget(const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position, HGUI_PRECISION rotation)`: 
-    Constructs a `Widget` object with the specified rendering [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), and a rotation.
+- `Widget(const std::shared_ptr<kernel::Shader>& shader, const size& size, const point& position)`: 
+    Constructs a `Widget` object with the specified rendering [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) and a [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point).
 
 - `virtual ~Widget()`: Destructs the `Widget`, releasing associated resources.
 
 ## Member Functions
 
 - `const point& get_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) of the widget.
-- 
-- `const size& get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the widget.
 
-- `HGUI_PRECISION get_rotation() const`: Retrieves the rotation of the widget.
+- `const size& get_size() const`: Retrieves the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the widget.
 
 - `virtual void set_position(const point& newPosition)`: Sets the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) of the widget to the specified `newPosition`.
 
 - `virtual void set_size(const size& newSize)`: Sets the [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size) of the widget to the specified `newSize`.
-
-- `virtual void set_rotation(HGUI_PRECISION newRotation)`: Sets the rotation of the widget to the specified `newRotation`.
 
 - `void bind(const std::variant<inputs, std::pair<buttons, actions>, std::tuple<inputs, buttons, actions>& action, const std::function<void()>& function)`: 
     Binds an [input](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#inputs) or an [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Mouse-Manager#custom-types) to a user-defined function, allowing interaction with the widget.

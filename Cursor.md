@@ -17,7 +17,13 @@ The class can be found in the header file [`Cursor.h`](https://github.com/Horizo
 
 ## Member Functions
 
-- `void use() const`: Sets the cursor as the active mouse cursor for the application.
+- `GLFWcursor* get_cursor_ptr() const`: Retrieves the pointer to the [GLFW cursor object](https://www.glfw.org/docs/3.3/group__input.html#ga89261ae18c75e863aaf2656ecdd238f4).
+
+- `cursors get_type() const`: Retrieves the type of the cursor.
+
+- `void make_custom_cursor(const std::shared_ptr<Image>& customCursor, const point& clickPosition)`: Change the cursor to a custom cursor using the specified image and click position.
+
+- `void make_standard_cursor(cursors standardCursor)`: Change the cursor to a standard cursor type.
 
 ## Example Usage
 
@@ -36,7 +42,6 @@ hgui::point clickPosition = /* set click position */;
 hgui::kernel::Cursor cursor(customCursor, clickPosition);
 
 // Use the custom cursor
-cursor.use();
 ```
 
->**Note**: In the "Example Usage" section, you can create a `Cursor` object with either a standard cursor type or a custom cursor image. The `use` function sets the cursor as the active mouse cursor for your application.
+>**Note**: In the "Example Usage" section, you can create a `Cursor` object with either a standard cursor type or a custom cursor image.

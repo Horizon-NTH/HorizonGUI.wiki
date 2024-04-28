@@ -4,9 +4,8 @@
 
 **HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL.
 It provides a simple and versatile API for creating windows, widgets, and managing binds.
-With different API types available, it adapts to the needs of individual developers.
 
-> **Note**: While the library is primarily maintained under Windows, it is also compatible with Linux.
+> **Note**: While the library is primarily maintained under Windows, it is also compatible with Linux and other platforms.
 
 # Documentation
 

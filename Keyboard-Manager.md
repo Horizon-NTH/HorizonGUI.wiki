@@ -15,16 +15,19 @@ The class is designed as a static class and can be found in the header file [`Ke
 
 ## Member Functions
 
-- `static void bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action, const std::function<void()>& function)`: 
+- `void bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action, const std::function<void()>& function)`: 
     Binds a keyboard action or combination to a specific function.
 
-- `static bool is_bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`: 
+- `bool is_bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`: 
     Checks if a keyboard action or combination is already bound.
 
-- `static void unbind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`: 
+- `const std::function<void()>& get_bind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`:
+  Retrieves the function bound to a keyboard action or combination.
+
+- `void unbind(const std::variant<KeyBoardAction, KeyBoardCombinationAction>& action)`: 
     Unbinds a previously bound keyboard action or combination.
 
-- `static void bind_key_callback(const std::variant<std::function<void()>, std::function<void(keys, actions)>& function)`: 
+- `void bind_key_callback(const std::variant<std::function<void()>, std::function<void(keys, actions)>& function)`: 
     Binds a key callback function that can handle either a single key or key-action pair or receive [key](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#keys) and [action](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#actions) information.
 
 ## Example Usage
