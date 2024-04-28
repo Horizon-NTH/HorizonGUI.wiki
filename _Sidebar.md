@@ -14,6 +14,7 @@
     * [LabelManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label-Manager)
     * [SliderManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider-Manager)
     * [SpriteManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite-Manager)
+    * [TextInputManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/TextInput-Manager)
   * Resource Managers:
     * [BufferManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Buffer-Manager)
     * [FontManager](https://github.com/Horizon-NTH/HorizonGUI/wiki/Font-Manager)
@@ -36,6 +37,7 @@
     * [Label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label)
     * [Slider](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider)
     * [Sprite](https://github.com/Horizon-NTH/HorizonGUI/wiki/Sprite)
+    * [TextInput](https://github.com/Horizon-NTH/HorizonGUI/wiki/TextInput)
     * [Widget](https://github.com/Horizon-NTH/HorizonGUI/wiki/Widget)
   * Others:
     * [Audio](https://github.com/Horizon-NTH/HorizonGUI/wiki/Audio)
