@@ -33,7 +33,7 @@ the [C++ library](#c-library).
 For practical demonstrations of projects utilizing the library, explore the following:
 
 - [FractalExplorer](https://github.com/Horizon-NTH/FractalExplorer) (Implemented using the C++ library)
-- [SpaceInvaders](https://github.com/Horizon-NTH/SpaceInvaders) (Implemented using the C++ library)
+- [ShapeDrawer](https://github.com/Horizon-NTH/ShapeDrawer) (Implemented using the C++ library)
 - [ChessMate](https://github.com/Horizon-NTH/ChessMate) (Implemented using the Python binding)
 
 # Dependencies
