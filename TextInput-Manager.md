@@ -13,10 +13,14 @@ The class can be found inside the header file [`TextInputManager.h`](https://git
     const std::pair<std::shared_ptr<kernel::Font>, color>& text, const std::pair<color, color>& colors = {HGUI_COLOR_WHITE, color("#097fe0")}, 
     const std::pair<std::string, color>& placeHolder = {"placeholder", color("#424242")}, 
     const std::pair<color, std::chrono::milliseconds>& caret = {HGUI_COLOR_BLACK, std::chrono::milliseconds(500)}, 
-    const std::variant<std::function<void()>, std::function<void(const std::shared_ptr<kernel::TextInput>&)>>& onChange = {}, 
-    const std::variant<std::function<void()>, std::function<void(const std::shared_ptr<kernel::TextInput>&)>>& onEnter = {}, 
+    const std::tuple<TextInput::Function, TextInput::Function, TextInput::Function>& onChanges = {}, unsigned sizeLimit = 0, 
+    const std::map<keys, TextInput::Function>& onActions = {}, 
     HGUI_PRECISION cornerRadius = 100.f, unsigned borderWidth = 5.f)`:
   Creates a new [text input](https://github.com/Horizon-NTH/HorizonGUI/wiki/TextInput) with the specified parameters.
+
+>**Note**: The `onActions` parameter allow you to override some of the basic action perform when the text input is focused.
+If you give a function for an action, the classic action provided by the library will not be performed. The possible list of action is:
+`LEFT`, `RIGHT`, `REMOVE`, `BACKSPACE`, `ENTER`, `ESCAPE`.
 
 ### Example Usage
 
