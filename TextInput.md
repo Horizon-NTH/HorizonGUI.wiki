@@ -12,8 +12,8 @@ The class can be found in the header file [`TextInput.h`](https://github.com/Hor
 
 ## Constructors
 
-- `TextInput(const std::shared_ptr<Shader>& shader, const size& size, const point& position, const std::shared_ptr<Label>& text, const std::pair<color, color>& colors, const std::pair<std::string, color>& placeHolder, const std::pair<color, std::chrono::milliseconds>& caret, const std::tuple<Function, Function, Function>& onChanges, HGUI_PRECISION cornerRadius, unsigned borderWidth)`:
-  Constructs a `TextInput` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), a placeholder, customize the caret, functions callback (new typed text, on focus, on unfocus), a corner radius and a border width.
+- `TextInput(const std::shared_ptr<Shader>& shader, const size& size, const point& position, const std::shared_ptr<Label>& text, const std::pair<color, color>& colors, const std::pair<std::string, color>& placeHolder, const std::pair<color, std::chrono::milliseconds>& caret, const std::tuple<Function, Function, Function>& onChanges, unsigned sizeLimit, HGUI_PRECISION cornerRadius, unsigned borderWidth)`:
+  Constructs a `TextInput` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), a placeholder, customize the caret, functions callback (new typed text, on focus, on unfocus), a size limit to user input, a corner radius and a border width.
 
 > `using Function = std::variant<std::function<void()>, std::function<void(const std::shared_ptr<TextInput>&)>>`
 
@@ -36,6 +36,10 @@ The class can be found in the header file [`TextInput.h`](https://github.com/Hor
 - `const std::pair<color, color>& get_colors() const`: Retrieves the colors of the text input field (background, border).
 
 - `void set_colors(const std::pair<color, color>& colors)`: Sets the colors of the text input field (background, border).
+
+- `unsigned get_size_limit() const`: Retrieves the maximum number of character that can enter the user.
+
+- `void set_size_limit(unsigned sizeLimit)`: Sets the maximum number of character that can enter the user.
 
 - `const std::pair<std::string, color>& get_place_holder() const`: Retrieves the placeholder text and color.
 
