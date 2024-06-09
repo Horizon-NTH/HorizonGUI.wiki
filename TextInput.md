@@ -12,9 +12,8 @@ The class can be found in the header file [`TextInput.h`](https://github.com/Hor
 
 ## Constructors
 
-- `TextInput(const std::shared_ptr<Shader>& shader, const size& size, const point& position, const std::shared_ptr<Label>& text, const std::pair<color, color>& colors, const std::pair<std::string, color>& placeHolder, const std::pair<color, std::chrono::milliseconds>& caret, Function onChange, HGUI_PRECISION cornerRadius, unsigned borderWidth)`:
-  Constructs a `TextInput` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), a placeholder, customize the caret, 
-    a function when the user enter text, a corner radius and a border width.
+- `TextInput(const std::shared_ptr<Shader>& shader, const size& size, const point& position, const std::shared_ptr<Label>& text, const std::pair<color, color>& colors, const std::pair<std::string, color>& placeHolder, const std::pair<color, std::chrono::milliseconds>& caret, const std::tuple<Function, Function, Function>& onChanges, HGUI_PRECISION cornerRadius, unsigned borderWidth)`:
+  Constructs a `TextInput` object with the specified [shader](https://github.com/Horizon-NTH/HorizonGUI/wiki/Shader), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [label](https://github.com/Horizon-NTH/HorizonGUI/wiki/Label), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), a placeholder, customize the caret, functions callback (new typed text, on focus, on unfocus), a corner radius and a border width.
 
 > `using Function = std::variant<std::function<void()>, std::function<void(const std::shared_ptr<TextInput>&)>>`
 
@@ -42,11 +41,11 @@ The class can be found in the header file [`TextInput.h`](https://github.com/Hor
 
 - `void set_place_holder(const std::pair<std::string, color>& placeHolder)`: Sets the placeholder text and color.
 
-- `const Function& get_on_change_function() const`: Retrieves the function called when the text input field changes.
+- `const std::tuple<Function, Function, Function>& get_on_changes_functions() const`: Retrieves the functions callback (new typed text, on focus, on unfocus).
 
 > `using Function = std::variant<std::function<void()>, std::function<void(const std::shared_ptr<TextInput>&)>>`
 
-- `void set_on_change_function(const Function& onChange)`: Sets the function called when the text input field changes.
+- `void set_on_changes_functions(const std::tuple<Function, Function, Function>& onChanges)`: Sets the functions callback (new typed text, on focus, on unfocus).
 
 > `using Function = std::variant<std::function<void()>, std::function<void(const std::shared_ptr<TextInput>&)>>`
 
@@ -79,7 +78,7 @@ std::shared_ptr<hgui::kernel::Label> labelText = /* initialize label */;
 std::pair<hgui::color, hgui::color> inputColors(hgui::color(0.8f, 0.8f, 0.8f), hgui::color(0.2f, 0.2f, 0.2f));
 std::pair<std::string, hgui::color> placeholder("Enter text here...", hgui::color(0.5f, 0.5f, 0.5f));
 std::pair<hgui::color, std::chrono::milliseconds> caretColor(hgui::color(0.2f, 0.2f, 0.2f), std::chrono::milliseconds(500));
-TextInput::Function onChangeFunction = /* initialize onChange function */;
+std::tuple<TextInput::Function, TextInput::Function, TextInput::Function> onChangeFunction = /* initialize onChanges functions */;
 HGUI_PRECISION cornerRadius = 5.0f;
 unsigned borderWidth = 1;
 
