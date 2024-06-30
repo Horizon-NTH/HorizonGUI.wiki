@@ -25,9 +25,9 @@ including minimum and maximum values, step size, and precision.
 
 ### Constructors
 
-- `Slider(const Ranges& range, const color& inactiveBarColor, const color& activeBarColor, const size& size, 
-    const point& position, const color& color, Function function)`: 
-    Constructs a `Slider` object with the specified [range](#ranges-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) and
+- `Slider(const Ranges& range, const size& size, 
+    const point& position, const std::tuple<color, color, color>& colors, Function function)`: 
+    Constructs a `Slider` object with the specified [range](#ranges-structure), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) (ball, inactive bar, active bar), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) and
     function.
 
 ### Member Functions
@@ -39,6 +39,10 @@ including minimum and maximum values, step size, and precision.
 - `const point& get_slider_position() const`: Retrieves the [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point) of the slider.
 
 - `const Function& get_function() const`: Retrieves the function associated with the slider.
+
+- `const std::tuple<color, color, color>& get_colors() const`: Retrieves the colors (ball, inactive bar, active bar) of the slider.
+
+- `void set_colors(const std::tuple<color, color, color>& newColors)`: Sets the colors (ball, inactive bar, active bar) of the slider.
 
 - `void set_value(HGUI_PRECISION newValue)`: Sets the value of the slider.
 

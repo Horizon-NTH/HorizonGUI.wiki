@@ -45,7 +45,9 @@ and defining button behavior. The class can be found in the header file [`Button
 
 - `void set_function(const std::function<void()>& function)`: Set the function called when the button is pressed.
 
-- `void set_label(const std::shared_ptr<Label>& function)`: Set the label used to display text inside the button.
+- `const std::shared_ptr<Label>& get_label() const`: Retrieves the label used to display text inside the button.
+
+- `void set_label(const std::shared_ptr<Label>& label)`: Set the label used to display text inside the button.
 
 ## Example Usage
 

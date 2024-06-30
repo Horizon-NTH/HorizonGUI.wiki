@@ -8,7 +8,7 @@ The class is defined in the header file [`Window.h`](https://github.com/Horizon-
 
 ## Constructors
 
-- `Window(const std::string& name, const size& size, const point& position, const std::shared_ptr<Image>& icon, 
+- `Window(const std::string& name, const size& size, point position, const std::shared_ptr<Image>& icon, 
     const std::shared_ptr<Monitor>& monitor, const std::map<options, bool>& options)`: 
     Constructs a `Window` object by specifying the window's name, [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [icon](https://github.com/Horizon-NTH/HorizonGUI/wiki/Image), 
     [monitor](https://github.com/Horizon-NTH/HorizonGUI/wiki/Monitor), and optional [options](https://github.com/Horizon-NTH/HorizonGUI/wiki/Define#options). This constructor creates a [GLFW window](https://www.glfw.org/docs/latest/window_guide.html) with the specified properties.

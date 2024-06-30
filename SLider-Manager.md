@@ -8,9 +8,8 @@ The class can be found inside the header file [`SliderManager.h`](https://github
 
 ### Member Functions
 
-- `std::shared_ptr<kernel::Slider> create(const kernel::Ranges& range, const size& size, const point& position, 
-    const color& inactiveBarColor = hgui::color(66), const color& activeBarColor = hgui::color(9, 127, 224), 
-    const color& sliderColor = HGUI_COLOR_WHITE, const Function& function = []{})`: 
+- `std::shared_ptr<kernel::Slider> create(const kernel::Ranges& range, const size& size, const point& position,
+  const std::tuple<color, color, color>& colors = {HGUI_COLOR_WHITE, color("#424242"), color("#097fe0")}, const Function& function = []{})`: 
     Creates a new [slider](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider) by specifying [range](https://github.com/Horizon-NTH/HorizonGUI/wiki/Slider#ranges-structure), [size](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#size), [position](https://github.com/Horizon-NTH/HorizonGUI/wiki/Coordinate#point), [colors](https://github.com/Horizon-NTH/HorizonGUI/wiki/Vectors#color) and function.
 
 ### Example Usage
