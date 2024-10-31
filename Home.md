@@ -1,5 +1,3 @@
-![HorizonGUI Logo](https://github.com/Horizon-NTH/HorizonGUI/blob/master/assets/HorizonGUI.svg)
-
 # Introduction
 
 **HorizonGUI** is a free, open-source, multi-platform GUI library made in OpenGL.
